@@ -1,0 +1,41 @@
+{
+  "delivered_exhaustive_labeled_graphs": 1099,
+  "exhaustive": {
+    "exact_arithmetic": "fractions.Fraction",
+    "labeled_graphs": 75,
+    "nonadjacent_pair_checks": 410,
+    "nonzero_cubic_derivatives": 174,
+    "positive_rate_cases": 150,
+    "reversible_cases": 46
+  },
+  "general_rate_lag": {
+    "aggregate_lag_checks": 450,
+    "graph_rate_cases": 150,
+    "max_aggregate_abs_error": 8.049116928532385e-16,
+    "max_pair_abs_error": 4.440892098500626e-16,
+    "pair_lag_checks": 2460,
+    "positive_aggregate_violations": 0
+  },
+  "general_rate_lag_residual_comparison": {
+    "max_aggregate_abs_error": {
+      "delivered": 7.771561172376096e-16,
+      "independent": 8.604228440844963e-16,
+      "rerun": 8.049116928532385e-16
+    },
+    "max_pair_abs_error": {
+      "delivered": 4.163336342344337e-16,
+      "independent": 4.371503159461554e-16,
+      "rerun": 4.440892098500626e-16
+    }
+  },
+  "hashes_after": {
+    "delivered_zip": "683f2bde9d6e5d41b4042a5664452fa6ec02ea8dd9d31269171d095209fc1f24",
+    "extracted_delivered_json": "0beb5a5d44de81180e81f0d7658322306343e3b704e6dca2ea01f027439eb4c6",
+    "extracted_verifier": "2d1a4663d7de57120b482adbb476d05c04d1164bc558f4fd601ccb976ea8d4bb"
+  },
+  "hashes_before": {
+    "delivered_zip": "683f2bde9d6e5d41b4042a5664452fa6ec02ea8dd9d31269171d095209fc1f24",
+    "extracted_delivered_json": "0beb5a5d44de81180e81f0d7658322306343e3b704e6dca2ea01f027439eb4c6",
+    "extracted_verifier": "2d1a4663d7de57120b482adbb476d05c04d1164bc558f4fd601ccb976ea8d4bb"
+  }
+}

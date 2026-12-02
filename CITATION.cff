@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use the benchmark, code or results, please cite this release and record the version or commit you used."
+type: software
+title: "Time Arrow Bench: When four sites hide the arrow of time"
+authors:
+  - family-names: Legotin
+    given-names: Artem
+version: 0.1.0
+date-released: "2026-12-02"
+doi: "10.5281/zenodo.24763142"
+repository-code: "https://github.com/arlegotin/time-arrow-bench"
+url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.1.0"
+license:
+  - AGPL-3.0-only
+  - CC-BY-4.0
+abstract: >-
+  A known-answer benchmark for time-reversal tests on paired labeled snapshots
+  from dynamic space packing. A reversible redraw control reproduces the
+  entire observed count process of an irreversible four-cycle. At the reference
+  gap with 512 labeled pairs, the released detailed-balance statistic with
+  benchmark conditional calibration and conditional Bowker each detect
+  asymmetry in 197 of 200 datasets. A finite-sample bound limits achievable
+  power at the longer tested gap. Includes the matched control, frozen
+  protocol, code, synthetic observations, and replay tools.
+keywords:
+  - time reversal
+  - statistical power
+  - dynamic space packing
+  - benchmark
+  - reproducible research

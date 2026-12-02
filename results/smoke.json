@@ -1,0 +1,157 @@
+{
+  "c4": {
+    "pi": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "q": [
+      [
+        -3.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        -3.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -3.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0,
+        -3.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -2.0
+      ]
+    ],
+    "q0": [
+      [
+        -2.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        -2.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        -2.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        -2.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        -2.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        -2.5
+      ]
+    ],
+    "state_masks": [
+      1,
+      2,
+      4,
+      8,
+      5,
+      10
+    ]
+  },
+  "config_sha256": "8d1790963402c3c8db3788dd5abf8986e34f112b8f7b805e5b9c151e6e74d3d1",
+  "inputs": {
+    "embedded_pdf": "output/pdf/revisable_memory_research.pdf",
+    "extracted_sha256": {
+      "research/deliverable/core_blocks.json": "d9805bf5f25fab9f1bca8034454a2a88084ee2943d43240c739dae66d6278573",
+      "research/deliverable/report_blocks.json": "a4e82bea7aa59345166ca9904038d7ab9873f8a35da51d4b4210d29d66487d7a",
+      "research/learning/time_arrow_results.json": "0beb5a5d44de81180e81f0d7658322306343e3b704e6dca2ea01f027439eb4c6",
+      "research/learning/verify_time_arrow.py": "2d1a4663d7de57120b482adbb476d05c04d1164bc558f4fd601ccb976ea8d4bb"
+    },
+    "files": {
+      "revisable_memory_research.pdf": {
+        "sha256": "638141eb5b3b5cdd1df74425b601fdbb3ee00b934a9e077888dd995db18cda08",
+        "tracked_source": "docs/revisable_memory_research.pdf"
+      },
+      "revisable_memory_research.zip": {
+        "sha256": "683f2bde9d6e5d41b4042a5664452fa6ec02ea8dd9d31269171d095209fc1f24",
+        "tracked_source": "docs/revisable_memory_research.zip"
+      }
+    },
+    "optional_assignment": {
+      "filename": "Pasted text(20261101-140007).txt",
+      "status": "absent"
+    },
+    "verifier_members": [
+      "research/learning/verify_time_arrow.py",
+      "research/learning/time_arrow_results.json",
+      "research/deliverable/report_blocks.json",
+      "research/deliverable/core_blocks.json"
+    ]
+  },
+  "namespace": "development",
+  "official_baseline": {
+    "cycle_score": 4.1588830833596715,
+    "seconds": 0.737694208000903,
+    "single_score": 0.0
+  },
+  "outcome": "passed"
+}

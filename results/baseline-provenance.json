@@ -1,0 +1,18 @@
+{
+  "package": "irreversibility",
+  "version": "1.4.0",
+  "released_on": "2026-09-15",
+  "author": "Massimiliano Zanin",
+  "license": "AGPL-3.0-only",
+  "release_page": "https://pypi.org/project/irreversibility/1.4.0/",
+  "upstream": "https://gitlab.com/MZanin/irreversibilitytestslibrary",
+  "api": "irreversibility.DiscreteMetrics.DetBalance.GetStatistic(paths, conditional=False)",
+  "selected_wheel": {
+    "url": "https://files.pythonhosted.org/packages/a8/af/7151f9b8ac47d731d943f236584b43d3eecc74c2a9fef556654748952bc5/irreversibility-1.4.0-py3-none-any.whl",
+    "sha256": "a4ef01d77c80d611d7660783d130ef113de4c715db9452c97224344e1432735c"
+  },
+  "upstream_sdist": {
+    "url": "https://files.pythonhosted.org/packages/7b/49/cf11444c8fbb22198d0ee119304caa0c4e848f221907e37dc14c685ab9c0/irreversibility-1.4.0.tar.gz",
+    "sha256": "e3f16ad3713712b17526ab185d0848ba5808c6fbfdace03531bb242ed62b7ffc"
+  }
+}

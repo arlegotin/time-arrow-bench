@@ -1,0 +1,23 @@
+{
+  "files": {
+    "revisable_memory_research.pdf": {
+      "tracked_source": "docs/revisable_memory_research.pdf",
+      "sha256": "638141eb5b3b5cdd1df74425b601fdbb3ee00b934a9e077888dd995db18cda08"
+    },
+    "revisable_memory_research.zip": {
+      "tracked_source": "docs/revisable_memory_research.zip",
+      "sha256": "683f2bde9d6e5d41b4042a5664452fa6ec02ea8dd9d31269171d095209fc1f24"
+    }
+  },
+  "embedded_pdf": "output/pdf/revisable_memory_research.pdf",
+  "verifier_members": [
+    "research/learning/verify_time_arrow.py",
+    "research/learning/time_arrow_results.json",
+    "research/deliverable/report_blocks.json",
+    "research/deliverable/core_blocks.json"
+  ],
+  "optional_assignment": {
+    "filename": "Pasted text(20261101-140007).txt",
+    "status": "absent"
+  }
+}

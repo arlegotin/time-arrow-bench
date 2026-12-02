@@ -1,0 +1,161 @@
+{
+  "analytic_comparison": "frozen exact oracle",
+  "audit_counts": {
+    "confirmation_artifact_files": 15000,
+    "confirmation_attempt_manifests": 5000,
+    "observed_count_tables": 5000,
+    "other_artifact_files": 300,
+    "other_attempt_manifests": 172,
+    "other_count_tables": 64,
+    "rederived_observed_scores": 25000,
+    "source_hashes": 33,
+    "valid_datasets": 5000
+  },
+  "figures_regenerated": [
+    "c4_power.png",
+    "null_calibration.png",
+    "configurations.png"
+  ],
+  "fixtures": {
+    "dsp": {
+      "attempt_id": "798fbe526d014adf5861243f04a191bf6baa7000dbd342a87f37e93c9f49a894",
+      "charged": {
+        "null_tables": 999,
+        "scored_datasets": 1
+      },
+      "cutoff": 0.05,
+      "data_sha256": "1611b624c119d93124f9d1c428e9c69d59acfccbaa43bbb482a95dfa9e547dcc",
+      "dataset_id": "a6de2cc42017ce21d533b63a3ca0609353daea19af259f10e5c707fa8f30617a",
+      "replay_ledger_attempt": "bff7f36591aa4da889f4337fcc61e0c9",
+      "results": {
+        "bowker": {
+          "p": 0.001,
+          "rejected": true,
+          "signed_mean": null,
+          "statistic": 71.65839516445924
+        },
+        "count_bowker": {
+          "p": 0.5946154859354935,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 0.3858267716535433
+        },
+        "detailed_balance": {
+          "p": 0.001,
+          "rejected": true,
+          "signed_mean": null,
+          "statistic": 78.73298544122382
+        },
+        "overlap": {
+          "p": 1.1688116132369708e-06,
+          "rejected": true,
+          "signed_mean": -0.076171875,
+          "statistic": 39
+        },
+        "two_bit": {
+          "p": 0.9848964106986386,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 10
+        }
+      },
+      "seed": {
+        "entropy": [
+          20261101,
+          1
+        ],
+        "pool_size": 4,
+        "spawn_key": [
+          0,
+          0,
+          0,
+          1,
+          512,
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    },
+    "refresh": {
+      "attempt_id": "50bd7a4e7d283f642b81dfebd25aa23a43b4e639e0f9f62725db192d7513714a",
+      "charged": {
+        "null_tables": 999,
+        "scored_datasets": 1
+      },
+      "cutoff": 0.05,
+      "data_sha256": "dce2043566b4248d7e5464231728a965a4e0a86a69b85f2305bc5833b4ace8bc",
+      "dataset_id": "4fab5fd61d111194170501e575a06e929c621e0e144d23e6772edb8032ecac1d",
+      "replay_ledger_attempt": "370759e6fb0c4429a42d5f0d9fddf9f9",
+      "results": {
+        "bowker": {
+          "p": 0.882,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 8.907199280323011
+        },
+        "count_bowker": {
+          "p": 0.7449138782509728,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 0.16556291390728478
+        },
+        "detailed_balance": {
+          "p": 0.889,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 8.032614785252823
+        },
+        "overlap": {
+          "p": 0.5504125118224712,
+          "rejected": false,
+          "signed_mean": 0.01171875,
+          "statistic": 6
+        },
+        "two_bit": {
+          "p": 1.0,
+          "rejected": false,
+          "signed_mean": null,
+          "statistic": 12
+        }
+      },
+      "seed": {
+        "entropy": [
+          20261101,
+          1
+        ],
+        "pool_size": 4,
+        "spawn_key": [
+          0,
+          1,
+          0,
+          1,
+          512,
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "numerical_outputs_compared": [
+    "tables/analytic.json",
+    "tables/operating_points.csv",
+    "tables/null_calibration.csv",
+    "tables/figure_inputs.json",
+    "tables/cost_failures.csv"
+  ],
+  "outcome": "passed",
+  "protocol_sha256": "e826358468116a3d56a27526eec9ed3047dc02babe702803730b60b8922e615a",
+  "run_counts": {
+    "failed": 0,
+    "method_rows": 25000,
+    "missing": 0,
+    "passed": 5000,
+    "planned": 5000
+  },
+  "schema_version": 1,
+  "scope": "confirmation"
+}

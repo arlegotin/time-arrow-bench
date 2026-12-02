@@ -1,0 +1,4281 @@
+{
+  "active_stratum": null,
+  "artifact_sha256": "bf9860d24ad73c9f3763126d55735c607becdcd316a41109170f79b28a7c7c85",
+  "cells": [
+    {
+      "duration": null,
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.0026666666666666505,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 656,
+          "passed": true,
+          "standardized_residual": -0.4525483399593877,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": -0.0016666666666666496,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 660,
+          "passed": true,
+          "standardized_residual": -0.2828427124746161,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": 0.003583333333333355,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 681,
+          "passed": true,
+          "standardized_residual": 0.6081118318204346,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": 0.00033333333333335213,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 668,
+          "passed": true,
+          "standardized_residual": 0.056568542494926995,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": 0.0020833333333333537,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 675,
+          "passed": true,
+          "standardized_residual": 0.35355339059327723,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": -0.0016666666666666496,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 660,
+          "passed": true,
+          "standardized_residual": -0.2828427124746161,
+          "tolerance": 0.04299789556921527
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": null,
+      "sampler": "stationary",
+      "samples": 4000,
+      "spawn_key": [
+        0
+      ],
+      "tau": null
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.006156250000000085,
+          "expected": 0.3164062500000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1241,
+          "passed": true,
+          "standardized_residual": -0.8371912392493468,
+          "tolerance": 0.05322420085121755
+        },
+        {
+          "discrepancy": -0.0030885416666666665,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 584,
+          "passed": true,
+          "standardized_residual": -0.5484273957052929,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.014161458333333349,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 653,
+          "passed": true,
+          "standardized_residual": 2.5146274686723324,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": -0.00683854166666667,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 569,
+          "passed": true,
+          "standardized_residual": -1.2143088879612984,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": -0.004338541666666668,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 579,
+          "passed": true,
+          "standardized_residual": -0.7703878931239614,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.0033802083333333358,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 188,
+          "passed": true,
+          "standardized_residual": 1.0466859154815145,
+          "tolerance": 0.024356073114539044
+        },
+        {
+          "discrepancy": 0.0028802083333333353,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 186,
+          "passed": true,
+          "standardized_residual": 0.8918602638848652,
+          "tolerance": 0.024356073114539044
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        1
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.003093749999999895,
+          "expected": 0.3164062500000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1278,
+          "passed": true,
+          "standardized_residual": 0.4207204704856923,
+          "tolerance": 0.05322420085121755
+        },
+        {
+          "discrepancy": 0.00466145833333334,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 615,
+          "passed": true,
+          "standardized_residual": 0.8277276882904517,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": -0.0053385416666666685,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 575,
+          "passed": true,
+          "standardized_residual": -0.9479562910588961,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.0006614583333333368,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 599,
+          "passed": true,
+          "standardized_residual": 0.1174540965507126,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.00391145833333334,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 612,
+          "passed": true,
+          "standardized_residual": 0.6945513898392507,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": -0.0011197916666666613,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 170,
+          "passed": true,
+          "standardized_residual": -0.34674494888832724,
+          "tolerance": 0.024356073114539044
+        },
+        {
+          "discrepancy": -0.0058697916666666655,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 151,
+          "passed": true,
+          "standardized_residual": -1.817588639056496,
+          "tolerance": 0.024356073114539044
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        2
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0036249999999998783,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 851,
+          "passed": true,
+          "standardized_residual": 0.3282617183829825,
+          "tolerance": 0.08080112461787022
+        },
+        {
+          "discrepancy": 0.002145833333333416,
+          "expected": 0.09635416666666659,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 197,
+          "passed": true,
+          "standardized_residual": 0.3252195241994012,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": 0.0031458333333333893,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 199,
+          "passed": true,
+          "standardized_residual": 0.47677813741852976,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": -0.008854166666666621,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 175,
+          "passed": true,
+          "standardized_residual": -1.3419252212110628,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": 0.006145833333333364,
+          "expected": 0.09635416666666663,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 205,
+          "passed": true,
+          "standardized_residual": 0.9314539770759236,
+          "tolerance": 0.04968675145753003
+        },
+        {
+          "discrepancy": -0.00285416666666663,
+          "expected": 0.09635416666666663,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 187,
+          "passed": true,
+          "standardized_residual": -0.4325735418962686,
+          "tolerance": 0.04968675145753003
+        },
+        {
+          "discrepancy": -0.0033541666666666303,
+          "expected": 0.09635416666666663,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 186,
+          "passed": true,
+          "standardized_residual": -0.508352848505835,
+          "tolerance": 0.04968675145753003
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        3
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -1.7893370095935825e-10,
+          "expected": 1.7893370095935825e-10,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.0008460111133817936,
+          "tolerance": 0.0017514805194481532
+        },
+        {
+          "discrepancy": 0.0015833171149076675,
+          "expected": 0.16666668288509234,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 673,
+          "passed": true,
+          "standardized_residual": 0.2686978140339308,
+          "tolerance": 0.04299789717475743
+        },
+        {
+          "discrepancy": -0.014416682885092374,
+          "expected": 0.16666668288509237,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 609,
+          "passed": true,
+          "standardized_residual": -2.446592120031876,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": 0.013833317114907734,
+          "expected": 0.16666668288509226,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 722,
+          "passed": true,
+          "standardized_residual": 2.3475916698030703,
+          "tolerance": 0.042997897174757424
+        },
+        {
+          "discrepancy": -0.003916682885092365,
+          "expected": 0.16666668288509237,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 651,
+          "passed": true,
+          "standardized_residual": -0.6646831008011933,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": -0.0009166341403469003,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 663,
+          "passed": true,
+          "standardized_residual": -0.15555798410488475,
+          "tolerance": 0.04299789234927361
+        },
+        {
+          "discrepancy": 0.003833365859653104,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 682,
+          "passed": true,
+          "standardized_residual": 0.6505438093746448,
+          "tolerance": 0.04299789234927361
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        4
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -1.7893370095935825e-10,
+          "expected": 1.7893370095935825e-10,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.0008460111133817936,
+          "tolerance": 0.0017514805194481532
+        },
+        {
+          "discrepancy": 0.005333317114907643,
+          "expected": 0.16666668288509234,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 688,
+          "passed": true,
+          "standardized_residual": 0.9050938923305986,
+          "tolerance": 0.04299789717475743
+        },
+        {
+          "discrepancy": -0.001416682885092363,
+          "expected": 0.16666668288509237,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 661,
+          "passed": true,
+          "standardized_residual": -0.2404190486034118,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": 0.0023333171149077514,
+          "expected": 0.16666668288509226,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 676,
+          "passed": true,
+          "standardized_residual": 0.39597702969327947,
+          "tolerance": 0.042997897174757424
+        },
+        {
+          "discrepancy": -0.0016666828850923632,
+          "expected": 0.16666668288509237,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 660,
+          "passed": true,
+          "standardized_residual": -0.28284545382319,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": -0.0001666341403468996,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 666,
+          "passed": true,
+          "standardized_residual": -0.028278753555485328,
+          "tolerance": 0.04299789234927361
+        },
+        {
+          "discrepancy": -0.004416634140346903,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 649,
+          "passed": true,
+          "standardized_residual": -0.7495277266687487,
+          "tolerance": 0.04299789234927361
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        5
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.009891782595082999,
+          "tolerance": 0.003534621237388992
+        },
+        {
+          "discrepancy": -0.011666658512720168,
+          "expected": 0.16666665851272017,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 310,
+          "passed": true,
+          "standardized_residual": -1.3999990489236624,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": -0.008666658512720193,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 316,
+          "passed": true,
+          "standardized_residual": -1.0399990418786553,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": 0.0003333414872798146,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 334,
+          "passed": true,
+          "standardized_residual": 0.0400009792563758,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": 0.02033334148727975,
+          "expected": 0.16666665851272025,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 374,
+          "passed": true,
+          "standardized_residual": 2.4400010262231016,
+          "tolerance": 0.06183333219178081
+        },
+        {
+          "discrepancy": 0.0028333414872798723,
+          "expected": 0.16666665851272014,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 339,
+          "passed": true,
+          "standardized_residual": 0.3400009851272245,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": -0.0031666585127201885,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 327,
+          "passed": true,
+          "standardized_residual": -0.379999028962803,
+          "tolerance": 0.0618333321917808
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        6
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.0012552083333332575,
+          "expected": 0.46549479166666674,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1867,
+          "passed": true,
+          "standardized_residual": 0.15915211916322156,
+          "tolerance": 0.05695792547111282
+        },
+        {
+          "discrepancy": -0.0013385416666666372,
+          "expected": 0.14908854166666663,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 591,
+          "passed": true,
+          "standardized_residual": -0.2376826993191521,
+          "tolerance": 0.041171429045977925
+        },
+        {
+          "discrepancy": -0.004369791666666664,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 157,
+          "passed": true,
+          "standardized_residual": -1.3531116842665478,
+          "tolerance": 0.024356073114539044
+        },
+        {
+          "discrepancy": -0.0028385416666666663,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 585,
+          "passed": true,
+          "standardized_residual": -0.5040352962215592,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.00466145833333334,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 615,
+          "passed": true,
+          "standardized_residual": 0.8277276882904517,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.002630208333333335,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 185,
+          "passed": true,
+          "standardized_residual": 0.8144474380865405,
+          "tolerance": 0.024356073114539044
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        7
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.0005052083333332846,
+          "expected": 0.46549479166666674,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1864,
+          "passed": true,
+          "standardized_residual": 0.0640570770076014,
+          "tolerance": 0.05695792547111282
+        },
+        {
+          "discrepancy": 0.00716145833333337,
+          "expected": 0.14908854166666663,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 625,
+          "passed": true,
+          "standardized_residual": 1.2716486831277938,
+          "tolerance": 0.041171429045977925
+        },
+        {
+          "discrepancy": 0.0016302083333333342,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 181,
+          "passed": true,
+          "standardized_residual": 0.5047961348932419,
+          "tolerance": 0.024356073114539044
+        },
+        {
+          "discrepancy": -0.005088541666666668,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 576,
+          "passed": true,
+          "standardized_residual": -0.9035641915751624,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": -0.004838541666666668,
+          "expected": 0.14908854166666666,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 577,
+          "passed": true,
+          "standardized_residual": -0.8591720920914288,
+          "tolerance": 0.04117142904597793
+        },
+        {
+          "discrepancy": 0.0006302083333333333,
+          "expected": 0.043619791666666664,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 177,
+          "passed": true,
+          "standardized_residual": 0.19514483169994323,
+          "tolerance": 0.024356073114539044
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        8
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": 0.002770833333333278,
+          "expected": 0.5182291666666667,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1042,
+          "passed": true,
+          "standardized_residual": 0.24799574153090465,
+          "tolerance": 0.08171034834550127
+        },
+        {
+          "discrepancy": 0.0011458333333333875,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 195,
+          "passed": true,
+          "standardized_residual": 0.1736609109802643,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": 0.004645833333333363,
+          "expected": 0.09635416666666664,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 202,
+          "passed": true,
+          "standardized_residual": 0.7041160572472244,
+          "tolerance": 0.049686751457530036
+        },
+        {
+          "discrepancy": -0.000854166666666642,
+          "expected": 0.09635416666666664,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 191,
+          "passed": true,
+          "standardized_residual": -0.12945631545800532,
+          "tolerance": 0.049686751457530036
+        },
+        {
+          "discrepancy": -0.011854166666666652,
+          "expected": 0.09635416666666666,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 169,
+          "passed": true,
+          "standardized_residual": -1.7966010608684648,
+          "tolerance": 0.049686751457530036
+        },
+        {
+          "discrepancy": 0.004145833333333349,
+          "expected": 0.09635416666666666,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 201,
+          "passed": true,
+          "standardized_residual": 0.6283367506376559,
+          "tolerance": 0.049686751457530036
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        9
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.011666683064026101,
+          "expected": 0.1666666830640261,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 620,
+          "passed": true,
+          "standardized_residual": -1.9799016921301251,
+          "tolerance": 0.04299789719247097
+        },
+        {
+          "discrepancy": -0.006916682885092396,
+          "expected": 0.1666666828850924,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 639,
+          "passed": true,
+          "standardized_residual": -1.1737999634385359,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": 0.0005833658596531011,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 669,
+          "passed": true,
+          "standardized_residual": 0.0990004769939141,
+          "tolerance": 0.04299789234927361
+        },
+        {
+          "discrepancy": 0.010833317114907592,
+          "expected": 0.1666666828850924,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 710,
+          "passed": true,
+          "standardized_residual": 1.8384748071657084,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": -0.003916682885092282,
+          "expected": 0.1666666828850923,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 651,
+          "passed": true,
+          "standardized_residual": -0.6646831008011794,
+          "tolerance": 0.042997897174757424
+        },
+        {
+          "discrepancy": 0.011083365859653055,
+          "expected": 0.16666663414034694,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 711,
+          "passed": true,
+          "standardized_residual": 1.8809097046854963,
+          "tolerance": 0.04299789234927362
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        10
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.004666683064026095,
+          "expected": 0.1666666830640261,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 648,
+          "passed": true,
+          "standardized_residual": -0.7919623464864864,
+          "tolerance": 0.04299789719247097
+        },
+        {
+          "discrepancy": 0.011333317114907593,
+          "expected": 0.1666666828850924,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 712,
+          "passed": true,
+          "standardized_residual": 1.9233276176052647,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": -0.01241663414034691,
+          "expected": 0.1666666341403469,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 617,
+          "passed": true,
+          "standardized_residual": -2.107172852529009,
+          "tolerance": 0.04299789234927361
+        },
+        {
+          "discrepancy": 0.0018333171149076122,
+          "expected": 0.1666666828850924,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 674,
+          "passed": true,
+          "standardized_residual": 0.3111242192536995,
+          "tolerance": 0.04299789717475744
+        },
+        {
+          "discrepancy": 0.005583317114907699,
+          "expected": 0.1666666828850923,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 689,
+          "passed": true,
+          "standardized_residual": 0.9475202975503862,
+          "tolerance": 0.042997897174757424
+        },
+        {
+          "discrepancy": -0.0016666341403469287,
+          "expected": 0.16666663414034694,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 660,
+          "passed": true,
+          "standardized_residual": -0.28283721465428885,
+          "tolerance": 0.04299789234927362
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        11
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": -0.0176667074363992,
+          "expected": 0.1666667074363992,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 298,
+          "passed": true,
+          "standardized_residual": -2.120004684931069,
+          "tolerance": 0.06183333904109526
+        },
+        {
+          "discrepancy": 0.014833341487279827,
+          "expected": 0.16666665851272017,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 363,
+          "passed": true,
+          "standardized_residual": 1.7800010133072595,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": -0.0031666585127201885,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 327,
+          "passed": true,
+          "standardized_residual": -0.379999028962803,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": 0.000833341487279815,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 335,
+          "passed": true,
+          "standardized_residual": 0.1000009804305442,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": -0.002166658512720132,
+          "expected": 0.16666665851272014,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 329,
+          "passed": true,
+          "standardized_residual": -0.25999902661445956,
+          "tolerance": 0.0618333321917808
+        },
+        {
+          "discrepancy": 0.007333341487279793,
+          "expected": 0.1666666585127202,
+          "impossible": false,
+          "mask": 10,
+          "observed_count": 348,
+          "passed": true,
+          "standardized_residual": 0.8800009956947301,
+          "tolerance": 0.0618333321917808
+        }
+      ],
+      "graph_id": "c4_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        12
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": null,
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.00457142857142856,
+          "expected": 0.17142857142857143,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 704,
+          "passed": true,
+          "standardized_residual": 0.7671412823766127,
+          "tolerance": 0.04346330722922842
+        },
+        {
+          "discrepancy": -0.004428571428571421,
+          "expected": 0.17142857142857143,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 668,
+          "passed": true,
+          "standardized_residual": -0.7431681173023442,
+          "tolerance": 0.04346330722922842
+        },
+        {
+          "discrepancy": -0.006488095238095237,
+          "expected": 0.09523809523809523,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 355,
+          "passed": true,
+          "standardized_residual": -1.3978955047160224,
+          "tolerance": 0.03423931448269654
+        },
+        {
+          "discrepancy": -0.004238095238095235,
+          "expected": 0.09523809523809523,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 364,
+          "passed": true,
+          "standardized_residual": -0.9131207333557866,
+          "tolerance": 0.03423931448269654
+        },
+        {
+          "discrepancy": -0.005738095238095223,
+          "expected": 0.09523809523809522,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 358,
+          "passed": true,
+          "standardized_residual": -1.2363039142626076,
+          "tolerance": 0.03423931448269654
+        },
+        {
+          "discrepancy": 0.015178571428571458,
+          "expected": 0.22857142857142854,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 975,
+          "passed": true,
+          "standardized_residual": 2.2861360029696605,
+          "tolerance": 0.048225800154489004
+        },
+        {
+          "discrepancy": -0.0023452380952380947,
+          "expected": 0.03809523809523809,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 143,
+          "passed": true,
+          "standardized_residual": -0.774846279868299,
+          "tolerance": 0.022936998109427603
+        },
+        {
+          "discrepancy": 0.0021547619047619024,
+          "expected": 0.0380952380952381,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 161,
+          "passed": true,
+          "standardized_residual": 0.711914602315543,
+          "tolerance": 0.022936998109427606
+        },
+        {
+          "discrepancy": -0.0010952380952380936,
+          "expected": 0.03809523809523809,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 148,
+          "passed": true,
+          "standardized_residual": -0.3618571459283422,
+          "tolerance": 0.022936998109427603
+        },
+        {
+          "discrepancy": 0.0024285714285714258,
+          "expected": 0.028571428571428574,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 124,
+          "passed": true,
+          "standardized_residual": 0.9219544457292876,
+          "tolerance": 0.020189088914585776
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": null,
+      "sampler": "stationary",
+      "samples": 4000,
+      "spawn_key": [
+        13
+      ],
+      "tau": null
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0037848108793473445,
+          "expected": 0.29871518912065265,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1210,
+          "passed": true,
+          "standardized_residual": 0.5229959305773618,
+          "tolerance": 0.05240751874241869
+        },
+        {
+          "discrepancy": -0.01073417764534132,
+          "expected": 0.16948417764534132,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 635,
+          "passed": true,
+          "standardized_residual": -1.8095068789571123,
+          "tolerance": 0.043274707306277194
+        },
+        {
+          "discrepancy": 0.005765822354658667,
+          "expected": 0.16948417764534132,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 701,
+          "passed": true,
+          "standardized_residual": 0.9719696802416578,
+          "tolerance": 0.043274707306277194
+        },
+        {
+          "discrepancy": -0.0022985066469515536,
+          "expected": 0.08554850664695156,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 333,
+          "passed": true,
+          "standardized_residual": -0.5197436673662975,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.004951493353048425,
+          "expected": 0.08554850664695157,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 362,
+          "passed": true,
+          "standardized_residual": 1.1196431899235124,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.0012985066469515388,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 337,
+          "passed": true,
+          "standardized_residual": -0.2936213422228715,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.002984177645341396,
+          "expected": 0.061765822354658606,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 259,
+          "passed": true,
+          "standardized_residual": 0.7840160072524834,
+          "tolerance": 0.02839389926245808
+        },
+        {
+          "discrepancy": 0.0006713800598970796,
+          "expected": 0.013828619940102921,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 58,
+          "passed": true,
+          "standardized_residual": 0.3636074863998129,
+          "tolerance": 0.014675092565646293
+        },
+        {
+          "discrepancy": -0.003828619940102921,
+          "expected": 0.013828619940102921,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 40,
+          "passed": true,
+          "standardized_residual": -2.073512390306069,
+          "tolerance": 0.014675092565646293
+        },
+        {
+          "discrepancy": 0.0006713800598970848,
+          "expected": 0.013828619940102916,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 58,
+          "passed": true,
+          "standardized_residual": 0.3636074863998157,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": -0.000669253472842592,
+          "expected": 0.002419253472842592,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 7,
+          "passed": true,
+          "standardized_residual": -0.861600442360438,
+          "tolerance": 0.007187293296952994
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        14
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.008465189120652639,
+          "expected": 0.29871518912065265,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1161,
+          "passed": true,
+          "standardized_residual": -1.1697439060502082,
+          "tolerance": 0.05240751874241869
+        },
+        {
+          "discrepancy": 1.5822354658689974e-05,
+          "expected": 0.16948417764534132,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 678,
+          "passed": true,
+          "standardized_residual": 0.0026672429451197366,
+          "tolerance": 0.043274707306277194
+        },
+        {
+          "discrepancy": 0.00826582235465867,
+          "expected": 0.16948417764534132,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 711,
+          "passed": true,
+          "standardized_residual": 1.3934055225445023,
+          "tolerance": 0.043274707306277194
+        },
+        {
+          "discrepancy": 0.00020149335304844862,
+          "expected": 0.08554850664695156,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 343,
+          "passed": true,
+          "standardized_residual": 0.045562145492259766,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.0010485066469515664,
+          "expected": 0.08554850664695157,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 338,
+          "passed": true,
+          "standardized_residual": -0.23709076093702203,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.003951493353048452,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 358,
+          "passed": true,
+          "standardized_residual": 0.8935208647800957,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.0020158223546586085,
+          "expected": 0.061765822354658606,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 239,
+          "passed": true,
+          "standardized_residual": -0.5296055334698202,
+          "tolerance": 0.02839389926245808
+        },
+        {
+          "discrepancy": -0.0023286199401029214,
+          "expected": 0.013828619940102921,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 46,
+          "passed": true,
+          "standardized_residual": -1.2611390980707753,
+          "tolerance": 0.014675092565646293
+        },
+        {
+          "discrepancy": 0.0041713800598970775,
+          "expected": 0.013828619940102921,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 72,
+          "passed": true,
+          "standardized_residual": 2.259145168282164,
+          "tolerance": 0.014675092565646293
+        },
+        {
+          "discrepancy": -0.0035786199401029156,
+          "expected": 0.013828619940102916,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 41,
+          "passed": true,
+          "standardized_residual": -1.938116841600184,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": 0.0008307465271574078,
+          "expected": 0.002419253472842592,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 13,
+          "passed": true,
+          "standardized_residual": 1.069507450216204,
+          "tolerance": 0.007187293296952994
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        15
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.029375000000000095,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 785,
+          "passed": true,
+          "standardized_residual": -2.6600518558621977,
+          "tolerance": 0.08080112461787022
+        },
+        {
+          "discrepancy": 0.004392857142857143,
+          "expected": 0.09910714285714285,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 207,
+          "passed": true,
+          "standardized_residual": 0.6574655902253577,
+          "tolerance": 0.05027050853636296
+        },
+        {
+          "discrepancy": 0.004892857142857143,
+          "expected": 0.09910714285714285,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 208,
+          "passed": true,
+          "standardized_residual": 0.7322990720396261,
+          "tolerance": 0.05027050853636296
+        },
+        {
+          "discrepancy": 0.000940476190476193,
+          "expected": 0.05505952380952381,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 112,
+          "passed": true,
+          "standardized_residual": 0.1843929665699084,
+          "tolerance": 0.039202735607528884
+        },
+        {
+          "discrepancy": 0.0014404761904762003,
+          "expected": 0.0550595238095238,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 113,
+          "passed": true,
+          "standardized_residual": 0.2824246703159368,
+          "tolerance": 0.039202735607528884
+        },
+        {
+          "discrepancy": 0.0084404761904762,
+          "expected": 0.0550595238095238,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 127,
+          "passed": true,
+          "standardized_residual": 1.6548685227603144,
+          "tolerance": 0.039202735607528884
+        },
+        {
+          "discrepancy": 0.0018571428571429183,
+          "expected": 0.1321428571428571,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 268,
+          "passed": true,
+          "standardized_residual": 0.24525300798730215,
+          "tolerance": 0.056506485452253855
+        },
+        {
+          "discrepancy": 0.0034761904761904903,
+          "expected": 0.022023809523809508,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 51,
+          "passed": true,
+          "standardized_residual": 1.0592737282558626,
+          "tolerance": 0.026471714188927596
+        },
+        {
+          "discrepancy": 0.004976190476190478,
+          "expected": 0.022023809523809522,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 54,
+          "passed": true,
+          "standardized_residual": 1.5163575972977696,
+          "tolerance": 0.026471714188927603
+        },
+        {
+          "discrepancy": -0.0020238095238095145,
+          "expected": 0.022023809523809515,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 40,
+          "passed": true,
+          "standardized_residual": -0.6167004582311475,
+          "tolerance": 0.0264717141889276
+        },
+        {
+          "discrepancy": 0.000982142857142855,
+          "expected": 0.016517857142857147,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 35,
+          "passed": true,
+          "standardized_residual": 0.34461134279916955,
+          "tolerance": 0.023450010769107372
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        16
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -8.754094958872382e-18,
+          "expected": 8.754094958872382e-18,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -1.8712664116979583e-07,
+          "tolerance": 0.0017500003274716221
+        },
+        {
+          "discrepancy": 0.009321428571166746,
+          "expected": 0.17142857142883325,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 723,
+          "passed": true,
+          "standardized_residual": 1.564249021051181,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": 0.0005714285711667932,
+          "expected": 0.1714285714288332,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 688,
+          "passed": true,
+          "standardized_residual": 0.0958926602530892,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": -0.001988095238096163,
+          "expected": 0.09523809523809616,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 373,
+          "passed": true,
+          "standardized_residual": -0.42834596199574926,
+          "tolerance": 0.03423931448269669
+        },
+        {
+          "discrepancy": 0.001011904761903909,
+          "expected": 0.0952380952380961,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 385,
+          "passed": true,
+          "standardized_residual": 0.2180203998179106,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": -0.005488095238096097,
+          "expected": 0.0952380952380961,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 359,
+          "passed": true,
+          "standardized_residual": -1.1824400507783204,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": -0.011321428570905012,
+          "expected": 0.228571428570905,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 869,
+          "passed": true,
+          "standardized_residual": -1.7051885009610614,
+          "tolerance": 0.04822580015445154
+        },
+        {
+          "discrepancy": 0.0024047619046325547,
+          "expected": 0.03809523809536745,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 162,
+          "passed": true,
+          "standardized_residual": 0.7945124290595036,
+          "tolerance": 0.02293699810946215
+        },
+        {
+          "discrepancy": 0.0029047619046326037,
+          "expected": 0.0380952380953674,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 164,
+          "passed": true,
+          "standardized_residual": 0.9597080826352337,
+          "tolerance": 0.022936998109462134
+        },
+        {
+          "discrepancy": 0.0014047619046325677,
+          "expected": 0.03809523809536743,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 158,
+          "passed": true,
+          "standardized_residual": 0.4641211219080815,
+          "tolerance": 0.022936998109462148
+        },
+        {
+          "discrepancy": 0.0011785714289616785,
+          "expected": 0.02857142857103832,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 119,
+          "passed": true,
+          "standardized_residual": 0.44741906940209397,
+          "tolerance": 0.020189088914463554
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        17
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -8.754094958872382e-18,
+          "expected": 8.754094958872382e-18,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -1.8712664116979583e-07,
+          "tolerance": 0.0017500003274716221
+        },
+        {
+          "discrepancy": 0.011071428571166747,
+          "expected": 0.17142857142883325,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 730,
+          "passed": true,
+          "standardized_residual": 1.8579202932108012,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": -0.005428571428833184,
+          "expected": 0.1714285714288332,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 664,
+          "passed": true,
+          "standardized_residual": -0.910980272865604,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": -0.0017380952380961628,
+          "expected": 0.09523809523809616,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 374,
+          "passed": true,
+          "standardized_residual": -0.37448209851127884,
+          "tolerance": 0.03423931448269669
+        },
+        {
+          "discrepancy": 0.009761904761903903,
+          "expected": 0.0952380952380961,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 420,
+          "passed": true,
+          "standardized_residual": 2.1032556217743723,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": -0.004988095238096096,
+          "expected": 0.0952380952380961,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 361,
+          "passed": true,
+          "standardized_residual": -1.0747123238093794,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": 0.002428571429095,
+          "expected": 0.228571428570905,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 924,
+          "passed": true,
+          "standardized_residual": 0.365781760554298,
+          "tolerance": 0.04822580015445154
+        },
+        {
+          "discrepancy": -0.0025952380953674498,
+          "expected": 0.03809523809536745,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 142,
+          "passed": true,
+          "standardized_residual": -0.85744410669763,
+          "tolerance": 0.02293699810946215
+        },
+        {
+          "discrepancy": -0.0028452380953674014,
+          "expected": 0.0380952380953674,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 141,
+          "passed": true,
+          "standardized_residual": -0.9400419334854713,
+          "tolerance": 0.022936998109462134
+        },
+        {
+          "discrepancy": -0.005095238095367431,
+          "expected": 0.03809523809536743,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 132,
+          "passed": true,
+          "standardized_residual": -1.6834223745761903,
+          "tolerance": 0.022936998109462148
+        },
+        {
+          "discrepancy": -0.0005714285710383196,
+          "expected": 0.02857142857103832,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 112,
+          "passed": true,
+          "standardized_residual": -0.21693045767194347,
+          "tolerance": 0.020189088914463554
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        18
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -6.544329852890809e-13,
+          "expected": 6.544329852890809e-13,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -3.6178252729768724e-05,
+          "tolerance": 0.0035001266238845544
+        },
+        {
+          "discrepancy": 0.0030714285715404965,
+          "expected": 0.1714285714284595,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 349,
+          "passed": true,
+          "standardized_residual": 0.36445913320956114,
+          "tolerance": 0.06249152481499523
+        },
+        {
+          "discrepancy": -0.005928571428459567,
+          "expected": 0.17142857142845958,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 331,
+          "passed": true,
+          "standardized_residual": -0.7034908849934992,
+          "tolerance": 0.062491524814995245
+        },
+        {
+          "discrepancy": -0.011738095238033028,
+          "expected": 0.09523809523803303,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 167,
+          "passed": true,
+          "standardized_residual": -1.7882989565122236,
+          "tolerance": 0.04944682917362065
+        },
+        {
+          "discrepancy": 0.006261904761966988,
+          "expected": 0.09523809523803302,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 203,
+          "passed": true,
+          "standardized_residual": 0.9540012689044244,
+          "tolerance": 0.04944682917362064
+        },
+        {
+          "discrepancy": 0.0017619047619669148,
+          "expected": 0.09523809523803309,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 194,
+          "passed": true,
+          "standardized_residual": 0.2684262125502517,
+          "tolerance": 0.049446829173620664
+        },
+        {
+          "discrepancy": -0.011071428571279268,
+          "expected": 0.22857142857127927,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 435,
+          "passed": true,
+          "standardized_residual": -1.1791249501691026,
+          "tolerance": 0.06922670690060484
+        },
+        {
+          "discrepancy": 0.004904761904786774,
+          "expected": 0.03809523809521322,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 86,
+          "passed": true,
+          "standardized_residual": 1.1458599606928799,
+          "tolerance": 0.033462940072316254
+        },
+        {
+          "discrepancy": 0.004904761904786767,
+          "expected": 0.03809523809521323,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 86,
+          "passed": true,
+          "standardized_residual": 1.1458599606928783,
+          "tolerance": 0.033462940072316254
+        },
+        {
+          "discrepancy": 0.005904761904786747,
+          "expected": 0.03809523809521325,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 88,
+          "passed": true,
+          "standardized_residual": 1.3794818944251885,
+          "tolerance": 0.03346294007231626
+        },
+        {
+          "discrepancy": 0.0019285714285900736,
+          "expected": 0.028571428571409926,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 61,
+          "passed": true,
+          "standardized_residual": 0.517701367477144,
+          "tolerance": 0.02957680962080234
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        19
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.00030063323400597586,
+          "expected": 0.46819936676599405,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1874,
+          "passed": true,
+          "standardized_residual": 0.038104577303014926,
+          "tolerance": 0.05697781741697271
+        },
+        {
+          "discrepancy": -0.0028243667659939506,
+          "expected": 0.04632436676599395,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 174,
+          "passed": true,
+          "standardized_residual": -0.8498572806383872,
+          "tolerance": 0.025013397057805517
+        },
+        {
+          "discrepancy": 0.0022014933530484504,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 351,
+          "passed": true,
+          "standardized_residual": 0.49780679577910564,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.0009514933530484354,
+          "expected": 0.08554850664695156,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 346,
+          "passed": true,
+          "standardized_residual": 0.21515388934982382,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.0034514933530484515,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 356,
+          "passed": true,
+          "standardized_residual": 0.7804597022083842,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.002425633234006047,
+          "expected": 0.18492563323400604,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 730,
+          "passed": true,
+          "standardized_residual": -0.3951463322014131,
+          "tolerance": 0.04471998669694753
+        },
+        {
+          "discrepancy": 0.0004213800598970828,
+          "expected": 0.013828619940102918,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 57,
+          "passed": true,
+          "standardized_residual": 0.22821193769393233,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": -0.0015786199401029172,
+          "expected": 0.013828619940102918,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 49,
+          "passed": true,
+          "standardized_residual": -0.8549524519531263,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": -0.0005786199401029146,
+          "expected": 0.013828619940102914,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 53,
+          "passed": true,
+          "standardized_residual": -0.3133702571295956,
+          "tolerance": 0.01467509256564629
+        },
+        {
+          "discrepancy": 8.074652715740847e-05,
+          "expected": 0.0024192534728425916,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 10,
+          "passed": true,
+          "standardized_residual": 0.1039535039278838,
+          "tolerance": 0.007187293296952993
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        20
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.004550633234005952,
+          "expected": 0.46819936676599405,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1891,
+          "passed": true,
+          "standardized_residual": 0.5767823920604928,
+          "tolerance": 0.05697781741697271
+        },
+        {
+          "discrepancy": -0.0018243667659939497,
+          "expected": 0.04632436676599395,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 178,
+          "passed": true,
+          "standardized_residual": -0.5489553967644965,
+          "tolerance": 0.025013397057805517
+        },
+        {
+          "discrepancy": 0.00170149335304845,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 349,
+          "passed": true,
+          "standardized_residual": 0.38474563320739413,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": 0.007701493353048441,
+          "expected": 0.08554850664695156,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 373,
+          "passed": true,
+          "standardized_residual": 1.7414795840679285,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.008048506646951545,
+          "expected": 0.08554850664695154,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 310,
+          "passed": true,
+          "standardized_residual": -1.8199470369409763,
+          "tolerance": 0.03270669565382413
+        },
+        {
+          "discrepancy": -0.002425633234006047,
+          "expected": 0.18492563323400604,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 730,
+          "passed": true,
+          "standardized_residual": -0.3951463322014131,
+          "tolerance": 0.04471998669694753
+        },
+        {
+          "discrepancy": 0.000671380059897083,
+          "expected": 0.013828619940102918,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 58,
+          "passed": true,
+          "standardized_residual": 0.36360748639981477,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": -0.0020786199401029177,
+          "expected": 0.013828619940102918,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 47,
+          "passed": true,
+          "standardized_residual": -1.125743549364891,
+          "tolerance": 0.014675092565646291
+        },
+        {
+          "discrepancy": 0.00042138005989708627,
+          "expected": 0.013828619940102914,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 57,
+          "passed": true,
+          "standardized_residual": 0.22821193769393425,
+          "tolerance": 0.01467509256564629
+        },
+        {
+          "discrepancy": -0.0006692534728425915,
+          "expected": 0.0024192534728425916,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 7,
+          "passed": true,
+          "standardized_residual": -0.8616004423604375,
+          "tolerance": 0.007187293296952993
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        21
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": -0.0014821428571430983,
+          "expected": 0.5209821428571431,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1039,
+          "passed": true,
+          "standardized_residual": -0.1326837668578109,
+          "tolerance": 0.08169343877325962
+        },
+        {
+          "discrepancy": -0.0026071428571428634,
+          "expected": 0.09910714285714287,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 193,
+          "passed": true,
+          "standardized_residual": -0.39020315517440024,
+          "tolerance": 0.05027050853636296
+        },
+        {
+          "discrepancy": -0.004059523809523818,
+          "expected": 0.055059523809523815,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 102,
+          "passed": true,
+          "standardized_residual": -0.7959240708903635,
+          "tolerance": 0.03920273560752889
+        },
+        {
+          "discrepancy": -5.95238095238218e-05,
+          "expected": 0.05505952380952382,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 110,
+          "passed": true,
+          "standardized_residual": -0.011670440922148475,
+          "tolerance": 0.03920273560752889
+        },
+        {
+          "discrepancy": 0.0004404761904761925,
+          "expected": 0.05505952380952381,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 111,
+          "passed": true,
+          "standardized_residual": 0.08636126282388132,
+          "tolerance": 0.039202735607528884
+        },
+        {
+          "discrepancy": -0.003142857142857114,
+          "expected": 0.13214285714285712,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 258,
+          "passed": true,
+          "standardized_residual": -0.4150435519784938,
+          "tolerance": 0.056506485452253855
+        },
+        {
+          "discrepancy": 0.003976190476190484,
+          "expected": 0.022023809523809515,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 52,
+          "passed": true,
+          "standardized_residual": 1.2116350179364976,
+          "tolerance": 0.0264717141889276
+        },
+        {
+          "discrepancy": -0.0010238095238095275,
+          "expected": 0.02202380952380953,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 42,
+          "passed": true,
+          "standardized_residual": -0.31197787886987705,
+          "tolerance": 0.026471714188927603
+        },
+        {
+          "discrepancy": 0.004976190476190478,
+          "expected": 0.022023809523809522,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 54,
+          "passed": true,
+          "standardized_residual": 1.5163575972977696,
+          "tolerance": 0.026471714188927603
+        },
+        {
+          "discrepancy": 0.0029821428571428533,
+          "expected": 0.016517857142857147,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 39,
+          "passed": true,
+          "standardized_residual": 1.046365349953843,
+          "tolerance": 0.023450010769107372
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        22
+      ],
+      "tau": 0.1726092434710685
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.00607142857116677,
+          "expected": 0.17142857142883322,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 710,
+          "passed": true,
+          "standardized_residual": 1.018859515611891,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": -0.009678571428178712,
+          "expected": 0.17142857142817872,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 647,
+          "passed": true,
+          "standardized_residual": -1.6241819337173116,
+          "tolerance": 0.043463307229190534
+        },
+        {
+          "discrepancy": -0.008738095238096127,
+          "expected": 0.09523809523809612,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 346,
+          "passed": true,
+          "standardized_residual": -1.8826702760764418,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": 0.0002619047619039361,
+          "expected": 0.09523809523809607,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 382,
+          "passed": true,
+          "standardized_residual": 0.05642880936450533,
+          "tolerance": 0.034239314482696674
+        },
+        {
+          "discrepancy": 0.014011904761903934,
+          "expected": 0.09523809523809607,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 437,
+          "passed": true,
+          "standardized_residual": 3.018941301010376,
+          "tolerance": 0.034239314482696674
+        },
+        {
+          "discrepancy": -0.0003214285715593401,
+          "expected": 0.22857142857155935,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 913,
+          "passed": true,
+          "standardized_residual": -0.04841229184727883,
+          "tolerance": 0.04822580015449836
+        },
+        {
+          "discrepancy": -0.00409523809536743,
+          "expected": 0.03809523809536743,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 136,
+          "passed": true,
+          "standardized_residual": -1.3530310674247634,
+          "tolerance": 0.022936998109462148
+        },
+        {
+          "discrepancy": 0.0029047619046326176,
+          "expected": 0.038095238095367384,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 164,
+          "passed": true,
+          "standardized_residual": 0.9597080826352383,
+          "tolerance": 0.022936998109462134
+        },
+        {
+          "discrepancy": 0.0001547619046325735,
+          "expected": 0.038095238095367426,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 153,
+          "passed": true,
+          "standardized_residual": 0.05113198796880037,
+          "tolerance": 0.022936998109462144
+        },
+        {
+          "discrepancy": -0.0005714285710383023,
+          "expected": 0.028571428571038303,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 112,
+          "passed": true,
+          "standardized_residual": -0.21693045767193694,
+          "tolerance": 0.020189088914463547
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        23
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.0018214285711667666,
+          "expected": 0.17142857142883322,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 693,
+          "passed": true,
+          "standardized_residual": 0.30565785465281325,
+          "tolerance": 0.04346330722925368
+        },
+        {
+          "discrepancy": -0.0001785714281787032,
+          "expected": 0.17142857142817872,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 685,
+          "passed": true,
+          "standardized_residual": -0.029966456276959638,
+          "tolerance": 0.043463307229190534
+        },
+        {
+          "discrepancy": 0.0012619047619038815,
+          "expected": 0.09523809523809612,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 386,
+          "passed": true,
+          "standardized_residual": 0.27188426330237503,
+          "tolerance": 0.03423931448269668
+        },
+        {
+          "discrepancy": -0.003238095238096067,
+          "expected": 0.09523809523809607,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 368,
+          "passed": true,
+          "standardized_residual": -0.6976652794180808,
+          "tolerance": 0.034239314482696674
+        },
+        {
+          "discrepancy": 0.00476190476190394,
+          "expected": 0.09523809523809607,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 400,
+          "passed": true,
+          "standardized_residual": 1.025978352084973,
+          "tolerance": 0.034239314482696674
+        },
+        {
+          "discrepancy": -0.005571428571559345,
+          "expected": 0.22857142857155935,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 892,
+          "passed": true,
+          "standardized_residual": -0.8391463916978013,
+          "tolerance": 0.04822580015449836
+        },
+        {
+          "discrepancy": -0.002845238095367436,
+          "expected": 0.03809523809536743,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 141,
+          "passed": true,
+          "standardized_residual": -0.9400419334854823,
+          "tolerance": 0.022936998109462148
+        },
+        {
+          "discrepancy": 0.0016547619046326165,
+          "expected": 0.038095238095367384,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 159,
+          "passed": true,
+          "standardized_residual": 0.5467189486959546,
+          "tolerance": 0.022936998109462134
+        },
+        {
+          "discrepancy": -0.00034523809536742694,
+          "expected": 0.038095238095367426,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 151,
+          "passed": true,
+          "standardized_residual": -0.11406366560691304,
+          "tolerance": 0.022936998109462144
+        },
+        {
+          "discrepancy": 0.002678571428961697,
+          "expected": 0.028571428571038303,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 125,
+          "passed": true,
+          "standardized_residual": 1.0168615211798484,
+          "tolerance": 0.020189088914463547
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        24
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": -0.0024285714291139016,
+          "expected": 0.1714285714291139,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 338,
+          "passed": true,
+          "standardized_residual": -0.2881769891028532,
+          "tolerance": 0.062491524815084534
+        },
+        {
+          "discrepancy": -0.007928571428459569,
+          "expected": 0.17142857142845958,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 327,
+          "passed": true,
+          "standardized_residual": -0.9408131112608444,
+          "tolerance": 0.062491524814995245
+        },
+        {
+          "discrepancy": 0.002761904761966985,
+          "expected": 0.09523809523803302,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 196,
+          "passed": true,
+          "standardized_residual": 0.42077622507340945,
+          "tolerance": 0.04944682917362064
+        },
+        {
+          "discrepancy": 0.002761904761966999,
+          "expected": 0.095238095238033,
+          "impossible": false,
+          "mask": 8,
+          "observed_count": 196,
+          "passed": true,
+          "standardized_residual": 0.4207762250734116,
+          "tolerance": 0.04944682917362064
+        },
+        {
+          "discrepancy": -0.00023809523803308696,
+          "expected": 0.09523809523803309,
+          "impossible": false,
+          "mask": 16,
+          "observed_count": 190,
+          "passed": true,
+          "standardized_residual": -0.036273812496042446,
+          "tolerance": 0.049446829173620664
+        },
+        {
+          "discrepancy": -0.00207142857127926,
+          "expected": 0.22857142857127927,
+          "impossible": false,
+          "mask": 3,
+          "observed_count": 453,
+          "passed": true,
+          "standardized_residual": -0.2206104745348407,
+          "tolerance": 0.06922670690060484
+        },
+        {
+          "discrepancy": -0.0030952380952132194,
+          "expected": 0.03809523809521322,
+          "impossible": false,
+          "mask": 12,
+          "observed_count": 70,
+          "passed": true,
+          "standardized_residual": -0.7231155091656404,
+          "tolerance": 0.033462940072316254
+        },
+        {
+          "discrepancy": 0.005904761904786768,
+          "expected": 0.03809523809521323,
+          "impossible": false,
+          "mask": 20,
+          "observed_count": 88,
+          "passed": true,
+          "standardized_residual": 1.3794818944251936,
+          "tolerance": 0.033462940072316254
+        },
+        {
+          "discrepancy": -9.52380952132445e-05,
+          "expected": 0.038095238095213244,
+          "impossible": false,
+          "mask": 24,
+          "observed_count": 76,
+          "passed": true,
+          "standardized_residual": -0.02224970796870053,
+          "tolerance": 0.03346294007231626
+        },
+        {
+          "discrepancy": 0.004428571428590076,
+          "expected": 0.028571428571409926,
+          "impossible": false,
+          "mask": 28,
+          "observed_count": 66,
+          "passed": true,
+          "standardized_residual": 1.1887957327188063,
+          "tolerance": 0.02957680962080234
+        }
+      ],
+      "graph_id": "k23_balanced",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        25
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": null,
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.005833333333333329,
+          "expected": 0.16666666666666666,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 690,
+          "passed": true,
+          "standardized_residual": 0.9899494936611658,
+          "tolerance": 0.04299789556921527
+        },
+        {
+          "discrepancy": 0.0004166666666666763,
+          "expected": 0.3333333333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1335,
+          "passed": true,
+          "standardized_residual": 0.05590169943749604,
+          "tolerance": 0.053924919474995094
+        },
+        {
+          "discrepancy": -0.004916666666666625,
+          "expected": 0.16666666666666663,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 647,
+          "passed": true,
+          "standardized_residual": -0.8343860018001191,
+          "tolerance": 0.042997895569215266
+        },
+        {
+          "discrepancy": -0.001333333333333353,
+          "expected": 0.33333333333333337,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1328,
+          "passed": true,
+          "standardized_residual": -0.1788854381999858,
+          "tolerance": 0.053924919474995094
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": null,
+      "sampler": "stationary",
+      "samples": 4000,
+      "spawn_key": [
+        26
+      ],
+      "tau": null
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.0077658504161701725,
+          "expected": 0.27401585041617016,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1065,
+          "passed": true,
+          "standardized_residual": -1.1012035546920482,
+          "tolerance": 0.051115035811560974
+        },
+        {
+          "discrepancy": 0.012823066944113393,
+          "expected": 0.1949269330558866,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 831,
+          "passed": true,
+          "standardized_residual": 2.047237986967702,
+          "tolerance": 0.04559515585398321
+        },
+        {
+          "discrepancy": -0.011494716527943177,
+          "expected": 0.2419947165279432,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 922,
+          "passed": true,
+          "standardized_residual": -1.697419561458036,
+          "tolerance": 0.04915313916642198
+        },
+        {
+          "discrepancy": -0.0006769330558865638,
+          "expected": 0.19492693305588657,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 777,
+          "passed": true,
+          "standardized_residual": -0.10807422847318868,
+          "tolerance": 0.0455951558539832
+        },
+        {
+          "discrepancy": 0.0071144330558866875,
+          "expected": 0.09413556694411332,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 405,
+          "passed": true,
+          "standardized_residual": 1.5408551612778019,
+          "tolerance": 0.03407038457781312
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        27
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.012015850416170148,
+          "expected": 0.27401585041617016,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1048,
+          "passed": true,
+          "standardized_residual": -1.7038568195162294,
+          "tolerance": 0.051115035811560974
+        },
+        {
+          "discrepancy": 0.0050730669441134135,
+          "expected": 0.1949269330558866,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 800,
+          "passed": true,
+          "standardized_residual": 0.8099291225479308,
+          "tolerance": 0.04559515585398321
+        },
+        {
+          "discrepancy": 0.003255283472056808,
+          "expected": 0.2419947165279432,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 981,
+          "passed": true,
+          "standardized_residual": 0.48070622969499077,
+          "tolerance": 0.04915313916642198
+        },
+        {
+          "discrepancy": 0.001323066944113438,
+          "expected": 0.19492693305588657,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 785,
+          "passed": true,
+          "standardized_residual": 0.21123128492546317,
+          "tolerance": 0.0455951558539832
+        },
+        {
+          "discrepancy": 0.0023644330558866833,
+          "expected": 0.09413556694411332,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 386,
+          "passed": true,
+          "standardized_residual": 0.512092650115572,
+          "tolerance": 0.03407038457781312
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        28
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.011375000000000135,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 821,
+          "passed": true,
+          "standardized_residual": -1.0300626335466472,
+          "tolerance": 0.08080112461787022
+        },
+        {
+          "discrepancy": 0.002645833333333389,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 198,
+          "passed": true,
+          "standardized_residual": 0.40099883080896337,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": -0.012208333333333293,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 361,
+          "passed": true,
+          "standardized_residual": -1.3842224675179582,
+          "tolerance": 0.06523742685058995
+        },
+        {
+          "discrepancy": 0.010145833333333382,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 213,
+          "passed": true,
+          "standardized_residual": 1.5376884299524567,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": 0.0107916666666667,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 407,
+          "passed": true,
+          "standardized_residual": 1.2235959695807284,
+          "tolerance": 0.06523742685058995
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        29
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.013989093102012507,
+          "tolerance": 0.0017744809117308255
+        },
+        {
+          "discrepancy": 0.002576677644009734,
+          "expected": 0.16667332235599028,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 677,
+          "passed": true,
+          "standardized_residual": 0.437269711732927,
+          "tolerance": 0.04299855443700275
+        },
+        {
+          "discrepancy": 0.003666682974559743,
+          "expected": 0.3333333170254403,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1348,
+          "passed": true,
+          "standardized_residual": 0.49193714900024715,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": 0.00032667764400973187,
+          "expected": 0.16667332235599028,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 668,
+          "passed": true,
+          "standardized_residual": 0.05543814902799986,
+          "tolerance": 0.04299855443700275
+        },
+        {
+          "discrepancy": -0.0065699893389000175,
+          "expected": 0.3333199893389,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1307,
+          "passed": true,
+          "standardized_residual": -0.8814653884929865,
+          "tolerance": 0.0539243972851023
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        30
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.013989093102012507,
+          "tolerance": 0.0017744809117308255
+        },
+        {
+          "discrepancy": -0.003923322355990272,
+          "expected": 0.16667332235599028,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 651,
+          "passed": true,
+          "standardized_residual": -0.665799247192418,
+          "tolerance": 0.04299855443700275
+        },
+        {
+          "discrepancy": -0.004333317025440264,
+          "expected": 0.3333333170254403,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1316,
+          "passed": true,
+          "standardized_residual": -0.5813754933272544,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": 0.0020766776440097334,
+          "expected": 0.16667332235599028,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 675,
+          "passed": true,
+          "standardized_residual": 0.3524182533540543,
+          "tolerance": 0.04299855443700275
+        },
+        {
+          "discrepancy": 0.006180010661100022,
+          "expected": 0.3333199893389,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1358,
+          "passed": true,
+          "standardized_residual": 0.8291437348343358,
+          "tolerance": 0.0539243972851023
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        31
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -1.3376610219310356e-05,
+          "expected": 1.3376610219310356e-05,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.1635652111874947,
+          "tolerance": 0.004072470581337967
+        },
+        {
+          "discrepancy": -0.00766443723162985,
+          "expected": 0.16666443723162985,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 318,
+          "passed": true,
+          "standardized_residual": -0.9197373890126284,
+          "tolerance": 0.06183302121054938
+        },
+        {
+          "discrepancy": 0.010171125536740433,
+          "expected": 0.3333288744632596,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 687,
+          "passed": true,
+          "standardized_residual": 0.9649209187993879,
+          "tolerance": 0.07728623198030744
+        },
+        {
+          "discrepancy": -0.007664437231629712,
+          "expected": 0.16666443723162971,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 318,
+          "passed": true,
+          "standardized_residual": -0.9197373890126121,
+          "tolerance": 0.06183302121054936
+        },
+        {
+          "discrepancy": 0.005171125536740151,
+          "expected": 0.33332887446325987,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 677,
+          "passed": true,
+          "standardized_residual": 0.4905776834740901,
+          "tolerance": 0.07728623198030747
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        32
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.007692783472056763,
+          "expected": 0.46894278347205676,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1845,
+          "passed": true,
+          "standardized_residual": -0.974951290239464,
+          "tolerance": 0.056982999682651865
+        },
+        {
+          "discrepancy": -0.011494716527943177,
+          "expected": 0.2419947165279432,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 922,
+          "passed": true,
+          "standardized_residual": -1.697419561458036,
+          "tolerance": 0.04915313916642198
+        },
+        {
+          "discrepancy": 0.004432216527943331,
+          "expected": 0.047067783472056667,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 206,
+          "passed": true,
+          "standardized_residual": 1.3236040466880745,
+          "tolerance": 0.025190178936620393
+        },
+        {
+          "discrepancy": 0.01475528347205668,
+          "expected": 0.2419947165279433,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1027,
+          "passed": true,
+          "standardized_residual": 2.1789059990685193,
+          "tolerance": 0.04915313916642199
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        33
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.001692783472056758,
+          "expected": 0.46894278347205676,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1869,
+          "passed": true,
+          "standardized_residual": -0.21453631655857922,
+          "tolerance": 0.056982999682651865
+        },
+        {
+          "discrepancy": 0.006255283472056811,
+          "expected": 0.2419947165279432,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 993,
+          "passed": true,
+          "standardized_residual": 0.9237148651837428,
+          "tolerance": 0.04915313916642198
+        },
+        {
+          "discrepancy": -0.0015677834720566677,
+          "expected": 0.047067783472056667,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 182,
+          "passed": true,
+          "standardized_residual": -0.4681911487992667,
+          "tolerance": 0.025190178936620393
+        },
+        {
+          "discrepancy": -0.0029947165279433086,
+          "expected": 0.2419947165279433,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 956,
+          "passed": true,
+          "standardized_residual": -0.4422284275732589,
+          "tolerance": 0.04915313916642199
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        34
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": -0.004729166666666673,
+          "expected": 0.5182291666666666,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1027,
+          "passed": true,
+          "standardized_residual": -0.42327092727456056,
+          "tolerance": 0.08171034834550127
+        },
+        {
+          "discrepancy": -0.007208333333333289,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 371,
+          "passed": true,
+          "standardized_residual": -0.8173054159747647,
+          "tolerance": 0.06523742685058995
+        },
+        {
+          "discrepancy": 0.0021458333333333884,
+          "expected": 0.09635416666666662,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 197,
+          "passed": true,
+          "standardized_residual": 0.32521952419939704,
+          "tolerance": 0.04968675145753002
+        },
+        {
+          "discrepancy": 0.009791666666666643,
+          "expected": 0.19270833333333337,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 405,
+          "passed": true,
+          "standardized_residual": 1.1102125592720833,
+          "tolerance": 0.06523742685058995
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        35
+      ],
+      "tau": 0.4315231086776713
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.005076628720330684,
+          "expected": 0.16667337127966933,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 687,
+          "passed": true,
+          "standardized_residual": 0.8615185999847388,
+          "tolerance": 0.04299855928002517
+        },
+        {
+          "discrepancy": 0.009666682974559693,
+          "expected": 0.33333331702544033,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1372,
+          "passed": true,
+          "standardized_residual": 1.296921630745866,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": -0.009659994669450028,
+          "expected": 0.16665999466945003,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 628,
+          "passed": true,
+          "standardized_residual": -1.6393817084319384,
+          "tolerance": 0.042997235063290055
+        },
+        {
+          "discrepancy": -0.005083317025440293,
+          "expected": 0.3333333170254403,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1313,
+          "passed": true,
+          "standardized_residual": -0.6819985535454614,
+          "tolerance": 0.0539249188368478
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        36
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.007076628720330658,
+          "expected": 0.16667337127966933,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 695,
+          "passed": true,
+          "standardized_residual": 1.2009243936503466,
+          "tolerance": 0.04299855928002517
+        },
+        {
+          "discrepancy": 0.00041668297455965675,
+          "expected": 0.33333331702544033,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1335,
+          "passed": true,
+          "standardized_residual": 0.05590388805468849,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": 0.0033400053305499833,
+          "expected": 0.16665999466945003,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 680,
+          "passed": true,
+          "standardized_residual": 0.5668267770670055,
+          "tolerance": 0.042997235063290055
+        },
+        {
+          "discrepancy": -0.01083331702544027,
+          "expected": 0.3333333170254403,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 1290,
+          "passed": true,
+          "standardized_residual": -1.4534420152183494,
+          "tolerance": 0.0539249188368478
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        37
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": 0.006822186158150834,
+          "expected": 0.16667781384184915,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 347,
+          "passed": true,
+          "standardized_residual": 0.8186404383691459,
+          "tolerance": 0.061834893890890044
+        },
+        {
+          "discrepancy": 0.010671125536740433,
+          "expected": 0.33332887446325954,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 688,
+          "passed": true,
+          "standardized_residual": 1.012355242331915,
+          "tolerance": 0.07728623198030744
+        },
+        {
+          "discrepancy": -0.0036644372316296803,
+          "expected": 0.1666644372316297,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 326,
+          "passed": true,
+          "standardized_residual": -0.4397348206742436,
+          "tolerance": 0.061833021210549344
+        },
+        {
+          "discrepancy": -0.01382887446325981,
+          "expected": 0.3333288744632598,
+          "impossible": false,
+          "mask": 5,
+          "observed_count": 639,
+          "passed": true,
+          "standardized_residual": -1.3119266107619352,
+          "tolerance": 0.07728623198030746
+        }
+      ],
+      "graph_id": "p3_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        38
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": null,
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.011583333333333334,
+          "expected": 0.3333333333333333,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1287,
+          "passed": true,
+          "standardized_residual": -1.554067244362354,
+          "tolerance": 0.053924919474995094
+        },
+        {
+          "discrepancy": -8.333333333332416e-05,
+          "expected": 0.3333333333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1333,
+          "passed": true,
+          "standardized_residual": -0.011180339887497717,
+          "tolerance": 0.053924919474995094
+        },
+        {
+          "discrepancy": 0.011666666666666659,
+          "expected": 0.3333333333333333,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 1380,
+          "passed": true,
+          "standardized_residual": 1.5652475842498517,
+          "tolerance": 0.053924919474995094
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": null,
+      "sampler": "stationary",
+      "samples": 4000,
+      "spawn_key": [
+        39
+      ],
+      "tau": null
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.019124999999999892,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1764,
+          "passed": true,
+          "standardized_residual": 2.449224918765656,
+          "tolerance": 0.056410149410642395
+        },
+        {
+          "discrepancy": -0.011708333333333265,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 724,
+          "passed": true,
+          "standardized_residual": -1.877412008602148,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": 0.006041666666666695,
+          "expected": 0.19270833333333331,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 795,
+          "passed": true,
+          "standardized_residual": 0.9687713211648197,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": -0.013458333333333267,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 717,
+          "passed": true,
+          "standardized_residual": -2.1580216326636807,
+          "tolerance": 0.045404953179060584
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        40
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.0016250000000000986,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 1681,
+          "passed": true,
+          "standardized_residual": -0.20810407806506953,
+          "tolerance": 0.056410149410642395
+        },
+        {
+          "discrepancy": 0.0010416666666667462,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 775,
+          "passed": true,
+          "standardized_residual": 0.16702953813187743,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": -0.0027083333333333126,
+          "expected": 0.19270833333333331,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 760,
+          "passed": true,
+          "standardized_residual": -0.43427679914284484,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": 0.0032916666666667482,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 784,
+          "passed": true,
+          "standardized_residual": 0.5278133404967055,
+          "tolerance": 0.045404953179060584
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        41
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": -0.004375000000000129,
+          "expected": 0.4218750000000001,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 835,
+          "passed": true,
+          "standardized_residual": -0.39617793597948664,
+          "tolerance": 0.08080112461787022
+        },
+        {
+          "discrepancy": 0.0037916666666667487,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 393,
+          "passed": true,
+          "standardized_residual": 0.429912097420264,
+          "tolerance": 0.06523742685058993
+        },
+        {
+          "discrepancy": -0.003208333333333313,
+          "expected": 0.19270833333333331,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 379,
+          "passed": true,
+          "standardized_residual": -0.36377177474021316,
+          "tolerance": 0.06523742685058995
+        },
+        {
+          "discrepancy": 0.0037916666666667487,
+          "expected": 0.19270833333333326,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 393,
+          "passed": true,
+          "standardized_residual": 0.429912097420264,
+          "tolerance": 0.06523742685058993
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        42
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.013989093102012507,
+          "tolerance": 0.0017744809117308255
+        },
+        {
+          "discrepancy": -0.01733331702544022,
+          "expected": 0.3333333170254402,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1264,
+          "passed": true,
+          "standardized_residual": -2.325508537109437,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": 0.006916682974559885,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1361,
+          "passed": true,
+          "standardized_residual": 0.9279704099458135,
+          "tolerance": 0.053924918836847795
+        },
+        {
+          "discrepancy": 0.010416682974559888,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 1375,
+          "passed": true,
+          "standardized_residual": 1.3975446909640954,
+          "tolerance": 0.053924918836847795
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        43
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.013989093102012507,
+          "tolerance": 0.0017744809117308255
+        },
+        {
+          "discrepancy": 0.0014166829745597687,
+          "expected": 0.3333333170254402,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1339,
+          "passed": true,
+          "standardized_residual": 0.19006796834564108,
+          "tolerance": 0.0539249188368478
+        },
+        {
+          "discrepancy": 0.005416682974559883,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1355,
+          "passed": true,
+          "standardized_residual": 0.7267242895094068,
+          "tolerance": 0.053924918836847795
+        },
+        {
+          "discrepancy": -0.0068333170254401,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 1306,
+          "passed": true,
+          "standardized_residual": -0.9167856940545764,
+          "tolerance": 0.053924918836847795
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        44
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": -4.8923679060666983e-08,
+          "expected": 4.8923679060666983e-08,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": -0.009891782595082999,
+          "tolerance": 0.003534621237388992
+        },
+        {
+          "discrepancy": -0.003333317025440208,
+          "expected": 0.3333333170254402,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 660,
+          "passed": true,
+          "standardized_residual": -0.31622622278199225,
+          "tolerance": 0.07728647783478564
+        },
+        {
+          "discrepancy": 0.003166682974559909,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 673,
+          "passed": true,
+          "standardized_residual": 0.3004179284929784,
+          "tolerance": 0.07728647783478564
+        },
+        {
+          "discrepancy": 0.00016668297455990633,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 667,
+          "passed": true,
+          "standardized_residual": 0.01581293559684294,
+          "tolerance": 0.07728647783478564
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 0,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        45
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.009583333333333277,
+          "expected": 0.6145833333333333,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 2420,
+          "passed": true,
+          "standardized_residual": -1.2453486524453643,
+          "tolerance": 0.05561711038841069
+        },
+        {
+          "discrepancy": 0.017041666666666705,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 839,
+          "passed": true,
+          "standardized_residual": 2.7326032438373122,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": -0.007458333333333289,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 741,
+          "passed": true,
+          "standardized_residual": -1.195931493024144,
+          "tolerance": 0.045404953179060584
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        46
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": 0.006166666666666765,
+          "expected": 0.6145833333333333,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 2483,
+          "passed": true,
+          "standardized_residual": 0.8013547850518171,
+          "tolerance": 0.05561711038841069
+        },
+        {
+          "discrepancy": -0.006958333333333289,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 743,
+          "passed": true,
+          "standardized_residual": -1.1157573147208488,
+          "tolerance": 0.045404953179060584
+        },
+        {
+          "discrepancy": 0.0007916666666667183,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 774,
+          "passed": true,
+          "standardized_residual": 0.12694244898022541,
+          "tolerance": 0.045404953179060584
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        47
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "reference",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": 0.017916666666666692,
+          "expected": 0.6145833333333333,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1265,
+          "passed": true,
+          "standardized_residual": 1.64632880498622,
+          "tolerance": 0.07967959807713904
+        },
+        {
+          "discrepancy": 0.0002916666666667178,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 386,
+          "passed": true,
+          "standardized_residual": 0.033070161340025384,
+          "tolerance": 0.06523742685058995
+        },
+        {
+          "discrepancy": -0.0182083333333333,
+          "expected": 0.1927083333333333,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 349,
+          "passed": true,
+          "standardized_residual": -2.06452292936979,
+          "tolerance": 0.06523742685058995
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        48
+      ],
+      "tau": 0.28768207245178085
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.006583365949119291,
+          "expected": 0.3333333659491193,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1307,
+          "passed": true,
+          "standardized_residual": -0.8832512053733427,
+          "tolerance": 0.053924920751289455
+        },
+        {
+          "discrepancy": -0.004833317025440098,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1314,
+          "passed": true,
+          "standardized_residual": -0.648457533472701,
+          "tolerance": 0.053924918836847795
+        },
+        {
+          "discrepancy": 0.011416682974559889,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 1379,
+          "passed": true,
+          "standardized_residual": 1.5317087712550332,
+          "tolerance": 0.053924918836847795
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "age_transition",
+      "samples": 4000,
+      "spawn_key": [
+        49
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.00175
+        },
+        {
+          "discrepancy": -0.006833365949119263,
+          "expected": 0.3333333659491193,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 1306,
+          "passed": true,
+          "standardized_residual": -0.9167922242153609,
+          "tolerance": 0.053924920751289455
+        },
+        {
+          "discrepancy": 0.003916682974559882,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 1349,
+          "passed": true,
+          "standardized_residual": 0.5254781690730003,
+          "tolerance": 0.053924918836847795
+        },
+        {
+          "discrepancy": 0.002916682974559881,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 1345,
+          "passed": true,
+          "standardized_residual": 0.3913140887820626,
+          "tolerance": 0.053924918836847795
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "event_reference",
+      "samples": 4000,
+      "spawn_key": [
+        50
+      ],
+      "tau": 5.611001441099927
+    },
+    {
+      "duration": "c4_m512_gap",
+      "endpoints": [
+        {
+          "discrepancy": 0.0,
+          "expected": 0.0,
+          "impossible": false,
+          "mask": 0,
+          "observed_count": 0,
+          "passed": true,
+          "standardized_residual": 0.0,
+          "tolerance": 0.0035
+        },
+        {
+          "discrepancy": 0.0021666340508807447,
+          "expected": 0.3333333659491193,
+          "impossible": false,
+          "mask": 1,
+          "observed_count": 671,
+          "passed": true,
+          "standardized_residual": 0.205544948677802,
+          "tolerance": 0.07728648054221499
+        },
+        {
+          "discrepancy": 0.005666682974559911,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 2,
+          "observed_count": 678,
+          "passed": true,
+          "standardized_residual": 0.5375887559064246,
+          "tolerance": 0.07728647783478564
+        },
+        {
+          "discrepancy": -0.0078333170254401,
+          "expected": 0.3333333170254401,
+          "impossible": false,
+          "mask": 4,
+          "observed_count": 651,
+          "passed": true,
+          "standardized_residual": -0.743133712126185,
+          "tolerance": 0.07728647783478564
+        }
+      ],
+      "graph_id": "k3_unit",
+      "initial_mask": 1,
+      "sampler": "refresh",
+      "samples": 2000,
+      "spawn_key": [
+        51
+      ],
+      "tau": 5.611001441099927
+    }
+  ],
+  "counts": {
+    "age_transition": {
+      "age_redraws": 0,
+      "age_vectors": 64000,
+      "events": 0,
+      "null_events": 0,
+      "refresh_replacements": 0
+    },
+    "event_reference": {
+      "age_redraws": 0,
+      "age_vectors": 0,
+      "events": 798501,
+      "null_events": 263002,
+      "refresh_replacements": 0
+    },
+    "refresh": {
+      "age_redraws": 0,
+      "age_vectors": 25332,
+      "events": 0,
+      "null_events": 0,
+      "refresh_replacements": 25332
+    },
+    "stationary": {
+      "age_redraws": 0,
+      "age_vectors": 16000,
+      "events": 0,
+      "null_events": 0,
+      "refresh_replacements": 0
+    }
+  },
+  "draws": 176000,
+  "draws_by_sampler": {
+    "age_transition": 64000,
+    "event_reference": 64000,
+    "refresh": 32000,
+    "stationary": 16000
+  },
+  "impossible_endpoints": 0,
+  "key": "68a1bbfb4ab42eb5e3eac49ca0ac2c0e1643106010e6d884a3428d2df653c25b",
+  "ledger_measurement": "9317d4b65b2945c68d500a44dda057d5",
+  "ledger_reservation": "12bbd8c222d14f41bb5b838e23e21bb2",
+  "max_standardized_residual": 3.018941301010376,
+  "outcome": "passed",
+  "planned_draws": 176000,
+  "provenance": {
+    "code": {
+      "exact.py": "0447885c392c33eda9d33abc1ee7adbf0293deccc9bb1b13d0ce67cbf282a8d4",
+      "models.py": "58015a0320c0cb8711878afc1ee173184069d6dab0e7719e5defcc740c7ac972",
+      "sampler_validation.py": "7841d7fc29110e9234e1d11d27b87740828476476fa8cefc19181f03f253caeb",
+      "simulate.py": "08fc41957cd21551b3a9e92896c7c22ae54df14612532111b0dd8a3dbdd55735"
+    },
+    "config_sha256": "8d1790963402c3c8db3788dd5abf8986e34f112b8f7b805e5b9c151e6e74d3d1",
+    "dependencies": {
+      "lock_sha256": "82e02dde3f36185591a30c1b96065fd1a64e11f8e8773f980b8d0962f7b968c9",
+      "versions": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "threadpoolctl": "3.8.0"
+      }
+    },
+    "environment": {
+      "architecture": "arm64",
+      "numerical_backends": [],
+      "python": "3.12.9",
+      "system": "Darwin",
+      "thread_environment": {
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      }
+    },
+    "evidence": {
+      "oracles.json": "682b4f7d5e665279dfc81a94ef45dfc3c2a7ba5972fc43598e0f501082453268",
+      "source_subset.json": "add696363327001418318517959255387542c564aad001b60ca2fbc4258885ea"
+    },
+    "inputs": {
+      "manifest.json": "70c143aa5d5bca6800678fcfa9abdc0eef8faa3110988a45f52b95998a7f3311",
+      "revisable_memory_research.pdf": "638141eb5b3b5cdd1df74425b601fdbb3ee00b934a9e077888dd995db18cda08",
+      "revisable_memory_research.zip": "683f2bde9d6e5d41b4042a5664452fa6ec02ea8dd9d31269171d095209fc1f24"
+    },
+    "panel_sha256": "806c77ae5b06d911eee480a785550cc977969153333cd0e820d5050da65d75ac",
+    "seed": [
+      20261101,
+      0,
+      3
+    ]
+  },
+  "transition_draws_before_panel": 0
+}
