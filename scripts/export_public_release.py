@@ -26,8 +26,16 @@ SOURCES = (
     "inference_validation.py", "models.py", "report.py", "report_replay.py",
     "sampler_validation.py", "simulate.py", "tests_of_reversal.py", "verification.py",
 )
-TESTS = ("conftest.py", "test_exact.py", "test_external_adapter.py", "test_inference.py", "test_report.py",
-         "test_simulation.py")
+TESTS = (
+    "conftest.py", "test_dense_recording_acquisition.py", "test_dense_recording_calibration.py",
+    "test_exact.py", "test_external_adapter.py", "test_inference.py", "test_report.py", "test_simulation.py",
+)
+DENSE_RECORDING = (
+    "docs/superpowers/specs/2026-12-02-dense-recording-design.md",
+    "scripts/dense_recording_acquisition.py", "scripts/run_dense_recording.py",
+    "results/dense_recording/REPORT.md", "results/dense_recording/SHA256SUMS",
+    "results/dense_recording/counts_scores_decisions.npz", "results/dense_recording/summary.json",
+)
 CORRECTNESS = (
     "calibration.json", "calibration_worker_recheck.json", "inference_validation.json",
     "inference_validation_failed_f4e10260.json", "manifest.json", "oracles.json",
@@ -87,6 +95,7 @@ def _compact_files(protocol):
         *(f"src/time_arrow_challenge/{name}" for name in SOURCES),
         *(f"tests/{name}" for name in TESTS),
         "scripts/export_public_release.py", "scripts/verify_public_release.py",
+        *DENSE_RECORDING,
         "inputs/manifest.json",
         "results/REPORT.md", "results/baseline-provenance.json", "results/reproduction.json",
         "results/smoke.json", "results/final_tests.txt",

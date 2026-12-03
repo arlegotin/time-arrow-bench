@@ -5,23 +5,24 @@ title: "Time Arrow Bench: When four sites hide the arrow of time"
 authors:
   - family-names: Legotin
     given-names: Artem
-version: 0.1.0
-date-released: "2026-12-02"
-doi: "10.5281/zenodo.24763142"
+version: 0.2.0
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24774211"
 repository-code: "https://github.com/arlegotin/time-arrow-bench"
-url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.1.0"
+url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.2.0"
 license:
   - AGPL-3.0-only
   - CC-BY-4.0
 abstract: >-
-  A known-answer benchmark for time-reversal tests on paired labeled snapshots
-  from dynamic space packing. A reversible redraw control reproduces the
-  entire observed count process of an irreversible four-cycle. At the reference
-  gap with 512 labeled pairs, the released detailed-balance statistic with
-  benchmark conditional calibration and conditional Bowker each detect
-  asymmetry in 197 of 200 datasets. A finite-sample bound limits achievable
-  power at the longer tested gap. Includes the matched control, frozen
-  protocol, code, synthetic observations, and replay tools.
+  A known-answer benchmark for time-reversal tests on labeled snapshots from
+  dynamic space packing. A reversible redraw control reproduces the entire
+  observed count process of an irreversible four-cycle. Version 0.2 compares
+  sparse and dense acquisition on the same stationary trajectory with a fixed
+  recording duration and pair lag. At the shorter duration, denser sampling
+  raises overlap detection from 548 to 1,000 of 1,000 datasets, with 47 and 37
+  rejections respectively on 1,000 matched reversible recordings. The release
+  includes the frozen protocols, synthetic evidence, and tools to replay both
+  the original comparison and the whole-trajectory follow-up.
 keywords:
   - time reversal
   - statistical power

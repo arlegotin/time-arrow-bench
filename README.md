@@ -4,7 +4,19 @@ Imagine watching four lights on a square. Whenever a light switches on, it switc
 
 Now put a counter in front of the square and record only the number of lights on. Once the system has settled, the whole count history has exactly the same probability law as the count history of a reversible system. You could leave the counter running forever and it still couldn't tell you which system you're watching.
 
-**Time Arrow Bench** uses that four-site example to check when a time-reversal test has enough information to work. At the reference gap, the benchmark's detailed-balance test detected asymmetry in **197 of 200** simulated datasets of 512 labeled snapshot pairs. At a much longer gap it detected **10 of 200**, even with four times as many pairs. We can calculate how much room any test has to do better in that second case.
+**Time Arrow Bench** uses that square as a known-answer test for time-series methods. It lets you change what the observer sees while holding the system fixed. Keep the labels and you can ask a second question. If you have only so much time to watch, does taking more snapshots help?
+
+## What changed when we sampled faster
+
+At the same short recording duration, overlap detection jumped from **548 of 1,000 to 1,000 of 1,000** simulated recordings. The two schedules saw the same four sites on the same trajectories. One used 128 widely spaced pairs and the other used 4,799 overlapping pairs. Each pair looked across the same time gap. The overlap gain was **45.2 percentage points** (95% interval 41.2–48.8).
+
+| Test | Detections with sparse → dense sampling | False positives with sparse → dense sampling |
+|---|---:|---:|
+| Overlap | 548 → 1,000 | 47 → 37 |
+| Bowker | 428 → 1,000 | 48 → 48 |
+| Detailed balance | 426 → 1,000 | 50 → 48 |
+
+Each count is out of 1,000 recordings. We calibrated each schedule on whole trajectories from the specified reversible control, so overlapping pairs could stay dependent. At the longer duration, sparse sampling already detected asymmetry in more than 99% of recordings with all three tests. This is a fixed-time result for a known model and control. Dense sampling used more snapshots. [Full v0.2 report](results/dense_recording/REPORT.md) · [Thresholds and intervals](results/dense_recording/summary.json)
 
 ## What survives the measurement
 
@@ -27,11 +39,11 @@ With labels, you can count how many sites the snapshots share. The overlap stati
 
 ## What you can reuse
 
-- **A pair of regression fixtures.** One dataset contains a known time asymmetry. The other comes from the matched reversible control. Both use the same site labels, gap, sample budget, and calibration.
+- **Two datasets for trying your own test.** The [irreversible fixture](results/fixtures/dsp/) and its [reversible control](results/fixtures/refresh/) each contain 512 independent pairs of the four-site snapshots. Each `observations.npz` stores the two masks per pair in `starts` and `ends`. If you try your own test, share the scores and how you calibrated them. [Open a GitHub issue](https://github.com/arlegotin/time-arrow-bench/issues)
 - **A map of where the tests lose power.** At the very short gap 0.02 and 512 pairs, detailed balance detected 126/200. At the reference gap it detected 197/200. The graph controls also show how changing event rates can restore a two-bit signal.
 - **A benchmark with ground truth and a complete record.** The 5,000-dataset run covers 30 conditions. The archived replay rebuilt 5,000 count tables and all 25,000 observed scores. The two fixed fixtures have separate p-value replay records.
 
-The single-recording extension uses widely separated windows, with an explicit bound for their dependence. The main 512-window run spans about 3,015 model-time units. A densely sampled continuous recording needs its own calibration. [Sequential results and sampling assumptions](results/REPORT.md) · [Archived replay](results/reproduction.json)
+The v0.1 study used a dependence bound for widely separated windows in a single recording. The v0.2 study adds a way to compare dense and sparse acquisition under a specified reversible trajectory model. [v0.1 report](results/REPORT.md) · [v0.2 protocol](docs/superpowers/specs/2026-12-02-dense-recording-design.md)
 
 ## Try it
 
@@ -42,10 +54,11 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip install --only-binary=:all: -r requirements.lock.txt
 .venv/bin/python -m pip install --no-deps -e .
 .venv/bin/python scripts/verify_public_release.py --root .
+.venv/bin/python -m scripts.run_dense_recording --verify results/dense_recording
 ```
 
-The check verifies the public snapshot and rebuilds the two fixture scores from the saved observations. For the full audit, extract the release evidence bundle into a new directory and run the same verifier there with `--full`. The bundle includes the raw synthetic observations, count tables, saved decisions, frozen protocol, and checksums. [Download the versioned evidence bundle](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.1.0)
+The first check rebuilds the two fixture scores. The second rebuilds the dense-recording analysis from both schedules' count tables across 7,998 trajectories. For the audit of all 5,000 original datasets, extract the release bundle and run the first check with `--full` from the extracted root. [Download the v0.2 evidence bundle](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.2.0)
 
 ## Credit and reuse
 
-**Time Arrow Bench by Artem Legotin.** Cite version **0.1.0**, DOI **10.5281/zenodo.24763142**, and record the commit if you used a different snapshot. Original software uses **AGPL-3.0-only**. Original writing, figures, and results use **CC BY 4.0**. Development, analysis, and editing used AI assistance under the project owner's direction. [Version DOI](https://doi.org/10.5281/zenodo.24763142) · [Citation file](CITATION.cff) · [License scope](LICENSING.md) · [Attribution and prior work](THIRD_PARTY_NOTICES.md)
+**Time Arrow Bench by Artem Legotin.** Cite version **0.2.0**, DOI **10.5281/zenodo.24774211**, for the study of dense recordings. The original comparison also has its own citation, version **0.1.0**, DOI **10.5281/zenodo.24763142**. Original software uses **AGPL-3.0-only**. Original writing, figures, and results use **CC BY 4.0**. Development, analysis, and editing used AI assistance under the project owner's direction. [v0.2 DOI](https://doi.org/10.5281/zenodo.24774211) · [v0.1 DOI](https://doi.org/10.5281/zenodo.24763142) · [Citation file](CITATION.cff) · [License scope](LICENSING.md) · [Prior work](THIRD_PARTY_NOTICES.md)

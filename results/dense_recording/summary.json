@@ -1,0 +1,389 @@
+{
+  "master_seed": 7926182026,
+  "schedules": [
+    "sparse",
+    "dense"
+  ],
+  "methods": [
+    "overlap",
+    "bowker",
+    "detailed_balance"
+  ],
+  "replicates_per_horizon": {
+    "calibration": 1999,
+    "refresh": 1000,
+    "dsp": 1000
+  },
+  "target_false_positive": 0.05,
+  "primary_actionable": true,
+  "horizons": {
+    "128": {
+      "time": 690.4847623016421,
+      "lag": 0.28768207245178085,
+      "pair_counts": [
+        128,
+        4799
+      ],
+      "methods": {
+        "overlap": {
+          "thresholds": {
+            "sparse": {
+              "score": 8.0,
+              "tie": 0.8727958271760702
+            },
+            "dense": {
+              "score": 44.0,
+              "tie": 0.3374167485956081
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 548,
+              "replicates": 1000,
+              "interval_95": [
+                0.5170282252037207,
+                0.5786044059816661
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 47,
+              "replicates": 1000,
+              "interval_95": [
+                0.0355271051063845,
+                0.06193993808152844
+              ]
+            },
+            "dense": {
+              "rejections": 37,
+              "replicates": 1000,
+              "interval_95": [
+                0.02696118087555474,
+                0.0505823974820693
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 452,
+            "sparse_only": 0,
+            "gain": 0.452,
+            "interval_95": [
+              0.4120860233978098,
+              0.48790117754041373
+            ]
+          },
+          "size_screen_passed": true
+        },
+        "bowker": {
+          "thresholds": {
+            "sparse": {
+              "score": 22.60952380952381,
+              "tie": 0.9809729547116839
+            },
+            "dense": {
+              "score": 27.680130414275705,
+              "tie": 0.20230320334392438
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 428,
+              "replicates": 1000,
+              "interval_95": [
+                0.3976662531744177,
+                0.4588848000475022
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 48,
+              "replicates": 1000,
+              "interval_95": [
+                0.036393301020807914,
+                0.06306608865013391
+              ]
+            },
+            "dense": {
+              "rejections": 48,
+              "replicates": 1000,
+              "interval_95": [
+                0.036393301020807914,
+                0.06306608865013391
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 572,
+            "sparse_only": 0,
+            "gain": 0.572,
+            "interval_95": [
+              0.5318414909562128,
+              0.6072465504666867
+            ]
+          },
+          "size_screen_passed": true
+        },
+        "detailed_balance": {
+          "thresholds": {
+            "sparse": {
+              "score": 27.694442465286492,
+              "tie": 0.7422626561258868
+            },
+            "dense": {
+              "score": 27.80560810566935,
+              "tie": 0.865400794518417
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 426,
+              "replicates": 1000,
+              "interval_95": [
+                0.39569209510456627,
+                0.4568742651512959
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 50,
+              "replicates": 1000,
+              "interval_95": [
+                0.03813026239274881,
+                0.0653138202442508
+              ]
+            },
+            "dense": {
+              "rejections": 48,
+              "replicates": 1000,
+              "interval_95": [
+                0.036393301020807914,
+                0.06306608865013391
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 574,
+            "sparse_only": 0,
+            "gain": 0.574,
+            "interval_95": [
+              0.5338548511686285,
+              0.6092181974858798
+            ]
+          },
+          "size_screen_passed": true
+        }
+      }
+    },
+    "512": {
+      "time": 3014.514957497375,
+      "lag": 0.28768207245178085,
+      "pair_counts": [
+        512,
+        20956
+      ],
+      "methods": {
+        "overlap": {
+          "thresholds": {
+            "sparse": {
+              "score": 15.0,
+              "tie": 0.9770615176057477
+            },
+            "dense": {
+              "score": 87.0,
+              "tie": 0.6541705186247831
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 995,
+              "replicates": 1000,
+              "interval_95": [
+                0.9883490446266249,
+                0.9978624644726756
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 66,
+              "replicates": 1000,
+              "interval_95": [
+                0.05221235045948585,
+                0.083109275905976
+              ]
+            },
+            "dense": {
+              "rejections": 56,
+              "replicates": 1000,
+              "interval_95": [
+                0.043374813385442,
+                0.07202334814973095
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 5,
+            "sparse_only": 0,
+            "gain": 0.005,
+            "interval_95": [
+              -0.0030170382299435786,
+              0.012715718332766848
+            ]
+          },
+          "size_screen_passed": true
+        },
+        "bowker": {
+          "thresholds": {
+            "sparse": {
+              "score": 24.530362022177876,
+              "tie": 0.40229115061463006
+            },
+            "dense": {
+              "score": 27.8852666016178,
+              "tie": 0.9806000489207936
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 997,
+              "replicates": 1000,
+              "interval_95": [
+                0.9912169859464969,
+                0.9989792161188614
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 49,
+              "replicates": 1000,
+              "interval_95": [
+                0.037261034647360615,
+                0.06419070150661012
+              ]
+            },
+            "dense": {
+              "rejections": 40,
+              "replicates": 1000,
+              "interval_95": [
+                0.029510973685452767,
+                0.05400964412125795
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 3,
+            "sparse_only": 0,
+            "gain": 0.003,
+            "interval_95": [
+              -0.0038979786102276465,
+              0.009706463271216704
+            ]
+          },
+          "size_screen_passed": true
+        },
+        "detailed_balance": {
+          "thresholds": {
+            "sparse": {
+              "score": 23.760367140195786,
+              "tie": 0.26506797958039574
+            },
+            "dense": {
+              "score": 27.920640676905627,
+              "tie": 0.6290854507976888
+            }
+          },
+          "detection": {
+            "sparse": {
+              "rejections": 997,
+              "replicates": 1000,
+              "interval_95": [
+                0.9912169859464969,
+                0.9989792161188614
+              ]
+            },
+            "dense": {
+              "rejections": 1000,
+              "replicates": 1000,
+              "interval_95": [
+                0.996173241514445,
+                1.0
+              ]
+            }
+          },
+          "false_positive": {
+            "sparse": {
+              "rejections": 53,
+              "replicates": 1000,
+              "interval_95": [
+                0.04074650524859453,
+                0.06867461683749176
+              ]
+            },
+            "dense": {
+              "rejections": 40,
+              "replicates": 1000,
+              "interval_95": [
+                0.029510973685452767,
+                0.05400964412125795
+              ]
+            }
+          },
+          "paired_gain": {
+            "dense_only": 3,
+            "sparse_only": 0,
+            "gain": 0.003,
+            "interval_95": [
+              -0.0038979786102276465,
+              0.009706463271216704
+            ]
+          },
+          "size_screen_passed": true
+        }
+      }
+    }
+  }
+}
