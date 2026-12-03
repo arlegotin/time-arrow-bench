@@ -40,19 +40,30 @@ def make_schedule(sparse_pairs: int) -> Schedule:
     dense_times = margin + np.arange(dense_start_steps + 3) * step
     sparse_pairs_at_times = np.column_stack((sparse_starts, sparse_ends))
     dense_pairs_at_times = np.column_stack((dense_times[:-2], dense_times[2:]))
-    pair_times = np.concatenate((sparse_pairs_at_times, dense_pairs_at_times))
+    return index_schedule(tau, horizon, sparse_pairs_at_times, dense_pairs_at_times)
+
+
+def index_schedule(tau, horizon, sparse_pair_times, dense_pair_times) -> Schedule:
+    """Assign one snapshot index to each distinct time in the two schedules."""
+    pair_times = np.concatenate((sparse_pair_times, dense_pair_times))
     times, indices = np.unique(pair_times, return_inverse=True)
-    sparse, dense = np.split(indices.reshape(-1, 2), [sparse_pairs])
+    sparse, dense = np.split(indices.reshape(-1, 2), [len(sparse_pair_times)])
     return Schedule(tau, horizon, times, sparse, dense)
 
 
 def simulate_tables(schedule: Schedule, process: str, replicates: int,
                     rng: np.random.Generator) -> np.ndarray:
     """Sample both schedules from one trajectory per replicate, in sparse, dense order."""
+    _, stationary, generator, _ = exact_joint(*C4_UNIT, schedule.tau, process=process)
+    return simulate_generator_tables(schedule, stationary, generator, replicates, rng)
+
+
+def simulate_generator_tables(schedule: Schedule, stationary: np.ndarray, generator: np.ndarray,
+                              replicates: int, rng: np.random.Generator) -> np.ndarray:
+    """Bin both schedules' pairs from each trajectory of the specified stationary CTMC."""
     if isinstance(replicates, bool) or not isinstance(replicates, Integral) or replicates < 1:
         raise ValueError("replicates must be a positive integer")
-    masks, stationary, generator, _ = exact_joint(*C4_UNIT, schedule.tau, process=process)
-    width = len(masks)
+    width = len(stationary)
 
     durations, transition_indices = np.unique(np.diff(schedule.times), return_inverse=True)
     cumulative = expm(durations[:, None, None] * generator)

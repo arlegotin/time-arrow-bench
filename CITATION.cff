@@ -5,24 +5,24 @@ title: "Time Arrow Bench: When four sites hide the arrow of time"
 authors:
   - family-names: Legotin
     given-names: Artem
-version: 0.2.1
+version: 0.3.0
 date-released: "2026-12-03"
-doi: "10.5281/zenodo.24774953"
+doi: "10.5281/zenodo.24777633"
 repository-code: "https://github.com/arlegotin/time-arrow-bench"
-url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.2.1"
+url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.3.0"
 license:
   - AGPL-3.0-only
   - CC-BY-4.0
 abstract: >-
-  A known-answer benchmark for time-reversal tests on labeled snapshots from
-  dynamic space packing. A reversible redraw control reproduces the entire
-  observed count process of an irreversible four-cycle. Version 0.2 compares
-  sparse and dense acquisition on the same stationary trajectory with a fixed
-  recording duration and pair lag. At the shorter duration, denser sampling
-  raises overlap detection from 548 to 1,000 of 1,000 datasets, with 47 and 37
-  rejections respectively on 1,000 matched reversible recordings. The release
-  includes both studies and worked derivations of the matching count process,
-  two-bit symmetry, exact overlap power, and late-lag power bound.
+  A known-answer benchmark for separating time asymmetry lost by measurement,
+  missed by a statistic, or too weak at a stated budget. The stationary count
+  history of an irreversible four-cycle matches a reversible control exactly.
+  At a short gap, a graph-informed score detects asymmetry in 976 of 1,000 fresh
+  datasets, versus 590 for detailed balance. In a separate fixed-budget study,
+  moving 256 readings into bursts raises overlap detection from 62.1% to 86.7%.
+  An exact seven-cycle example shows how moving a single reading can expose
+  time asymmetry in a binary observation. Includes proofs, matched controls,
+  confirmed operating points, frozen protocols, and replayable synthetic evidence.
 keywords:
   - time reversal
   - statistical power

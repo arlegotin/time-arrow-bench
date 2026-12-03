@@ -27,14 +27,24 @@ SOURCES = (
     "sampler_validation.py", "simulate.py", "tests_of_reversal.py", "verification.py",
 )
 TESTS = (
-    "conftest.py", "test_dense_recording_acquisition.py", "test_dense_recording_calibration.py",
-    "test_exact.py", "test_external_adapter.py", "test_inference.py", "test_report.py", "test_simulation.py",
+    "conftest.py", "test_c4_frontier.py", "test_dense_recording_acquisition.py",
+    "test_dense_recording_calibration.py", "test_detectability_oracle.py", "test_exact.py",
+    "test_external_adapter.py", "test_fixed_budget.py", "test_inference.py", "test_report.py",
+    "test_simulation.py", "test_word_frontier.py",
 )
 DENSE_RECORDING = (
     "docs/superpowers/specs/2026-12-02-dense-recording-design.md",
     "scripts/dense_recording_acquisition.py", "scripts/run_dense_recording.py",
     "results/dense_recording/REPORT.md", "results/dense_recording/SHA256SUMS",
     "results/dense_recording/counts_scores_decisions.npz", "results/dense_recording/summary.json",
+)
+DETECTABILITY_FRONTIER = (
+    "docs/SEVEN_LIGHTS.md", "docs/superpowers/specs/2026-12-03-detectability-frontier-design.md",
+    "scripts/detectability_oracle.py", "scripts/run_c4_frontier.py", "scripts/run_fixed_budget.py",
+    "scripts/run_word_frontier.py", "results/detectability_frontier/REPORT.md",
+    "results/detectability_frontier/SHA256SUMS",
+    *(f"results/detectability_frontier/{study}/{name}"
+      for study in ("c4", "words", "fixed_budget") for name in ("summary.json", "counts_scores_decisions.npz")),
 )
 CORRECTNESS = (
     "calibration.json", "calibration_worker_recheck.json", "inference_validation.json",
@@ -97,6 +107,7 @@ def _compact_files(protocol):
         "scripts/export_public_release.py", "scripts/verify_public_release.py",
         "docs/MATHEMATICS.md",
         *DENSE_RECORDING,
+        *DETECTABILITY_FRONTIER,
         "inputs/manifest.json",
         "results/REPORT.md", "results/baseline-provenance.json", "results/reproduction.json",
         "results/smoke.json", "results/final_tests.txt",

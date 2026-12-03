@@ -101,6 +101,20 @@ $$
 
 At $t=2$, the two six-by-six tables give roughly $2.06723\times10^{-5}$ nats of KL per pair. With $M=2{,}048$ and $\alpha=0.05$, power is at most **19.55%**. The packing process still has a nonzero arrow at this lag. The limit concerns how much evidence these observations supply at this sample budget. [Generators, probability tables, and bound](../results/tables/analytic.json)
 
+## The four-cycle's full directional score
+
+The overlap sign test uses singleton–pair moves that share a lit site. The other singleton–pair moves have the opposite bias. With $d(t)$ as above, let $u=(1-e^{-3t})/36$ and $v=d(t)/12$. Each unordered singleton–pair edge has probabilities $u+v$ and $u-v$ in the two directions. For a shared site, a move from singleton to pair has probability $u+v$. For a disjoint move the pair-to-singleton direction has this probability. The parity blocks give these entries by summing or differencing the two block exponentials, then multiplying by the stationary mass of the starting state. Among states of the same size, an automorphism exchanges the two endpoints, so those entries are symmetric.
+
+The signed score $Z(x,y)=(|x|-|y|)(2|x\cap y|-1)$ uses all eight unordered singleton–pair edges. Its nonzero probability is $16u$, twice the overlap opportunity rate. Its positive share conditional on a nonzero score remains $r=(u-v)/(2u)$. The exact conditional sign test uses the same binomial mixture as overlap, with twice the nonzero probability. The orientation rule uses the square's known dynamics.
+
+For a fixed gap, $S=(F_t+F_t^\top)/2$ is a reversible independent-pair control. It preserves the probability of every unordered pair. Under $S$, the number $K$ of nonzero signs has the same law as under packing and the number $J$ of positive signs given $K$ is fair. Under packing and its global reversal the sign probabilities are $r$ and $1-r$. Thus the likelihood ratio against the equal mixture of the two directions reduces to a function of $K,J$:
+
+$$
+\frac{(2r)^J[2(1-r)]^{K-J}+[2(1-r)]^J(2r)^{K-J}}{2}.
+$$
+
+Ranking the possible values by this ratio and randomizing the boundary gives the exact finite-sample power envelope for the stated simple null and symmetric alternative mixture. It assumes the probability tables are known. Mapping a dataset to its binary rejection decision also gives $d_{\rm KL}(\beta\Vert\alpha)\le M D_{\rm KL}(F_t\Vert S)$ for power $\beta>\alpha$ and size at most $\alpha$. The same inequality also applies to the original refresh comparison with its own pair law in place of $S$. The two nulls answer different questions. A reversible model for a densely sampled trajectory needs a separate path law.
+
 ## One recording and whole-trajectory calibration
 
 The independent-pair calibration uses exchangeable orientations. Overlapping pairs from one dense recording are dependent and may share a snapshot. The dense study calibrates each statistic on complete simulated recordings from the specified reversible control. At each duration, rank an independent test recording with 1,999 reversible recordings. Resolve ties with independent uniform draws and reject in the top 100 ranks. If the test recording has the control law, all 2,000 ranks are equiprobable over the calibration and test draws. This gives a 5% false-positive rate for that model. The observed false-positive rates and intervals describe the realized thresholds on held-out recordings.

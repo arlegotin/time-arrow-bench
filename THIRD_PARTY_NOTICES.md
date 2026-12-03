@@ -8,6 +8,7 @@
 | Belinda Phipson and Gordon K. Smyth, *Permutation P-values Should Never Be Zero* (2010) | The Monte Carlo calibration includes the observed outcome in the rank. [Paper](https://doi.org/10.2202/1544-6115.1585) |
 | Andrea I. Luppi and colleagues, *Information decomposition reveals hidden high-order contributions to temporal irreversibility* (2023) | Prior work on how higher-order observations can reveal temporal asymmetry. [Preprint](https://arxiv.org/abs/2308.05664) |
 | Teresa Dalle Nogare and Ben D. Fulcher, *Identifying statistical indicators of temporal asymmetry using a data-driven approach* (2026) | A broad prior comparison of time-reversal statistics on simulated processes. [Paper](https://doi.org/10.1103/4nb2-398s) |
+| Lluís Arola-Fernández and Lucas Lacasa, *Irreversibility of symbolic time series: A cautionary tale* (2023) | Prior binary short-word result and an illustrative string beginning `001011`, which the six-phase positive control uses as its readout. The benchmark defines its own stochastic phase chain and conditional calibration. [Paper](https://doi.org/10.1103/PhysRevE.108.014201) |
 
 The overlap witness was motivated by the supplied unpublished note *An exact test for irreversible local revision* (1 November 2026). Its authorship and priority are unresolved. The original note and its companion source archive are held privately. The released results cover the benchmark implementation and its independently checked cases.
 

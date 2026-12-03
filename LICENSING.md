@@ -8,11 +8,11 @@ Original source code, scripts, tests, executable configurations, and build mater
 
 ## Writing, figures, and synthetic results
 
-Original mathematical exposition, documentation, figures, and released synthetic datasets and result compilations use **Creative Commons Attribution 4.0 International** (`CC-BY-4.0`). When you share covered material, retain the supplied credit and notices, link to the cited version and license as practicable, and indicate any modifications. You can use this credit line for v0.2.1 and add a description of your changes if you made any.
+Original mathematical exposition, documentation, figures, and released synthetic datasets and result compilations use **Creative Commons Attribution 4.0 International** (`CC-BY-4.0`). When you share covered material, retain the supplied credit and notices, link to the cited version and license as practicable, and indicate any modifications. You can use this credit line for v0.3.0 and add a description of your changes if you made any.
 
-> From Artem Legotin, *Time Arrow Bench* (v0.2.1), DOI 10.5281/zenodo.24774953, CC BY 4.0.
+> From Artem Legotin, *Time Arrow Bench* (v0.3.0), DOI 10.5281/zenodo.24777633, CC BY 4.0.
 
-[Version DOI](https://doi.org/10.5281/zenodo.24774953) · [Full CC BY 4.0 terms](licenses/CC-BY-4.0.txt)
+[Version DOI](https://doi.org/10.5281/zenodo.24777633) · [Full CC BY 4.0 terms](licenses/CC-BY-4.0.txt)
 
 The two identifiers describe different parts of the release. The licenses grant reuse under their respective terms. They apply to rights held in the released materials. Facts, mathematical ideas, and independent implementations fall outside this project's copyright claim.
 
