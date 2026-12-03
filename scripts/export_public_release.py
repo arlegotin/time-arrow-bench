@@ -95,6 +95,7 @@ def _compact_files(protocol):
         *(f"src/time_arrow_challenge/{name}" for name in SOURCES),
         *(f"tests/{name}" for name in TESTS),
         "scripts/export_public_release.py", "scripts/verify_public_release.py",
+        "docs/MATHEMATICS.md",
         *DENSE_RECORDING,
         "inputs/manifest.json",
         "results/REPORT.md", "results/baseline-provenance.json", "results/reproduction.json",

@@ -5,11 +5,11 @@ title: "Time Arrow Bench: When four sites hide the arrow of time"
 authors:
   - family-names: Legotin
     given-names: Artem
-version: 0.2.0
+version: 0.2.1
 date-released: "2026-12-03"
-doi: "10.5281/zenodo.24774211"
+doi: "10.5281/zenodo.24774953"
 repository-code: "https://github.com/arlegotin/time-arrow-bench"
-url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.2.0"
+url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.2.1"
 license:
   - AGPL-3.0-only
   - CC-BY-4.0
@@ -21,8 +21,8 @@ abstract: >-
   recording duration and pair lag. At the shorter duration, denser sampling
   raises overlap detection from 548 to 1,000 of 1,000 datasets, with 47 and 37
   rejections respectively on 1,000 matched reversible recordings. The release
-  includes the frozen protocols, synthetic evidence, and tools to replay both
-  the original comparison and the whole-trajectory follow-up.
+  includes both studies and worked derivations of the matching count process,
+  two-bit symmetry, exact overlap power, and late-lag power bound.
 keywords:
   - time reversal
   - statistical power
