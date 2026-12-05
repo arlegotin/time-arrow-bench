@@ -1,0 +1,12 @@
+{
+  "status": "Exploratory support check chosen after the ten-file transfer scores and the photodiode ramp-width diagnostic were known. The matched-set bead scores and overlap counts had not been computed.",
+  "purpose": "Can the archive supply a compression and a reversed expansion with the same measured timing characteristics for a fairer response comparison? Report any loss of available data instead of relaxing a match post hoc.",
+  "evaluation": "Same fixed 11-fold fast condition, versions 1 to 10 only. Build keys from the power monitor only and use the previously frozen bead, timing, power-plus-timing and combined scores. In each file compare across different cycles only. Use all ordered compression/expansion cross-pairs within each matched key. Count each pair once, give ties half, retain the exact numerator and eligible denominator, and count distinct compressions and expansions that had at least one counterpart. Also report the maximum number of disjoint matched pairs when excluding the same cycle. Cycles, file versions and possible match combinations are not independent preparations.",
+  "keys_in_order": [
+    "unrestricted cross-cycle pairs",
+    "same observed 5%-95% integer crossing duration in ADC sample ticks",
+    "same observed integer duration and all 31 absolute intersample gaps at the 32 prespecified power levels, in low-to-high power presentation",
+    "the previous full integer key plus same interpolated 10%-90% duration rounded to the nearest 0.1 tick (1 microsecond); for positive half ties round up"
+  ],
+  "control": "Use the same linear 10%-90% crossing interpolation as the post-hoc width audit. Report the shorter-is-compression score within each matching tier to check residual drive imbalance. An equality on a binned or discrete key does not guarantee equality of the analog waveform. Report zero-support strata as unevaluable; report each file even if there are no pairs. Summed matched pairings and unique legs refer to this archive only. Do not extrapolate matched-subset results to unmatched cases or infer a population error bar."
+}

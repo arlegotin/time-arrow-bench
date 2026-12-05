@@ -1,0 +1,101 @@
+{
+  "0112": {
+    "all_tracks": 344,
+    "complete": true,
+    "eligible": 344,
+    "missing_conditions": [],
+    "nonreference": 340,
+    "recordings": 4,
+    "reference_position_reads": 8,
+    "scored": 340,
+    "unscorable_recordings": []
+  },
+  "0611": {
+    "all_tracks": 113,
+    "complete": true,
+    "eligible": 113,
+    "missing_conditions": [],
+    "nonreference": 112,
+    "recordings": 1,
+    "reference_position_reads": 2,
+    "scored": 112,
+    "unscorable_recordings": []
+  },
+  "0711": {
+    "all_tracks": 99,
+    "complete": true,
+    "eligible": 99,
+    "missing_conditions": [],
+    "nonreference": 98,
+    "recordings": 1,
+    "reference_position_reads": 2,
+    "scored": 98,
+    "unscorable_recordings": []
+  },
+  "0911": {
+    "all_tracks": 124,
+    "complete": true,
+    "eligible": 124,
+    "missing_conditions": [],
+    "nonreference": 123,
+    "recordings": 1,
+    "reference_position_reads": 2,
+    "scored": 123,
+    "unscorable_recordings": []
+  },
+  "1411": {
+    "all_tracks": 126,
+    "complete": true,
+    "eligible": 126,
+    "missing_conditions": [],
+    "nonreference": 125,
+    "recordings": 1,
+    "reference_position_reads": 2,
+    "scored": 125,
+    "unscorable_recordings": []
+  },
+  "1611": {
+    "all_tracks": 244,
+    "complete": true,
+    "eligible": 244,
+    "missing_conditions": [],
+    "nonreference": 242,
+    "recordings": 2,
+    "reference_position_reads": 4,
+    "scored": 242,
+    "unscorable_recordings": []
+  },
+  "1711": {
+    "all_tracks": 93,
+    "complete": true,
+    "eligible": 93,
+    "missing_conditions": [],
+    "nonreference": 92,
+    "recordings": 1,
+    "reference_position_reads": 2,
+    "scored": 92,
+    "unscorable_recordings": []
+  },
+  "2911": {
+    "all_tracks": 462,
+    "complete": true,
+    "eligible": 462,
+    "missing_conditions": [],
+    "nonreference": 457,
+    "recordings": 5,
+    "reference_position_reads": 10,
+    "scored": 457,
+    "unscorable_recordings": []
+  },
+  "3011": {
+    "all_tracks": 407,
+    "complete": true,
+    "eligible": 407,
+    "missing_conditions": [],
+    "nonreference": 403,
+    "recordings": 4,
+    "reference_position_reads": 8,
+    "scored": 403,
+    "unscorable_recordings": []
+  }
+}

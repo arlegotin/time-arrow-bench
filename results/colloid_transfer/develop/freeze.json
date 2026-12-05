@@ -1,0 +1,29 @@
+{
+  "development_date": "2811",
+  "development_file_sha256": {
+    "462_3um_20X-0_5NA_25FPS_speed000um_2811_sampledate_2411_LP1200mW.dat": "73f64c24a4ca4b95b86f9fd56d33e00d53637f523ee53a02fc522259c1bcfbc9",
+    "463a_speed0053um_2811_sampledate_2411_LP1200mW.dat": "50e6739b567ab34c8c005e5b99397cea77d836d3a38d5b00bf4a4401dee0e1c7",
+    "464a_speed0053um_2811_sampledate_2411_LP1200mW.dat": "7708d1a22369262603b74a12b1b813720d559c99fbf553aa26a20bd06988038e",
+    "464b_speed0053um_2811_sampledate_2411_LP1200mW.dat": "52016f5ac4394e4dce792160b0dd2b04243e23ae435ce03f590e673e8ab2157b"
+  },
+  "development_velocity_um_s": {
+    "driven": -0.014638252105342756,
+    "passive": 0.00011395690241208826
+  },
+  "direction": -1,
+  "heldout_dates": [
+    "2911",
+    "3011",
+    "0112"
+  ],
+  "rules": {
+    "acquisition_sha256": "be76db7bf41790d0538ffded8bd9379eb1d787ac45108432d4fcfe0f263cd94d",
+    "analysis_sha256": "d489b2cbe3a704543a5576280ed2e78e0346a67b17327e85159af51e70d2672d",
+    "circular_sha256": "bf5417b228d762e0b73cf10db78c78b0c2674b418ca532e71251461fa0af8f7b",
+    "metadata_sha256": "52824c18ad9844dabcbf0dff52e398f8c639c683b2385f706556b5515bca99c2",
+    "phase_protocol_sha256": "7a32ff6c6c7c11265c7174f5961da47d89ddd176320e02c5dd593dc58e41b466",
+    "reader_sha256": "86a8d5fed10d71f0027dbcc8f577ec1e2638ff103721931587202e94f1dfef3b"
+  },
+  "selected_sparse_comparator": "sparse.sine",
+  "transport_screen": true
+}

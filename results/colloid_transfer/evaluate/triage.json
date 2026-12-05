@@ -1,0 +1,23 @@
+{
+  "burst_passive_accuracy_by_date": {
+    "0112": 0.5151515151515151,
+    "2911": 0.5462962962962963,
+    "3011": 0.4953271028037383
+  },
+  "complete": true,
+  "flagged_matched_recordings": {},
+  "freeze_sha256": "eecc5df7b061ad4d5ae7ef9e138d87cb1613efc375a47208154752d121fa1fb8",
+  "gain_by_date": {
+    "0112": -0.03674201161946267,
+    "2911": -0.019437142711310695,
+    "3011": 0.0561936570001087
+  },
+  "gain_vs_selected_by_date": {
+    "0112": -0.03674201161946267,
+    "2911": -0.019437142711310695,
+    "3011": 0.0561936570001087
+  },
+  "gate_sha256": "f6ffb68ad180a5138a295cd4779771a510f5d453cd9cb05e536206b6fe360264",
+  "large_between_date_spread": false,
+  "passes_numerical_screen": false
+}

@@ -1,0 +1,22 @@
+{
+  "development_date": "2811",
+  "exploratory_on_development": true,
+  "heldout_dates": [
+    "2911",
+    "3011",
+    "0112"
+  ],
+  "primary_inputs": {
+    "eligibility.csv": "c59804ad5d3197f74c4d3c804f9e5a1ceb2b24fdbcea68d0816b3194ed51f72f",
+    "track_scores.csv.gz": "4ede60bd1d34a44b85800b024a57cbf262878e2346bc4f9665cd76bd65ad6bb4"
+  },
+  "rules": {
+    "main_analysis_sha256": "d489b2cbe3a704543a5576280ed2e78e0346a67b17327e85159af51e70d2672d",
+    "main_development_eligibility_sha256": "c59804ad5d3197f74c4d3c804f9e5a1ceb2b24fdbcea68d0816b3194ed51f72f",
+    "main_development_scores_sha256": "4ede60bd1d34a44b85800b024a57cbf262878e2346bc4f9665cd76bd65ad6bb4",
+    "main_freeze_sha256": "eecc5df7b061ad4d5ae7ef9e138d87cb1613efc375a47208154752d121fa1fb8",
+    "reference_analysis_sha256": "4bf9b96470fa32fb9bf6ff810c07f7a1922fb4c18be263b9452890fdcf9a3b7b",
+    "reference_protocol_sha256": "c754c03a1b0f853f0aa42abed19dc8ad74c9e9f8014213181401e2a15103d2d7"
+  },
+  "selected_sparse_comparator": "sparse.sine"
+}

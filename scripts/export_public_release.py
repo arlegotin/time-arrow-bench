@@ -12,7 +12,10 @@ import re
 import tarfile
 from tempfile import TemporaryDirectory
 
-from verify_public_release import MANIFEST, WITHHELD_SOURCES, REDACTED_SOURCES, file_hash
+from verify_public_release import (
+    FIXED_DRIVE_REPEATS, INDEPENDENT_DRIVE_STUDY, MANIFEST, OBSERVATION_STUDY, REDACTED_SOURCES,
+    RETINAL_WAVES, WITHHELD_SOURCES, file_hash,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,6 +216,18 @@ def _export(source, target, *, full):
         if name in optional and not (source / name).exists():
             continue
         if name not in transformed:
+            _write(target, name, _read(source, name))
+    if (source / "protocols/phase_budget_v1.json").is_file():
+        for name in OBSERVATION_STUDY:
+            _write(target, name, _read(source, name))
+    if (source / "protocols/signed_drive_optical_v1.json").is_file():
+        for name in INDEPENDENT_DRIVE_STUDY:
+            _write(target, name, _read(source, name))
+    if (source / "protocols/optical_fixed_drive_repeats_v1.json").is_file():
+        for name in FIXED_DRIVE_REPEATS:
+            _write(target, name, _read(source, name))
+    if (source / "protocols/retinal_waves_v1.json").is_file():
+        for name in RETINAL_WAVES:
             _write(target, name, _read(source, name))
     for name, (value, _) in transformed.items():
         _write(target, name, value)

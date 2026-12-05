@@ -1,0 +1,180 @@
+{
+  "accuracy": {
+    "count2": 0.6266233766233766,
+    "count3": 0.6136363636363636,
+    "joint": 0.5974025974025974,
+    "overlap": 0.6266233766233766,
+    "residual": 0.4383116883116883,
+    "uniform_count": 0.6103896103896104
+  },
+  "conditional_controls": {
+    "count2": {
+      "central_95pct_draws": [
+        0.6266233766233765,
+        0.6266233766233765
+      ],
+      "mean_accuracy": 0.6266233766233765,
+      "upper_rank_including_observed": 1.0
+    },
+    "count3": {
+      "central_95pct_draws": [
+        0.6136363636363638,
+        0.6136363636363638
+      ],
+      "mean_accuracy": 0.6136363636363638,
+      "upper_rank_including_observed": 1.0
+    },
+    "joint": {
+      "central_95pct_draws": [
+        0.46428571428571425,
+        0.5749999999999998
+      ],
+      "mean_accuracy": 0.5200380427653155,
+      "upper_rank_including_observed": 0.02
+    },
+    "overlap": {
+      "central_95pct_draws": [
+        0.49350649350649345,
+        0.6254870129870129
+      ],
+      "mean_accuracy": 0.5515217106126198,
+      "upper_rank_including_observed": 0.04
+    },
+    "residual": {
+      "central_95pct_draws": [
+        0.412012987012987,
+        0.5569805194805195
+      ],
+      "mean_accuracy": 0.47756788665879574,
+      "upper_rank_including_observed": 0.82
+    },
+    "uniform_count": {
+      "central_95pct_draws": [
+        0.6103896103896104,
+        0.6103896103896104
+      ],
+      "mean_accuracy": 0.6103896103896104,
+      "upper_rank_including_observed": 1.0
+    }
+  },
+  "development_dates": 5,
+  "development_recordings": 13,
+  "development_signs": {
+    "count2": 1,
+    "count3": 1,
+    "joint": 1,
+    "overlap": -1,
+    "residual": 1,
+    "uniform_count": -1
+  },
+  "external_recordings": 11,
+  "external_windows": 154,
+  "joint_minus_count2_pp": -2.922077922077926,
+  "overlap_minus_uniform_count_pp": 1.6233766233766267,
+  "per_recording_accuracy": {
+    "Kirkby2013_01_WT_P6": {
+      "count2": 0.5714285714285714,
+      "count3": 0.6428571428571429,
+      "joint": 0.6428571428571429,
+      "overlap": 0.5357142857142857,
+      "residual": 0.5,
+      "uniform_count": 0.7142857142857143
+    },
+    "Kirkby2013_02_WT_P5": {
+      "count2": 0.7142857142857143,
+      "count3": 0.6785714285714286,
+      "joint": 0.6071428571428571,
+      "overlap": 0.6071428571428571,
+      "residual": 0.4642857142857143,
+      "uniform_count": 0.6428571428571429
+    },
+    "Kirkby2013_03_WT_P5": {
+      "count2": 0.6785714285714286,
+      "count3": 0.5714285714285714,
+      "joint": 0.6785714285714286,
+      "overlap": 0.5357142857142857,
+      "residual": 0.5357142857142857,
+      "uniform_count": 0.6071428571428571
+    },
+    "Kirkby2013_04_WT_P5": {
+      "count2": 0.6428571428571429,
+      "count3": 0.6428571428571429,
+      "joint": 0.5714285714285714,
+      "overlap": 0.7142857142857143,
+      "residual": 0.35714285714285715,
+      "uniform_count": 0.6071428571428571
+    },
+    "Kirkby2013_05_WT_P6": {
+      "count2": 0.7142857142857143,
+      "count3": 0.7142857142857143,
+      "joint": 0.7142857142857143,
+      "overlap": 0.7142857142857143,
+      "residual": 0.42857142857142855,
+      "uniform_count": 0.6785714285714286
+    },
+    "Kirkby2013_06_WT_P6": {
+      "count2": 0.6071428571428571,
+      "count3": 0.75,
+      "joint": 0.6071428571428571,
+      "overlap": 0.5357142857142857,
+      "residual": 0.5714285714285714,
+      "uniform_count": 0.6785714285714286
+    },
+    "Kirkby2013_07_WT_P5": {
+      "count2": 0.6785714285714286,
+      "count3": 0.5714285714285714,
+      "joint": 0.6785714285714286,
+      "overlap": 0.7142857142857143,
+      "residual": 0.32142857142857145,
+      "uniform_count": 0.6428571428571429
+    },
+    "Kirkby2013_08_WT_P5": {
+      "count2": 0.5714285714285714,
+      "count3": 0.5714285714285714,
+      "joint": 0.6428571428571429,
+      "overlap": 0.6071428571428571,
+      "residual": 0.35714285714285715,
+      "uniform_count": 0.42857142857142855
+    },
+    "Kirkby2013_09_WT_P6": {
+      "count2": 0.6071428571428571,
+      "count3": 0.39285714285714285,
+      "joint": 0.6071428571428571,
+      "overlap": 0.5,
+      "residual": 0.39285714285714285,
+      "uniform_count": 0.39285714285714285
+    },
+    "Kirkby2013_10_WT_P5": {
+      "count2": 0.5357142857142857,
+      "count3": 0.5714285714285714,
+      "joint": 0.5357142857142857,
+      "overlap": 0.6785714285714286,
+      "residual": 0.6071428571428571,
+      "uniform_count": 0.75
+    },
+    "Kirkby2013_11_WT_P6": {
+      "count2": 0.5714285714285714,
+      "count3": 0.6428571428571429,
+      "joint": 0.2857142857142857,
+      "overlap": 0.75,
+      "residual": 0.2857142857142857,
+      "uniform_count": 0.5714285714285714
+    }
+  },
+  "positive_gain_recordings": 2,
+  "posthoc_equal_endpoint_counts": {
+    "count2_accuracy": 0.6717171717171717,
+    "windows": 99
+  },
+  "practical_gain_criterion_met": false,
+  "protocol_sha256": "b01c0f6f99cbd13e79181264996d8f57826e0d4442a77e1e560bd7494cb57241",
+  "surrogates_per_external_recording": 99,
+  "tied_windows": {
+    "count2": 9,
+    "count3": 5,
+    "joint": 8,
+    "overlap": 25,
+    "residual": 11,
+    "uniform_count": 22
+  }
+}

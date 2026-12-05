@@ -1,0 +1,240 @@
+{
+  "doi": "10.5281/zenodo.17201161",
+  "record_id": "17201161",
+  "source": "https://zenodo.org/records/17201161",
+  "title": "Dataset and codes for calibration and data analysis of Fluctuation Theorems with optical tweezers",
+  "authors": [
+    "Tavares Martins, Thalyta",
+    "Hernandes Alves Malavazi, André",
+    "Prado Kamizaki, Lucas",
+    "Petrosyan, Artyom",
+    "Besga, Benjamin",
+    "Ciliberto, Sergio",
+    "Muniz, Sérgio"
+  ],
+  "publication_date": "2025-09-25",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "paper_doi": "10.1140/epjp/s13360-025-07181-4",
+  "archive": {
+    "name": "Data.zip",
+    "bytes": 9387094413,
+    "md5": "dfa303b1ff8b2462aca556308ddb0ca9",
+    "url": "https://zenodo.org/api/records/17201161/files/Data.zip/content"
+  },
+  "documentation": {
+    "name": "Codes.zip",
+    "bytes": 2592047,
+    "md5": "37c363eb839b6bcf7d2aa9229d5993cf",
+    "url": "https://zenodo.org/api/records/17201161/files/Codes.zip/content",
+    "members": [
+      "Protocols.ipynb",
+      "Acquisition.ipynb",
+      "utils_prot.py",
+      "utils_calTS.py"
+    ]
+  },
+  "selection": "All archived file versions 0 through 10 under the fixed amplitude 10 and duration 0.1 tau_r. Version 0 was previously analyzed and is the reference file. Versions 1 through 10 extend it as technical repeat files selected by filename and condition.",
+  "grouping": "Protocols.ipynb attributes amplitude-dependent calibrations to different particles for the two amplitude datasets. It groups versions 0 through 10 together within a parameter set and describes 1,000 nominal protocol cycles per file. No version-level identifiers establish separate beads, chambers, suspension batches or days, or the chronology of version numbers. Treat these 11 files as one conservative amplitude-specific bead group.",
+  "digest_provenance": "The source record publishes the MD5 of the entire Data.zip. ZIP central and local headers supply the sizes, offsets and CRC-32 of each member. The member CRC-32 was checked while inflating. SHA-256 was calculated locally over the complete uncompressed NPY file, including the header. The NPY header supplies shape and dtype. The outer Data.zip MD5 was not recomputed from selective downloads.",
+  "files": [
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=0.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 0,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "7f3652f2402350c04780090d1a8bcab958d1f2864502afb01167f35a3ffa9add",
+      "archive_crc32": "4db91c35",
+      "zip_offset": 787141045,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 33996202,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=1.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 1,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "9fd470ec880dba72730dd0ebce54e6ca51cf29c8add99401ee8bedd1055a965d",
+      "archive_crc32": "f513f468",
+      "zip_offset": 821137354,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34036512,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=2.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 2,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "845616acfc9e0cdfbd1677396c772483d0236b3d55e373052b8ae2b1d54e6211",
+      "archive_crc32": "04239708",
+      "zip_offset": 889174457,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34091673,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=3.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 3,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "523f1aa7dc34e13a9fb0478c7cea201eeebe6f4af46dceaac6417a7ddfba4421",
+      "archive_crc32": "062dffe4",
+      "zip_offset": 923266237,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34061941,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=4.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 4,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "670bfbce09def6d9e03df390ad6c4618c5b3ff19878d5f8abb92233417f600e9",
+      "archive_crc32": "5f565cb5",
+      "zip_offset": 957328285,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34038660,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=5.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 5,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "1af1468ad684dfba57e9e904848adb0598f5bfc15c691102a84e9c16cdc4db61",
+      "archive_crc32": "9cab893e",
+      "zip_offset": 991367052,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34021430,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=6.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 6,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "c4d4f487e0989ad7faf25a180a4ebaf63492c3d9a7170d4838a053441ee71470",
+      "archive_crc32": "4d5fc09e",
+      "zip_offset": 1025388589,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34010107,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=7.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 7,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "2c6f4fbd05621f7a0d1061eb2a3aed8077312062a6e7b60b3a0fab65688eaa88",
+      "archive_crc32": "3cdeccbf",
+      "zip_offset": 1059398803,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34027822,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=8.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 8,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "53538b5d1b110be74973f8442a46c8289f7ba68401292c73dd2b35bdcb993a38",
+      "archive_crc32": "e0918e3c",
+      "zip_offset": 1093426732,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34034094,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=9.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 9,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "49b67c4fcf9bcb394ec9c3358e2ebf0df43490f838479b830b0789b02740efd4",
+      "archive_crc32": "1fed9e24",
+      "zip_offset": 1127460933,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 34003860,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=10.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 10,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "ec7f1710426b27f03d373296f70f23694e8b507b74fc13ba98bb1f7be6cb4655",
+      "archive_crc32": "5059e201",
+      "zip_offset": 855173973,
+      "zip_header_bytes": 108,
+      "compressed_bytes": 34000376,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    }
+  ]
+}

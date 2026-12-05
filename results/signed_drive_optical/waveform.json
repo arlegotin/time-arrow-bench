@@ -1,0 +1,297 @@
+{
+  "status": "exploratory_after_primary_review",
+  "protocol_commit": "7e3940ffffc6b9b6af0ebfec5b81beeef42de039",
+  "protocol_sha256": "0e18d2cd0b6e19442f4bda1557b87997dc92249a8c22e2d3d23420968bcc2e2e",
+  "source_doi": "10.5281/zenodo.17201161",
+  "primary_evidence_digest": "04c442f2117a956ce5457d57535af642433d41ce68f02ae36cb5e54d09f5ee38",
+  "conditions": [
+    {
+      "amplitude": 1,
+      "duration_tau_r": 0.1,
+      "bead_group": "amplitude_1",
+      "sha256": "24dd65997228e71d8d06454df20d15a09e5a59debaf8237855cc342d8764c2ef",
+      "training_pairs": 100,
+      "held_out_pairs": 896,
+      "held_out_legs_checked_against_primary": 1792,
+      "last_training_sample": 424832,
+      "models": {
+        "pd": {
+          "auc": 0.4995665258290816,
+          "all_comparisons": 802816,
+          "all_wins": 401060,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5033482142857143,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 451,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "timing": {
+          "auc": 0.5844396474410076,
+          "all_comparisons": 802816,
+          "all_wins": 467936,
+          "all_ties": 2523,
+          "adjacent_accuracy": 0.58984375,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 527,
+          "adjacent_ties": 3,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "pd_timing": {
+          "auc": 0.5606863839285714,
+          "all_comparisons": 802816,
+          "all_wins": 450128,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5680803571428571,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 509,
+          "adjacent_ties": 0,
+          "input_features": 64,
+          "retained_features": 64
+        },
+        "pd_timing_bead": {
+          "auc": 0.5901327327806123,
+          "all_comparisons": 802816,
+          "all_wins": 473768,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5859375,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 525,
+          "adjacent_ties": 0,
+          "input_features": 65,
+          "retained_features": 65
+        }
+      },
+      "bead_only": {
+        "auc": 0.6055036272321429,
+        "all_comparisons": 802816,
+        "all_wins": 486108,
+        "all_ties": 0,
+        "adjacent_accuracy": 0.6216517857142857,
+        "adjacent_pairs": 896,
+        "adjacent_wins": 557,
+        "adjacent_ties": 0
+      },
+      "combined_minus_monitor_auc": 0.029446348852040893,
+      "combined_minus_monitor_adjacent_accuracy": 0.017857142857142905
+    },
+    {
+      "amplitude": 1,
+      "duration_tau_r": 2.0,
+      "bead_group": "amplitude_1",
+      "sha256": "1172aa42a4f9c2eaef3bec7b247e9d499ba4bcff6f889088bbf7d99b1eb63192",
+      "training_pairs": 100,
+      "held_out_pairs": 898,
+      "held_out_legs_checked_against_primary": 1796,
+      "last_training_sample": 879824,
+      "models": {
+        "pd": {
+          "auc": 0.5087487165242236,
+          "all_comparisons": 806404,
+          "all_wins": 410257,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5200445434298441,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 467,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "timing": {
+          "auc": 0.5009325350568697,
+          "all_comparisons": 806404,
+          "all_wins": 403954,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5011135857461024,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 450,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "pd_timing": {
+          "auc": 0.5118625403643832,
+          "all_comparisons": 806404,
+          "all_wins": 412768,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.512249443207127,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 460,
+          "adjacent_ties": 0,
+          "input_features": 64,
+          "retained_features": 64
+        },
+        "pd_timing_bead": {
+          "auc": 0.5229202732129304,
+          "all_comparisons": 806404,
+          "all_wins": 421685,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5211581291759465,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 468,
+          "adjacent_ties": 0,
+          "input_features": 65,
+          "retained_features": 65
+        }
+      },
+      "bead_only": {
+        "auc": 0.556503935992381,
+        "all_comparisons": 806404,
+        "all_wins": 448767,
+        "all_ties": 0,
+        "adjacent_accuracy": 0.5400890868596881,
+        "adjacent_pairs": 898,
+        "adjacent_wins": 485,
+        "adjacent_ties": 0
+      },
+      "combined_minus_monitor_auc": 0.011057732848547275,
+      "combined_minus_monitor_adjacent_accuracy": 0.008908685968819552
+    },
+    {
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "bead_group": "amplitude_10",
+      "sha256": "7f3652f2402350c04780090d1a8bcab958d1f2864502afb01167f35a3ffa9add",
+      "training_pairs": 100,
+      "held_out_pairs": 898,
+      "held_out_legs_checked_against_primary": 1796,
+      "last_training_sample": 425786,
+      "models": {
+        "pd": {
+          "auc": 0.4558075108754421,
+          "all_comparisons": 806404,
+          "all_wins": 367565,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.4365256124721604,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 392,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "timing": {
+          "auc": 0.69777059637601,
+          "all_comparisons": 806404,
+          "all_wins": 560953,
+          "all_ties": 3464,
+          "adjacent_accuracy": 0.6759465478841871,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 607,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "pd_timing": {
+          "auc": 0.5621499893353704,
+          "all_comparisons": 806404,
+          "all_wins": 453320,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5155902004454342,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 463,
+          "adjacent_ties": 0,
+          "input_features": 64,
+          "retained_features": 64
+        },
+        "pd_timing_bead": {
+          "auc": 0.5779733235450221,
+          "all_comparisons": 806404,
+          "all_wins": 466080,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5311804008908686,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 477,
+          "adjacent_ties": 0,
+          "input_features": 65,
+          "retained_features": 65
+        }
+      },
+      "bead_only": {
+        "auc": 0.807481113684952,
+        "all_comparisons": 806404,
+        "all_wins": 651156,
+        "all_ties": 0,
+        "adjacent_accuracy": 0.811804008908686,
+        "adjacent_pairs": 898,
+        "adjacent_wins": 729,
+        "adjacent_ties": 0
+      },
+      "combined_minus_monitor_auc": 0.01582333420965165,
+      "combined_minus_monitor_adjacent_accuracy": 0.015590200445434355
+    },
+    {
+      "amplitude": 10,
+      "duration_tau_r": 2.0,
+      "bead_group": "amplitude_10",
+      "sha256": "ef75515e44a37e7756e961f74ee894df24038fc12fe1fc0e2538c4bff109f6ee",
+      "training_pairs": 100,
+      "held_out_pairs": 898,
+      "held_out_legs_checked_against_primary": 1796,
+      "last_training_sample": 885088,
+      "models": {
+        "pd": {
+          "auc": 0.49023566351357384,
+          "all_comparisons": 806404,
+          "all_wins": 395328,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.48775055679287305,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 438,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "timing": {
+          "auc": 0.5753208069404417,
+          "all_comparisons": 806404,
+          "all_wins": 463941,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5812917594654788,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 522,
+          "adjacent_ties": 0,
+          "input_features": 32,
+          "retained_features": 32
+        },
+        "pd_timing": {
+          "auc": 0.5387721291065024,
+          "all_comparisons": 806404,
+          "all_wins": 434468,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.532293986636971,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 478,
+          "adjacent_ties": 0,
+          "input_features": 64,
+          "retained_features": 64
+        },
+        "pd_timing_bead": {
+          "auc": 0.5951880199006949,
+          "all_comparisons": 806404,
+          "all_wins": 479962,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5757238307349666,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 517,
+          "adjacent_ties": 0,
+          "input_features": 65,
+          "retained_features": 65
+        }
+      },
+      "bead_only": {
+        "auc": 0.6583957916875413,
+        "all_comparisons": 806404,
+        "all_wins": 530933,
+        "all_ties": 0,
+        "adjacent_accuracy": 0.6603563474387528,
+        "adjacent_pairs": 898,
+        "adjacent_wins": 593,
+        "adjacent_ties": 0
+      },
+      "combined_minus_monitor_auc": 0.056415890794192514,
+      "combined_minus_monitor_adjacent_accuracy": 0.04342984409799555
+    }
+  ]
+}

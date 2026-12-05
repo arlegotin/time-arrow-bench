@@ -1,0 +1,74 @@
+{
+  "array_axes": [
+    "condition",
+    "case",
+    "schedule",
+    "method",
+    "group"
+  ],
+  "cases": [
+    "clean",
+    "four_bin",
+    "localization",
+    "offset"
+  ],
+  "conditions": [
+    "passive",
+    "weak",
+    "half_turn"
+  ],
+  "detection_methods": [
+    "signed_sine",
+    "principal_current",
+    "sector_current",
+    "bowker",
+    "reference_lr"
+  ],
+  "estimands": [
+    "simulated group rejection probability",
+    "simulated path forward orientation credit"
+  ],
+  "gate": {
+    "groups_per_condition": 1000,
+    "passed": true,
+    "protocol_sha256": "7a32ff6c6c7c11265c7174f5961da47d89ddd176320e02c5dd593dc58e41b466",
+    "schedules": {
+      "burst": {
+        "passed": true,
+        "rejections": 43,
+        "upper_95": 0.05510172661346017
+      },
+      "regular": {
+        "passed": true,
+        "rejections": 42,
+        "upper_95": 0.053987205411418486
+      },
+      "sparse": {
+        "passed": true,
+        "rejections": 41,
+        "upper_95": 0.0528711150540179
+      }
+    }
+  },
+  "orientation_extra_axis": "path within group",
+  "orientation_methods": [
+    "signed_sine",
+    "principal_current",
+    "sector_current",
+    "reference_lr",
+    "oracle_lr"
+  ],
+  "orientation_missing": -2,
+  "reference_checks": {
+    "absolute_tolerance": 1e-10,
+    "angular_grid_points": 257,
+    "max_density_absolute_error": 1.1102230246251565e-16,
+    "max_path_lr_absolute_error": 2.4168106033703278e-11,
+    "passed": true
+  },
+  "schedules": [
+    "sparse",
+    "burst",
+    "regular"
+  ]
+}

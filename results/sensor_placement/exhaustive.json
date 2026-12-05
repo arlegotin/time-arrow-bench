@@ -1,0 +1,95 @@
+{
+  "by_order_and_rates": [
+    {
+      "n": 1,
+      "rates": "unit",
+      "graphs": 1,
+      "cases": 1,
+      "reversible": 1,
+      "distance_two": 0,
+      "unequal_total_edge": 0
+    },
+    {
+      "n": 1,
+      "rates": "index_plus_one",
+      "graphs": 1,
+      "cases": 1,
+      "reversible": 1,
+      "distance_two": 0,
+      "unequal_total_edge": 0
+    },
+    {
+      "n": 2,
+      "rates": "unit",
+      "graphs": 2,
+      "cases": 6,
+      "reversible": 6,
+      "distance_two": 0,
+      "unequal_total_edge": 0
+    },
+    {
+      "n": 2,
+      "rates": "index_plus_one",
+      "graphs": 2,
+      "cases": 6,
+      "reversible": 6,
+      "distance_two": 0,
+      "unequal_total_edge": 0
+    },
+    {
+      "n": 3,
+      "rates": "unit",
+      "graphs": 8,
+      "cases": 56,
+      "reversible": 44,
+      "distance_two": 6,
+      "unequal_total_edge": 6
+    },
+    {
+      "n": 3,
+      "rates": "index_plus_one",
+      "graphs": 8,
+      "cases": 56,
+      "reversible": 44,
+      "distance_two": 6,
+      "unequal_total_edge": 6
+    },
+    {
+      "n": 4,
+      "rates": "unit",
+      "graphs": 64,
+      "cases": 960,
+      "reversible": 511,
+      "distance_two": 281,
+      "unequal_total_edge": 168
+    },
+    {
+      "n": 4,
+      "rates": "index_plus_one",
+      "graphs": 64,
+      "cases": 960,
+      "reversible": 487,
+      "distance_two": 281,
+      "unequal_total_edge": 192
+    },
+    {
+      "n": 5,
+      "rates": "unit",
+      "graphs": 1024,
+      "cases": 31744,
+      "reversible": 10372,
+      "distance_two": 15622,
+      "unequal_total_edge": 5750
+    },
+    {
+      "n": 5,
+      "rates": "index_plus_one",
+      "graphs": 1024,
+      "cases": 31744,
+      "reversible": 9236,
+      "distance_two": 15622,
+      "unequal_total_edge": 6886
+    }
+  ],
+  "disagreements": []
+}

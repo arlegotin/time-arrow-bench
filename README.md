@@ -8,6 +8,18 @@ Now record only **how many** lights are on. Once the system has settled, the ent
 
 Time Arrow Bench is a known-answer test for methods that ask whether a recording looks statistically different when played backward. The square is small enough to solve by hand. The experiments show how much of that answer you can recover from different measurements.
 
+## Can the same idea read the direction of real retinal activity?
+
+We trained on 13 public mouse retinal recordings and tested on all 11 control recordings from a second study. Given a minute played forward and backward, the original rule tracking which cells stayed active picked the correct direction **62.7%** of the time. A rule using only the number of active cells also reached **62.7%**, scoring above chance in every held-out recording. Adding cell overlap to that count rule scored **59.7%**. The count trace carries direction in these recordings, even in minutes that start and end at the same count. [Retinal results, figure and replay commands](results/retinal_waves/REPORT.md) · [Frozen protocol](protocols/retinal_waves_v1.json)
+
+## Which measurements transfer to a physical experiment?
+
+A new study proves which subsets of graph sites reveal direction and tests three 32-reading schedules on measured colloidal particles. The original fixed-camera-sign comparison failed its held-out improvement criterion. With a separate particle to establish the local direction, bursts gained 2.2–7.0 points over sparse pairs across three dates; regular sampling came within one point of bursts on each. Unwrapped target endpoints reached 98.4–99.1% orientation accuracy with the same reference. [Study and replay commands](docs/OBSERVING_IRREVERSIBILITY.md) · [Physical results](results/colloid_transfer/REPORT.md) · [Sensor-placement proof](docs/SENSOR_PLACEMENT.md)
+
+Two further archives have independent measurements of the drive. In an optical trap, a bead's displacement distinguished compression from reversed expansion at matched laser power in **55.7–80.7%** of comparisons on two beads. Timing of the instrument readings alone reached **69.8%** in the strongest condition. In four battery cells, two voltage readings and the known cycler command correctly oriented **8 of 8** reference pulses. During all eight following zero-current rests, the voltage change reversed sign. [Optical results and apparatus controls](results/signed_drive_optical/REPORT.md) · [Battery results](results/signed_drive_battery/report.md) · [Independent-preparation study design](docs/PROSPECTIVE_ACQUISITION.md)
+
+At one fixed drive setting, the optical archive contains ten further recordings. A model trained on the original recording scored **98.59%** using instrument timing alone and **99.18%** after adding the bead. Compression crossed the middle 80% of the power range about **9.30 μs faster** on average. These recording-level results explain why the data are a demanding control for any claim about what the bead contributes. [Fixed-drive comparison and timing controls](results/optical_fixed_drive_repeats/REPORT.md)
+
 ## Did the test miss the arrow, or did the measurement lose it?
 
 | What changes | What the follow-up measures |
@@ -61,13 +73,14 @@ Each count is out of 1,000 recordings. Dense sampling used more snapshots. We ca
 
 Take the 512 independent pairs in either fixture and try your own test. Each `observations.npz` stores the later and earlier masks as `ends` and `starts`. Keep the episodes separate. [Irreversible fixture](results/fixtures/dsp/observations.npz) · [Matched reversible fixture](results/fixtures/refresh/observations.npz)
 
-The v0.3.0 archive includes the original 5,000 synthetic datasets, the dense study’s count tables for 7,998 trajectories, and the follow-up’s evidence for 6,000 pair datasets, 4,000 word datasets, and 6,998 trajectories. It includes the frozen protocols and analysis tools. Download the archive and `SHA256SUMS` from the release, then run the checks from the extracted root in Python 3.12. [Complete v0.3.0 archive](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.3.0)
+The v0.4.0 evidence archive includes the original 5,000 synthetic datasets, the follow-up simulations, and the recording-level results and score ledgers for the retinal, colloid, optical-trap and battery studies. Download the archive and `SHA256SUMS`, check the digest, and run the commands below from the extracted directory with Python 3.12. The retinal decision ledger can also be replayed directly from a clone. [Download v0.4.0](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.4.0) · [Retinal raw-data replay](results/retinal_waves/REPORT.md#reproduce-the-result)
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install --only-binary=:all: -r requirements.lock.txt
 .venv/bin/python -m pip install --no-deps -e .
 .venv/bin/python scripts/verify_public_release.py --root . --full
+.venv/bin/python -m scripts.run_retinal_waves --verify results/retinal_waves
 .venv/bin/python -m scripts.run_dense_recording --verify results/dense_recording
 .venv/bin/python -m scripts.run_c4_frontier --verify results/detectability_frontier/c4
 .venv/bin/python -m scripts.run_word_frontier --verify results/detectability_frontier/words
@@ -78,6 +91,6 @@ The first verification command rederives 25,000 observed scores from the origina
 
 ## Cite and credit
 
-**Artem Legotin (2026). _Time Arrow Bench: When four sites hide the arrow of time_ (v0.3.0). Zenodo. DOI 10.5281/zenodo.24777633.** Cite the version you used. [v0.3.0 DOI](https://doi.org/10.5281/zenodo.24777633) · [v0.2.1 mathematics edition](https://doi.org/10.5281/zenodo.24774953) · [v0.2.0 dense study](https://doi.org/10.5281/zenodo.24774211) · [v0.1.0 original study](https://doi.org/10.5281/zenodo.24763142) · [Machine-readable citation](CITATION.cff)
+**Artem Legotin (2026). _Time Arrow Bench: When four sites hide the arrow of time_ (v0.4.0). Zenodo. DOI 10.5281/zenodo.24861626.** Cite the version you used. [v0.4.0 DOI](https://doi.org/10.5281/zenodo.24861626) · [v0.4.0 release](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.4.0) · [v0.3.0 DOI](https://doi.org/10.5281/zenodo.24777633) · [v0.2.1 mathematics edition](https://doi.org/10.5281/zenodo.24774953) · [v0.2.0 dense study](https://doi.org/10.5281/zenodo.24774211) · [v0.1.0 original study](https://doi.org/10.5281/zenodo.24763142) · [Machine-readable citation](CITATION.cff)
 
-Original writing, figures, and synthetic research outputs use **CC BY 4.0**, which requires credit when you share the covered material. Original software uses **AGPL-3.0-only**, which requires preserving applicable notices and meeting its corresponding-source terms. Development, analysis, and editing used AI assistance under the project owner's direction. [License scope and reuse credit](LICENSING.md) · [Prior work and attribution](THIRD_PARTY_NOTICES.md)
+Original writing, figures, synthetic data and result compilations use **CC BY 4.0**, which requires credit when you share the covered material. Original software uses **AGPL-3.0-only**, which requires preserving applicable notices and meeting its corresponding-source terms. Development, analysis, and editing used AI assistance under the project owner's direction. [License scope and reuse credit](LICENSING.md) · [Prior work and attribution](THIRD_PARTY_NOTICES.md)

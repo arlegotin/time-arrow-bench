@@ -1,0 +1,308 @@
+{
+  "protocol_freeze": "151a37426d17d51e3b4bed0b570669bbf00cc618",
+  "protocol_sha256": "340067fc23b76394df2e0884652d988fdfccb29b94b3a922f57ef40ed73242a7",
+  "source": "https://doi.org/10.5281/zenodo.15277374",
+  "archive_url": "https://data.nasa.gov/docs/legacy/ames/1.Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post.zip",
+  "archive_sha256": "b4bdaf590b45c2e784174d1ad6e1556cac7b806fe5c0472092112fba46e96675",
+  "archive_bytes": 446404182,
+  "cells": {
+    "RW9": {
+      "member": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW9.mat",
+      "bytes": 87517151,
+      "sha256": "8169a09a539f350dcffa51a3fa3865279c57d627e80c6ad4ba53960399bea4a1"
+    },
+    "RW10": {
+      "member": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW10.mat",
+      "bytes": 86478157,
+      "sha256": "7c53dae256f93f161d19366e352d84f3be51ffe3cc63f096b03092f9d571fdd7"
+    },
+    "RW11": {
+      "member": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW11.mat",
+      "bytes": 88524843,
+      "sha256": "2bf4342813c7977dea3020263540147dab90e58112bd029e7667fe82a5614992"
+    },
+    "RW12": {
+      "member": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW12.mat",
+      "bytes": 90213262,
+      "sha256": "b69c3c006aaae292c0afd96e63be3afd944e244a486cc2e80d13ed96a0762103"
+    }
+  },
+  "results": {
+    "random": {
+      "endpoints": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 5,
+        "complete_cells": 1,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          },
+          "RW11": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          },
+          "RW12": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          }
+        },
+        "macro": {
+          "command": 1.0,
+          "opposite": 0.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      },
+      "slope": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 5,
+        "complete_cells": 1,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          },
+          "RW11": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          },
+          "RW12": {
+            "eligible_traces": 1,
+            "balanced_accuracy": null
+          }
+        },
+        "macro": {
+          "command": 1.0,
+          "opposite": 0.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      }
+    },
+    "reference": {
+      "endpoints": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 8,
+        "complete_cells": 4,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW11": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW12": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          }
+        },
+        "macro": {
+          "command": 1.0,
+          "opposite": 0.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      },
+      "slope": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 8,
+        "complete_cells": 4,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW11": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW12": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 1.0,
+              "opposite": 0.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          }
+        },
+        "macro": {
+          "command": 1.0,
+          "opposite": 0.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      }
+    },
+    "rest": {
+      "endpoints": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 8,
+        "complete_cells": 4,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW11": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW12": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          }
+        },
+        "macro": {
+          "command": 0.0,
+          "opposite": 1.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      },
+      "slope": {
+        "planned_cells": 4,
+        "planned_traces": 8,
+        "eligible_traces": 8,
+        "complete_cells": 4,
+        "cells": {
+          "RW9": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW10": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW11": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          },
+          "RW12": {
+            "eligible_traces": 2,
+            "balanced_accuracy": {
+              "command": 0.0,
+              "opposite": 1.0,
+              "rise": 0.5,
+              "fair_sign": 0.5
+            }
+          }
+        },
+        "macro": {
+          "command": 0.0,
+          "opposite": 1.0,
+          "rise": 0.5,
+          "fair_sign": 0.5
+        }
+      }
+    }
+  }
+}

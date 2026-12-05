@@ -1,0 +1,19 @@
+{
+  "study": "Orientation of independently labelled voltage traces",
+  "source": "https://doi.org/10.5281/zenodo.15277374",
+  "archive": "https://data.nasa.gov/docs/legacy/ames/1.Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post.zip",
+  "bytes": 446404182,
+  "sha256": "b4bdaf590b45c2e784174d1ad6e1556cac7b806fe5c0472092112fba46e96675",
+  "cells": ["RW9", "RW10", "RW11", "RW12"],
+  "series": {
+    "reference_charge": ["pulsed charge (charge)", "C", 1],
+    "reference_discharge": ["pulsed load (discharge)", "D", -1],
+    "random_charge": ["charge (random walk)", "C", 1],
+    "random_discharge": ["discharge (random walk)", "D", -1]
+  },
+  "selection": "Take the first occurrence of each listed comment in original MAT order in each cell. Require type match. No substitution for missing or short records. For each primary reference pulse also take its next step only if a rest of the same pulse type. Require pulsed charge (rest) or pulsed load (rest) and R.",
+  "observation": "Use 32 voltage readings nearest elapsed seconds 10+3i, i=0..31, no interpolation. Each timestamp must be finite, strictly increasing and within 0.15 s of target, all chosen indices unique, ties choose earlier. The 2-read method consumes the first and last of these time positions. Determine eligibility per method using only its required reads. Report exclusions. No state-of-charge, current, filename, age or absolute time supplied to the scorer.",
+  "scores": "Two readings: last minus first. 32 readings: ordinary least-squares voltage slope on nominal elapsed times. Voltage is even under reversal. Multiply each response score by the logged command sign (+charge, -discharge) to choose which presentation is chronological; zero receives half credit. Also score the unconditional voltage rise rule, the opposite command and the balanced expected score over equally likely command signs. Physically logged current is independent diagnostic only; report measured median amperes for these samples on the archive's own convention. Centered time and increasing nominal spacing yield exact antisymmetry up to numerical roundoff; handle constant values exactly.",
+  "outcomes": "Primary: reference pulse endpoints with true sign, equal weight to charge and discharge per physical cell. Secondary: regular slope, randomized-step generalization, post-pulse rest with preceding sign and its opposite. Summarize per cell and macro mean over complete cells with denominators. A zero-current rest may retain relaxation from its previous pulse. Report which random records are eligible; do not replace them. Use descriptive accuracy only. No independence assigned to windows, repeated signs or the two presentations. Manufacturing batches, cell histories and initial states of charge are not controlled.",
+  "unseen_at_freeze": "Only public experiment descriptions, source hashes and step names/timing were used to select the protocol."
+}

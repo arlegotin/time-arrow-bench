@@ -1,0 +1,166 @@
+{
+  "doi": "10.5281/zenodo.17201161",
+  "record_id": "17201161",
+  "source": "https://zenodo.org/records/17201161",
+  "title": "Dataset and codes for calibration and data analysis of Fluctuation Theorems with optical tweezers",
+  "authors": [
+    "Tavares Martins, Thalyta",
+    "Hernandes Alves Malavazi, André",
+    "Prado Kamizaki, Lucas",
+    "Petrosyan, Artyom",
+    "Besga, Benjamin",
+    "Ciliberto, Sergio",
+    "Muniz, Sérgio"
+  ],
+  "publication_date": "2025-09-25",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "paper_doi": "10.1140/epjp/s13360-025-07181-4",
+  "archive": {
+    "name": "Data.zip",
+    "bytes": 9387094413,
+    "md5": "dfa303b1ff8b2462aca556308ddb0ca9",
+    "url": "https://zenodo.org/api/records/17201161/files/Data.zip/content"
+  },
+  "documentation": {
+    "name": "Codes.zip",
+    "bytes": 2592047,
+    "md5": "37c363eb839b6bcf7d2aa9229d5993cf",
+    "url": "https://zenodo.org/api/records/17201161/files/Codes.zip/content",
+    "members": [
+      "Protocols.ipynb",
+      "Acquisition.ipynb",
+      "utils_prot.py",
+      "utils_calTS.py"
+    ]
+  },
+  "selection": "For both archived amplitudes, take version zero at the shortest and longest common protocol duration. Source member names and headers were inspected before scoring.",
+  "archive_population": {
+    "amplitude_in_initial_stiffness_units": [
+      1,
+      10
+    ],
+    "ramp_duration_tau_r": [
+      0.1,
+      0.15,
+      0.21,
+      0.31,
+      0.45,
+      0.65,
+      0.95,
+      1.38,
+      2.0
+    ],
+    "versions_per_condition": 11,
+    "protocol_files": 198,
+    "nominal_cycles_per_version": 1000
+  },
+  "grouping": "Protocols.ipynb attributes the amplitude-specific calibration constants to different particles for the two datasets. All durations, versions and cycles at one amplitude share a conservative bead group. Chamber, suspension batch and measurement day are unidentified. Bead and modulation amplitude are confounded.",
+  "channels": [
+    {
+      "column": 0,
+      "quantity": "horizontal bead-position signal from the quadrant photodiode",
+      "unit": "V"
+    },
+    {
+      "column": 1,
+      "quantity": "laser-power monitor on a separate photodiode",
+      "unit": "V"
+    }
+  ],
+  "acquisition": "Protocols.ipynb loads two stored columns in this order. Acquisition.ipynb illustrates the original 5-channel detector setup. The monitor separately records changes in laser intensity that modulate stiffness. Compression is increasing stiffness and expansion is decreasing stiffness. There is no signed horizontal translation command.",
+  "sample_rate_hz": 100000,
+  "initial_trap_stiffness_N_per_m": 1.5e-06,
+  "waveform": "The acquisition waveform consists of a 20 ms low-stiffness dwell, a linear compression ramp, a 20 ms high-stiffness dwell, and a linear expansion ramp. Both ramps have the duration in the filename. A rising or falling edge of the independent power monitor locates the transitions because the command start is asynchronous with sampling. File lengths may be clipped.",
+  "paper_nominal_initial_relaxation_time_s": 0.012,
+  "sample_covariates": "Protocols.ipynb gives amplitude-dependent calibrations, with stiffness a_TS * PD + b_TS in N/m and displacement sensitivity a_S * PD + b_S.",
+  "calibrations": {
+    "1": {
+      "a_TS": 2.48997e-05,
+      "b_TS": 8.99e-08,
+      "a_S": 1172500.0,
+      "b_S": 3333200.0
+    },
+    "10": {
+      "a_TS": 2.49684e-05,
+      "b_TS": -3.54e-08,
+      "a_S": 604200.0,
+      "b_S": 3397900.0
+    }
+  },
+  "digest_provenance": "Zenodo supplies the outer archive MD5. ZIP local and central directories supply member sizes, offsets and CRC-32. SHA-256 and NPY shapes were recorded locally from selected, inflated members. Each indexed ZIP range begins at its local header and spans zip_header_bytes + compressed_bytes.",
+  "files": [
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=1lambdai_duration=0.1taur_version=0.npy",
+      "amplitude": 1,
+      "duration_tau_r": 0.1,
+      "version": 0,
+      "bead_group": "amplitude_1",
+      "bytes": 67822096,
+      "sha256": "24dd65997228e71d8d06454df20d15a09e5a59debaf8237855cc342d8764c2ef",
+      "archive_crc32": "e404a070",
+      "zip_offset": 5365141514,
+      "zip_header_bytes": 106,
+      "compressed_bytes": 32517866,
+      "shape": [
+        4238873,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=1lambdai_duration=2.0taur_version=0.npy",
+      "amplitude": 1,
+      "duration_tau_r": 2.0,
+      "version": 0,
+      "bead_group": "amplitude_1",
+      "bytes": 140439456,
+      "sha256": "1172aa42a4f9c2eaef3bec7b247e9d499ba4bcff6f889088bbf7d99b1eb63192",
+      "archive_crc32": "6605bd56",
+      "zip_offset": 8612675537,
+      "zip_header_bytes": 106,
+      "compressed_bytes": 70411541,
+      "shape": [
+        8777458,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=0.npy",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "version": 0,
+      "bead_group": "amplitude_10",
+      "bytes": 67840080,
+      "sha256": "7f3652f2402350c04780090d1a8bcab958d1f2864502afb01167f35a3ffa9add",
+      "archive_crc32": "4db91c35",
+      "zip_offset": 787141045,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 33996202,
+      "shape": [
+        4239997,
+        2
+      ],
+      "dtype": "<f8"
+    },
+    {
+      "name": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=2.0taur_version=0.npy",
+      "amplitude": 10,
+      "duration_tau_r": 2.0,
+      "version": 0,
+      "bead_group": "amplitude_10",
+      "bytes": 140799104,
+      "sha256": "ef75515e44a37e7756e961f74ee894df24038fc12fe1fc0e2538c4bff109f6ee",
+      "archive_crc32": "75d18c83",
+      "zip_offset": 4185078952,
+      "zip_header_bytes": 107,
+      "compressed_bytes": 73700510,
+      "shape": [
+        8799936,
+        2
+      ],
+      "dtype": "<f8"
+    }
+  ]
+}

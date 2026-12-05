@@ -5,6 +5,8 @@ import csv
 from dataclasses import replace
 from hashlib import file_digest
 import json
+import os
+import subprocess
 from math import isclose
 from pathlib import Path
 import sys
@@ -16,6 +18,116 @@ WITHHELD_SOURCES = {
     for directory in ("docs", "inputs") for extension in ("pdf", "zip")
 }
 REDACTED_SOURCES = {"results/environment.json", "results/install.json"}
+
+
+# Explicit allowlist of study derivatives included in the public evidence.
+# Raw coordinates remain in the upstream archive and in the local download cache.
+OBSERVATION_STUDY = (
+    "docs/SENSOR_PLACEMENT.md", "docs/OBSERVING_IRREVERSIBILITY.md", "inputs/colloids_13908799.json",
+    "protocols/phase_budget_v1.json", "protocols/colloid_reference_v1.json",
+    *(f"src/time_arrow_challenge/{name}.py" for name in ("acquisition", "circular", "colloids")),
+    *(f"scripts/{name}.py" for name in ("run_sensor_placement", "run_phase_benchmark", "fetch_colloids",
+        "run_colloid_transfer", "colloid_reference", "report_colloid_transfer")),
+    *(f"tests/test_{name}.py" for name in ("sensor_placement", "phase_acquisition", "circular", "colloid_io",
+        "colloid_transfer", "colloid_reference")),
+    *(f"results/sensor_placement/{name}" for name in ("protocol.json", "exhaustive.json", "pairs.csv", "replicates.npz")),
+    *(f"results/phase_benchmark/{name}" for name in ("REPORT.md", "checksums.json", "decisions.npz", "detection.csv",
+        "gate.json", "orientation.csv", "paired.csv", "runtime.json", "summary.json")),
+    "results/colloid_transfer/REPORT.md", "results/colloid_transfer/orientation.png",
+    *(f"results/colloid_transfer/{stage}/{name}" for stage in ("develop", "evaluate")
+      for name in ("eligibility.csv", "recording_accuracy.csv", "track_scores.csv.gz", "accuracy.json",
+                   "recordings.json", "quality_flags.json")),
+    "results/colloid_transfer/develop/freeze.json", "results/colloid_transfer/evaluate/triage.json",
+    *(f"results/colloid_transfer/reference/{stage}/{name}" for stage in ("develop", "evaluate")
+      for name in ("reference_tracks.csv", "recording_accuracy.csv", "date_status.json", "accuracy.json")),
+    "results/colloid_transfer/reference/develop/freeze.json", "results/colloid_transfer/reference/evaluate/comparisons.json",
+)
+
+
+INDEPENDENT_DRIVE_STUDY = (
+    "docs/PROSPECTIVE_ACQUISITION.md", "inputs/optical_drive_17201161.json",
+    *(f"protocols/{name}.json" for name in (
+        "signed_drive_optical_v1", "signed_drive_battery_v1", "optical_drive_waveform_sensitivity")),
+    *(f"scripts/{name}.py" for name in (
+        "run_signed_drive_battery", "run_signed_drive_optical", "fetch_optical_drive",
+        "check_optical_waveform", "plot_signed_drive", "plan_paired_acquisitions")),
+    *(f"tests/test_{name}.py" for name in (
+        "signed_drive_battery", "signed_drive_optical", "optical_waveform", "plan_paired_acquisitions")),
+    *(f"results/signed_drive_battery/{name}" for name in (
+        "current_audit.jsonl", "decisions.jsonl", "summary.json", "report.md")),
+    *(f"results/signed_drive_optical/{name}" for name in (
+        "decisions.csv.gz", "summary.json", "waveform.json", "orientation.png", "REPORT.md")),
+)
+
+
+FIXED_DRIVE_REPEATS = (
+    "docs/PREPARATION_ENDPOINT.md", "inputs/optical_fixed_drive_repeats.json",
+    "protocols/optical_fixed_drive_repeats_v1.json", "protocols/optical_timing_overlap.json",
+    *(f"scripts/{name}.py" for name in (
+        "fetch_optical_repeats", "run_optical_fixed_drive_repeats", "diagnose_optical_ramp_width",
+        "score_preparation_pairs", "check_optical_timing_overlap")),
+    "tests/test_optical_fixed_drive_repeats.py", "tests/test_score_preparation_pairs.py", "tests/test_optical_timing_overlap.py",
+    *(f"results/optical_fixed_drive_repeats/{name}" for name in (
+        "REPORT.md", "summary.json", "cycles.csv.gz", "timing_width.csv", "timing_width.png", "overlap.json")),
+)
+
+
+RETINAL_WAVES = (
+    "protocols/retinal_waves_v1.json", "inputs/retinal_waves_v1.csv",
+    "scripts/retinal_wave_inputs.py", "scripts/retinal_wave_scores.py", "scripts/run_retinal_waves.py",
+    "tests/test_retinal_wave_inputs.py", "tests/test_retinal_wave_scores.py", "tests/test_run_retinal_waves.py",
+    *(f"results/retinal_waves/{name}"
+      for name in ("REPORT.md", "accuracy.png", "summary.json", "windows.csv", "recordings.csv", "surrogates.csv")),
+)
+
+
+def verify_repeats(root, cache):
+    for name in FIXED_DRIVE_REPEATS:
+        _public_file(root, name)
+    env = dict(os.environ, PYTHONPATH=str(root / "src"), PYTHONDONTWRITEBYTECODE="1")
+    folder = "results/optical_fixed_drive_repeats"
+    for module, target in (("run_optical_fixed_drive_repeats", folder),
+                           ("diagnose_optical_ramp_width", f"{folder}/timing_width.csv"),
+                           ("check_optical_timing_overlap", f"{folder}/overlap.json")):
+        subprocess.run([sys.executable, "-m", f"scripts.{module}", "--cache", str(cache.resolve()),
+                        "--verify", target], cwd=root, env=env, check=True)
+    return {"recording_transfer": True, "drive_width_diagnostic": True, "matched_timing": True}
+
+
+def verify_signed_drive(root, optical_cache, battery_archive):
+    for name in INDEPENDENT_DRIVE_STUDY:
+        _public_file(root, name)
+    env = dict(os.environ, PYTHONPATH=str(root / "src"), PYTHONDONTWRITEBYTECODE="1")
+    commands = []
+    if optical_cache:
+        cache = str(optical_cache.resolve())
+        commands.extend([
+            ["scripts.run_signed_drive_optical", "--cache", cache, "--verify", "results/signed_drive_optical"],
+            ["scripts.check_optical_waveform", "--cache", cache, "--verify", "results/signed_drive_optical/waveform.json"],
+        ])
+    if battery_archive:
+        commands.append(["scripts.run_signed_drive_battery", "--archive", str(battery_archive.resolve()), "--verify"])
+    for command in commands:
+        subprocess.run([sys.executable, "-m", *command], cwd=root, env=env, check=True)
+    return {"optical_and_waveform_raw_replay": bool(optical_cache), "battery_raw_replay": bool(battery_archive)}
+
+
+def verify_observations(root, cache=None):
+    """Regenerate study evidence using the exported sources and the optional raw coordinate archive."""
+    for name in OBSERVATION_STUDY:
+        _public_file(root, name)
+    env = dict(os.environ, PYTHONPATH=str(root / "src"), PYTHONDONTWRITEBYTECODE="1")
+    physical = "results/colloid_transfer"
+    commands = [
+        ["scripts.run_sensor_placement", "--verify", "results/sensor_placement"],
+        ["scripts.run_phase_benchmark", "--verify", "results/phase_benchmark"],
+        ["scripts.colloid_reference", "--verify", physical],
+    ]
+    if cache is not None:
+        commands.append(["scripts.run_colloid_transfer", "--verify", physical, "--cache", str(cache.resolve())])
+    for command in commands:
+        subprocess.run([sys.executable, "-m", *command], cwd=root, env=env, check=True)
+    return {"graph": True, "circular": True, "supplemental": True, "physical_raw_replay": cache is not None}
 
 
 def file_hash(path):
@@ -138,7 +250,7 @@ def _audit_tables(results, operating, nulls, costs):
                 _require(matches, f"{table} {key(row)} differs for {name}")
 
 
-def verify(root, *, full=False):
+def verify(root, *, full=False, retina_cache=None):
     root = root.resolve()
     envelope = json.loads(_public_file(root, "protocol_frozen.json").read_bytes())
     manifest, published_source_hashes = _validate_profile(root, envelope, full)
@@ -169,6 +281,15 @@ def verify(root, *, full=False):
             result.update(evidence)
             result["table_rows"] = {"operating_points": len(operating), "null_calibration": len(nulls),
                                     "cost_failures": len(costs)}
+    if retina_cache is not None:
+        _require(set(RETINAL_WAVES) <= manifest["files"].keys(),
+                 "the public manifest lacks required retinal wave files")
+        subprocess.run(
+            [sys.executable, "-B", "-m", "scripts.run_retinal_waves", "--cache", str(retina_cache.resolve()),
+             "--verify", "results/retinal_waves"],
+            cwd=root, stdout=sys.stderr, check=True,
+        )
+        result["retinal_waves_verified"] = True
     return result
 
 
@@ -176,10 +297,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="public snapshot or extracted archive root")
     parser.add_argument("--full", action="store_true", help="recompute all 25,000 observed statistics from the full archive")
+    parser.add_argument("--study", action="store_true", help="replay the graph, circular and reference-particle studies")
+    parser.add_argument("--study-cache", type=Path, help="also regenerate the physical study from this Zenodo cache")
+    parser.add_argument("--optical-cache", type=Path, help="replay matched-power bead and instrument comparisons")
+    parser.add_argument("--battery-archive", type=Path, help="replay independent-command validation from the NASA ZIP")
+    parser.add_argument("--optical-repeats-cache", type=Path, help="replay all eleven fixed-drive optical files")
+    parser.add_argument("--retina-cache", type=Path, help="recompute retinal wave results from this input cache")
     args = parser.parse_args()
     sys.dont_write_bytecode = True
     sys.path.insert(0, str(args.root.resolve() / "src"))
-    print(json.dumps(verify(args.root, full=args.full), indent=2, sort_keys=True))
+    result = verify(args.root, full=args.full, retina_cache=args.retina_cache)
+    if args.study or args.study_cache is not None:
+        result["observation_study"] = verify_observations(args.root.resolve(), args.study_cache)
+    if args.optical_cache or args.battery_archive:
+        result["independent_drive"] = verify_signed_drive(args.root.resolve(), args.optical_cache, args.battery_archive)
+    if args.optical_repeats_cache:
+        result["fixed_drive_repeats"] = verify_repeats(args.root.resolve(), args.optical_repeats_cache)
+    print(json.dumps(result, indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":

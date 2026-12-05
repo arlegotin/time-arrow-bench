@@ -5,26 +5,26 @@ title: "Time Arrow Bench: When four sites hide the arrow of time"
 authors:
   - family-names: Legotin
     given-names: Artem
-version: 0.3.0
-date-released: "2026-12-03"
-doi: "10.5281/zenodo.24777633"
+version: 0.4.0
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24861626"
 repository-code: "https://github.com/arlegotin/time-arrow-bench"
-url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.3.0"
+url: "https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.4.0"
 license:
   - AGPL-3.0-only
   - CC-BY-4.0
 abstract: >-
-  A known-answer benchmark for separating time asymmetry lost by measurement,
-  missed by a statistic, or too weak at a stated budget. The stationary count
-  history of an irreversible four-cycle matches a reversible control exactly.
-  At a short gap, a graph-informed score detects asymmetry in 976 of 1,000 fresh
-  datasets, versus 590 for detailed balance. In a separate fixed-budget study,
-  moving 256 readings into bursts raises overlap detection from 62.1% to 86.7%.
-  An exact seven-cycle example shows how moving a single reading can expose
-  time asymmetry in a binary observation. Includes proofs, matched controls,
-  confirmed operating points, frozen protocols, and replayable synthetic evidence.
+  A known-answer four-site model demonstrates that population counts can erase
+  the arrow of time. This release tests which observations preserve time direction
+  in public recordings of retinal waves, colloids, optically trapped beads, and
+  battery cells. On 154 held-out minutes of mouse retinal activity, the original
+  cell-overlap score and a count-only comparator both reach 62.7% orientation
+  accuracy. Adding cell overlap to the count model yields 59.7%. The release
+  includes the synthetic controls, frozen protocols, score ledgers, source
+  manifests, and replay tools.
 keywords:
   - time reversal
+  - retinal waves
   - statistical power
   - dynamic space packing
   - benchmark

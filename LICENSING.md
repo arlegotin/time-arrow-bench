@@ -6,13 +6,13 @@ Copyright © 2026 Artem Legotin for original project material.
 
 Original source code, scripts, tests, executable configurations, and build material use **GNU Affero General Public License version 3 only** (`AGPL-3.0-only`). Preserve the applicable copyright and license notices when distributing covered code. The license sets out the corresponding-source obligations for distribution and for users who interact remotely with a covered modified version. [Full AGPL terms](LICENSE)
 
-## Writing, figures, and synthetic results
+## Writing, figures, and research results
 
-Original mathematical exposition, documentation, figures, and released synthetic datasets and result compilations use **Creative Commons Attribution 4.0 International** (`CC-BY-4.0`). When you share covered material, retain the supplied credit and notices, link to the cited version and license as practicable, and indicate any modifications. You can use this credit line for v0.3.0 and add a description of your changes if you made any.
+Original mathematical exposition, documentation, figures, and released synthetic datasets and result compilations use **Creative Commons Attribution 4.0 International** (`CC-BY-4.0`). When you share covered material, retain the supplied credit and notices, link to the cited version and license as practicable, and indicate any modifications. You can use this credit line for v0.4.0 and add a description of your changes if you made any.
 
-> From Artem Legotin, *Time Arrow Bench* (v0.3.0), DOI 10.5281/zenodo.24777633, CC BY 4.0.
+> From Artem Legotin, *Time Arrow Bench* (v0.4.0), DOI 10.5281/zenodo.24861626, CC BY 4.0.
 
-[Version DOI](https://doi.org/10.5281/zenodo.24777633) · [Full CC BY 4.0 terms](licenses/CC-BY-4.0.txt)
+[Version DOI](https://doi.org/10.5281/zenodo.24861626) · [Versioned release](https://github.com/arlegotin/time-arrow-bench/releases/tag/v0.4.0) · [Full CC BY 4.0 terms](licenses/CC-BY-4.0.txt)
 
 The two identifiers describe different parts of the release. The licenses grant reuse under their respective terms. They apply to rights held in the released materials. Facts, mathematical ideas, and independent implementations fall outside this project's copyright claim.
 

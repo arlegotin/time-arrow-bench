@@ -1,0 +1,49 @@
+{
+  "graphs": [
+    "c4_unit",
+    "c5_unit",
+    "k23_balanced",
+    "p3_unit",
+    "c4_unbalanced"
+  ],
+  "lags": [
+    0.02,
+    0.28768207245178085,
+    2.0
+  ],
+  "episodes": [
+    128,
+    512
+  ],
+  "repetitions": 1000,
+  "conditional_draws": 999,
+  "alpha": 0.05,
+  "seed_root": [
+    20261205,
+    2
+  ],
+  "seed_components": [
+    "root0",
+    "root1",
+    "graph_index",
+    "lag_index",
+    "u",
+    "v",
+    "episodes",
+    "law: 0=packing, 1=sym",
+    "purpose: 0=counts, 1=conditional_draws"
+  ],
+  "arrays": "counts_<graph_index>_<lag_index>_<u>_<v>_<episodes>_<law>; extremes_ uses identical suffix",
+  "snapshot_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "estimands": [
+    "population forward/reverse TV",
+    "population KL to pair-symmetrized null (nats/episode)",
+    "rejection probability for independent packing pairs and independent symmetrized null pairs"
+  ],
+  "interval": "pointwise Wilson 95%, independent datasets within each operating point"
+}

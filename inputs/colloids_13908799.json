@@ -1,0 +1,741 @@
+{
+  "doi": "10.5281/zenodo.13908799",
+  "record_id": "13908799",
+  "version": "1",
+  "title": "Precisely controlled colloids: A playground for path-wise non-equilibrium physics",
+  "publication_date": "2024-10-09",
+  "authors": [
+    "Dieball, Cai",
+    "Mohebi-Satalsari, Yasamin",
+    "Zuccolotto-Bernez, Angel Bladimir",
+    "Egelhaaf, Stefan U.",
+    "Escobedo Sanchez, Manuel Alejandro",
+    "Godec, Aljaz"
+  ],
+  "source": "https://zenodo.org/records/13908799",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "methods_url": "https://arxiv.org/html/2410.07026v1",
+  "format_source": "instruction.pdf",
+  "condition_and_count_source": "Book1.xlsx, Sheet1 columns B, D, E",
+  "frame_bounds_source": "Paper section 2.3 gives 90000 passive and 45000 driven frames per measurement. One-based frame indices in instruction.pdf. Validate the observed frame range against movie bounds.",
+  "field_source": "Paper section 2.3 gives 1280 by 1024 pixels. Nominal field used as an edge diagnostic. Camera origin is approximated by zero.",
+  "particle_id_scope": "Fourth source column, local to this file; identify a track by (recording, particle_id).",
+  "grouping": "Date and preparation from filenames; segments with the same numeric prefix share a parent recording. Published metadata do not establish independence between recordings within a preparation.",
+  "paper_doi": "10.1039/D4SM01189A",
+  "axis_and_drive_metadata": "X increases with the first camera coordinate. Book1.xlsx labels the state and count. The archive files and paper do not give a per-recording stage-direction label or an A/B to signed-axis mapping.",
+  "files": [
+    {
+      "name": "412_3um_20X-0_5NA_25FPS_speed000um_0611_sampledate_0411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/412_3um_20X-0_5NA_25FPS_speed000um_0611_sampledate_0411_LP1200mW.dat/content",
+      "bytes": 356933398,
+      "md5": "3937502923d3e8aa0977427f2ac51a78",
+      "sha256": "3d6ce742fe13828c0254b8b245224aeff6073d4d8576a2f06fff54e029013d64",
+      "recording": "412",
+      "parent_recording": "412",
+      "date": "0611",
+      "preparation": "0411",
+      "condition": "passive",
+      "expected_tracks": 113,
+      "workbook_row": 3,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "421_3um_20X-0_5NA_25FPS_speed000um_0711_sampledate_0411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/421_3um_20X-0_5NA_25FPS_speed000um_0711_sampledate_0411_LP1200mW.dat/content",
+      "bytes": 311858244,
+      "md5": "c748c830de996504f86183d12bc219b3",
+      "sha256": "6cf0827390f1182031d6808df5eb63c5ce834e59031aab817cca370f4d953f3b",
+      "recording": "421",
+      "parent_recording": "421",
+      "date": "0711",
+      "preparation": "0411",
+      "condition": "passive",
+      "expected_tracks": 99,
+      "workbook_row": 4,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "426_3um_20X-0_5NA_25FPS_speed000um_0911_sampledate_0411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/426_3um_20X-0_5NA_25FPS_speed000um_0911_sampledate_0411_LP1200mW.dat/content",
+      "bytes": 392733851,
+      "md5": "c3854f7033992fbdb1af0a7afdfc2ad6",
+      "sha256": "8736cd8bf96577654c47631bbfed45640d890219e1d3aef9272c1dc4de781ba3",
+      "recording": "426",
+      "parent_recording": "426",
+      "date": "0911",
+      "preparation": "0411",
+      "condition": "passive",
+      "expected_tracks": 124,
+      "workbook_row": 5,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "438_3um_20X-0_5NA_25FPS_speed000um_1411_sampledate_0911_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/438_3um_20X-0_5NA_25FPS_speed000um_1411_sampledate_0911_LP1200mW.dat/content",
+      "bytes": 399859107,
+      "md5": "0947ce97a70b98a3a64067fa2e66e91d",
+      "sha256": "4b8c4c437701a77f6ec0583e8536e6ecd37168a026f1c303cf17cfb137c67163",
+      "recording": "438",
+      "parent_recording": "438",
+      "date": "1411",
+      "preparation": "0911",
+      "condition": "passive",
+      "expected_tracks": 126,
+      "workbook_row": 6,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "444_3um_20X-0_5NA_25FPS_speed000um_1611_sampledate_0911_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/444_3um_20X-0_5NA_25FPS_speed000um_1611_sampledate_0911_LP1200mW.dat/content",
+      "bytes": 414847499,
+      "md5": "e5d11fc7dddc04441013c0af9cf7899b",
+      "sha256": "fe66dbdff4c15e286eea6ce8eaa5d2056826631898e66b179835a7fd250e12f7",
+      "recording": "444",
+      "parent_recording": "444",
+      "date": "1611",
+      "preparation": "0911",
+      "condition": "passive",
+      "expected_tracks": 131,
+      "workbook_row": 7,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "448_3um_20X-0_5NA_25FPS_speed000um_1611_sampledate_0911_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/448_3um_20X-0_5NA_25FPS_speed000um_1611_sampledate_0911_LP1200mW.dat/content",
+      "bytes": 357128007,
+      "md5": "404d9b21ad18e4a3a95bf454d62fd40f",
+      "sha256": "038cbc05b6ed8381d90ee1f29acaedbb4e4f26b7fefd6d42e62cca6630816a35",
+      "recording": "448",
+      "parent_recording": "448",
+      "date": "1611",
+      "preparation": "0911",
+      "condition": "passive",
+      "expected_tracks": 113,
+      "workbook_row": 8,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "452_3um_20X-0_5NA_25FPS_speed000um_1711_sampledate_0911_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/452_3um_20X-0_5NA_25FPS_speed000um_1711_sampledate_0911_LP1200mW.dat/content",
+      "bytes": 292552267,
+      "md5": "6d3de4ede66ce87d4413a3aebf3174c7",
+      "sha256": "c49dd963e8a6271ccffe77e51a31c1599c9c72774b8f1b60b7dd34ef76fd848b",
+      "recording": "452",
+      "parent_recording": "452",
+      "date": "1711",
+      "preparation": "0911",
+      "condition": "passive",
+      "expected_tracks": 93,
+      "workbook_row": 9,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "462_3um_20X-0_5NA_25FPS_speed000um_2811_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/462_3um_20X-0_5NA_25FPS_speed000um_2811_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 350909450,
+      "md5": "bf1821e899a03bea2583a2ed5d34c145",
+      "sha256": "73f64c24a4ca4b95b86f9fd56d33e00d53637f523ee53a02fc522259c1bcfbc9",
+      "recording": "462",
+      "parent_recording": "462",
+      "date": "2811",
+      "preparation": "2411",
+      "condition": "passive",
+      "expected_tracks": 111,
+      "workbook_row": 10,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "463a_speed0053um_2811_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/463a_speed0053um_2811_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 158228641,
+      "md5": "76d003fae9817688ccf523689660480f",
+      "sha256": "50e6739b567ab34c8c005e5b99397cea77d836d3a38d5b00bf4a4401dee0e1c7",
+      "recording": "463a",
+      "parent_recording": "463",
+      "date": "2811",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 101,
+      "workbook_row": 11,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "464a_speed0053um_2811_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/464a_speed0053um_2811_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 131470715,
+      "md5": "9207a4d1fdd701d69dfc8b6bc12edd36",
+      "sha256": "7708d1a22369262603b74a12b1b813720d559c99fbf553aa26a20bd06988038e",
+      "recording": "464a",
+      "parent_recording": "464",
+      "date": "2811",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 84,
+      "workbook_row": 12,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "464b_speed0053um_2811_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/464b_speed0053um_2811_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 131561965,
+      "md5": "e900dfc3321ef1e152317c38623d2898",
+      "sha256": "52016f5ac4394e4dce792160b0dd2b04243e23ae435ce03f590e673e8ab2157b",
+      "recording": "464b",
+      "parent_recording": "464",
+      "date": "2811",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 84,
+      "workbook_row": 13,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "467_3um_20X-0_5NA_25FPS_speed000um_2911_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/467_3um_20X-0_5NA_25FPS_speed000um_2911_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 341477249,
+      "md5": "f33321010dd807df746d0bf9f688cb14",
+      "sha256": "3b82bb69d7ab8b6d9a9d8888cf647887c31d4621240c327f0b7f7263705e109c",
+      "recording": "467",
+      "parent_recording": "467",
+      "date": "2911",
+      "preparation": "2411",
+      "condition": "passive",
+      "expected_tracks": 108,
+      "workbook_row": 14,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "468a_speed0053um_2911_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/468a_speed0053um_2911_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 150571801,
+      "md5": "f4aa61c8d116b6f65f5e40788796ca0a",
+      "sha256": "f1b79d2bfa7f3f3cd5c88367d748280770d44e82667a8cfd1c32b8000b4f4737",
+      "recording": "468a",
+      "parent_recording": "468",
+      "date": "2911",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 96,
+      "workbook_row": 15,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "468b_speed0053um_2911_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/468b_speed0053um_2911_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 145840808,
+      "md5": "81ea4c18162b8682aa08fd905f382aa4",
+      "sha256": "3ecc4063d8c569f41536540fca381830b27c552833295ce1840df085328c0e6d",
+      "recording": "468b",
+      "parent_recording": "468",
+      "date": "2911",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 93,
+      "workbook_row": 16,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "469a_speed0053um_2911_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/469a_speed0053um_2911_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 134794852,
+      "md5": "4aeae359487a4129cc5d97806091a7ea",
+      "sha256": "94f82922db632335cd22ec2cb94c3f4b71241d2fd6ff16853900c226d1097297",
+      "recording": "469a",
+      "parent_recording": "469",
+      "date": "2911",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 86,
+      "workbook_row": 17,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "469b_speed0053um_2911_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/469b_speed0053um_2911_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 123825916,
+      "md5": "c74eba007ad67e1819d9f0a9cc2de61c",
+      "sha256": "4d99b21b1dc331278e354e1252fea09c6fd635e30460f7a7ed13550a7b6c9bbf",
+      "recording": "469b",
+      "parent_recording": "469",
+      "date": "2911",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 79,
+      "workbook_row": 18,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "472_3um_20X-0_5NA_25FPS_speed000um_3011_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/472_3um_20X-0_5NA_25FPS_speed000um_3011_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 337553718,
+      "md5": "c1ca3862aebe7924434bc989dc8fbd44",
+      "sha256": "ab0b72a612fd908988ab733376e9ee72a9c9f49d189aeda232a2155f0c878621",
+      "recording": "472",
+      "parent_recording": "472",
+      "date": "3011",
+      "preparation": "2411",
+      "condition": "passive",
+      "expected_tracks": 107,
+      "workbook_row": 19,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "473a_speed0053um_3011_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/473a_speed0053um_3011_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 169681311,
+      "md5": "1b9297d5affe7fe54e80cbb01f3e00a2",
+      "sha256": "38e817a3eed168156600010da4a4a70564ccbc9e8b8a5311334ec3b1478a4f6a",
+      "recording": "473a",
+      "parent_recording": "473",
+      "date": "3011",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 108,
+      "workbook_row": 20,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "473b_speed0053um_3011_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/473b_speed0053um_3011_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 155128600,
+      "md5": "7841ff93de28d18ac33e6f2ca79317c5",
+      "sha256": "014ff09b844cc85449719e4bdfabce68cee4bcae21f44fd175c83380d0e025a9",
+      "recording": "473b",
+      "parent_recording": "473",
+      "date": "3011",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 99,
+      "workbook_row": 21,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "474a_speed0053um_3011_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/474a_speed0053um_3011_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 145542927,
+      "md5": "ecdd36286627a687c26481e68047fe3e",
+      "sha256": "2f426d9f3d5fc9a5789640635e81e3fd9d3fb60968c8b5e15bc88e85a5dcb86a",
+      "recording": "474a",
+      "parent_recording": "474",
+      "date": "3011",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 93,
+      "workbook_row": 22,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "476_3um_20X-0_5NA_25FPS_speed000um_0112_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/476_3um_20X-0_5NA_25FPS_speed000um_0112_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 311570727,
+      "md5": "1ea705cc20461861053be6de539acacb",
+      "sha256": "575bf8e8dafc5ca628053b70ba252dc5785a0099475ec88059f1c2b3ecc202ab",
+      "recording": "476",
+      "parent_recording": "476",
+      "date": "0112",
+      "preparation": "2411",
+      "condition": "passive",
+      "expected_tracks": 99,
+      "workbook_row": 23,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 90000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": 1.0
+    },
+    {
+      "name": "477a_speed0053um_0112_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/477a_speed0053um_0112_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 150600455,
+      "md5": "3bbeacc4ba34cab01a6f4d8d7c4e30ed",
+      "sha256": "11bad4b77205820dc35eb0490d90f359459455153d46f0545edd61002c790ee7",
+      "recording": "477a",
+      "parent_recording": "477",
+      "date": "0112",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 96,
+      "workbook_row": 24,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "478a_speed0053um_0112_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/478a_speed0053um_0112_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 126906085,
+      "md5": "bf5aa18bca010f837d9e2de4807c48a3",
+      "sha256": "a5dddc0bcc837fef702fb7e755e506886d0ec79464781cf2eb093dae69a8d769",
+      "recording": "478a",
+      "parent_recording": "478",
+      "date": "0112",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 81,
+      "workbook_row": 25,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "478b_speed0053um_0112_sampledate_2411_LP1200mW.dat",
+      "kind": "trajectory",
+      "url": "https://zenodo.org/api/records/13908799/files/478b_speed0053um_0112_sampledate_2411_LP1200mW.dat/content",
+      "bytes": 106301249,
+      "md5": "4877f23b53ba29d0cc6661b7641a3ed3",
+      "sha256": "f32ccc1f41745f202d1d2e3bd52fcd618710fc00f8c44c2a62748615695f7df2",
+      "recording": "478b",
+      "parent_recording": "478",
+      "date": "0112",
+      "preparation": "2411",
+      "condition": "driven",
+      "expected_tracks": 68,
+      "workbook_row": 26,
+      "coordinate_units": [
+        "pixel",
+        "pixel"
+      ],
+      "frame_unit": "frame",
+      "um_per_pixel": 0.24,
+      "frame_rate_hz": 25.0,
+      "first_frame": 1,
+      "last_frame": 45000,
+      "field_pixels": [
+        1280,
+        1024
+      ],
+      "exposure_ms": null
+    },
+    {
+      "name": "Book1.xlsx",
+      "kind": "workbook",
+      "url": "https://zenodo.org/api/records/13908799/files/Book1.xlsx/content",
+      "bytes": 9511,
+      "md5": "5ec6e7b3e2adf74a2890af7c8a0b6f4e",
+      "sha256": "745f0bc507e1f5d6a0789132f0265e4848432ad716ccfa86767c647eab46c873"
+    },
+    {
+      "name": "instruction.pdf",
+      "kind": "format",
+      "url": "https://zenodo.org/api/records/13908799/files/instruction.pdf/content",
+      "bytes": 69417,
+      "md5": "936df1926c6df208619519956d830b9b",
+      "sha256": "46c9eef8c2c79dace076818b68e4d1ac46244d5fce596910b6a024c9cf31f3c0"
+    }
+  ]
+}

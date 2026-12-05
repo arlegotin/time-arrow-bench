@@ -1,0 +1,544 @@
+{
+  "protocol_commit": "ad8c84725cd6a2adcf2a79add2180a430ac99df9",
+  "protocol_sha256": "e1a5e1d769d63f26be798442e9e526f8a9104c4da439f1b33e1fcff78aa56737",
+  "source_doi": "10.5281/zenodo.17201161",
+  "conditions": [
+    {
+      "source_member": "Protocols/LinearProtocol_deltalambda=1lambdai_duration=0.1taur_version=0.npy",
+      "sha256": "24dd65997228e71d8d06454df20d15a09e5a59debaf8237855cc342d8764c2ef",
+      "amplitude": 1,
+      "duration_tau_r": 0.1,
+      "bead_group": "amplitude_1",
+      "alignment": {
+        "smoothed_pd_p10_v": 0.056940995326096366,
+        "smoothed_pd_p90_v": 0.11654624630781736,
+        "raw_samples": 4238873,
+        "full_monitor_reads": 4238873,
+        "smoothed_samples": 4238863,
+        "transition_count": 1993,
+        "up_transitions": 996,
+        "transition_exclusions": {},
+        "pair_exclusions": {
+          "leading_down": 1
+        },
+        "excluded_transitions": [],
+        "excluded_pairs": [
+          {
+            "down_start": 921,
+            "reason": "leading_down"
+          }
+        ],
+        "valid_pairs": 996
+      },
+      "calibration": {
+        "training_pairs": 100,
+        "last_training_sample": 424832,
+        "low_anchor_reads": 201672,
+        "qpd_low_v": -0.03273522294575872,
+        "pd_low_v": 0.05622670671946302,
+        "high_anchor_reads": 197889,
+        "qpd_high_v": -0.0012363890438415043,
+        "pd_high_v": 0.11427021860388559
+      },
+      "status": "complete",
+      "held_out_pairs": 896,
+      "methods": {
+        "primary": {
+          "auc": 0.6055036272321429,
+          "all_comparisons": 802816,
+          "all_wins": 486108,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6216517857142857,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 557,
+          "adjacent_ties": 0
+        },
+        "endpoints": {
+          "auc": 0.60009765625,
+          "all_comparisons": 802816,
+          "all_wins": 481768,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6037946428571429,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 541,
+          "adjacent_ties": 0
+        },
+        "raw_midpoint": {
+          "auc": 0.6065985231983418,
+          "all_comparisons": 802816,
+          "all_wins": 486987,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6205357142857143,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 556,
+          "adjacent_ties": 0
+        },
+        "drive_mismatch": {
+          "auc": 0.49397869499362246,
+          "all_comparisons": 802816,
+          "all_wins": 396574,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.4966517857142857,
+          "adjacent_pairs": 896,
+          "adjacent_wins": 445,
+          "adjacent_ties": 0
+        }
+      },
+      "pd_two_sided_auc": 0.5060213050063775,
+      "primary_minus_pd_two_sided_auc": 0.09948232222576536,
+      "primary_minus_chance": 0.1055036272321429,
+      "primary_minus_endpoints_auc": 0.005405970982142905,
+      "primary_minus_raw_midpoint_auc": -0.0010948959661989388,
+      "retained_signal": true,
+      "plateau": {
+        "n": 896,
+        "wins": 425,
+        "ties": 0,
+        "accuracy": 0.47433035714285715
+      },
+      "plateau_missing_reasons": {},
+      "chronological": {
+        "response": {
+          "up": {
+            "n": 896,
+            "wins": 477,
+            "ties": 0,
+            "accuracy": 0.5323660714285714
+          },
+          "down": {
+            "n": 896,
+            "wins": 452,
+            "ties": 0,
+            "accuracy": 0.5044642857142857
+          }
+        },
+        "drive": {
+          "up": {
+            "n": 896,
+            "wins": 896,
+            "ties": 0,
+            "accuracy": 1.0
+          },
+          "down": {
+            "n": 896,
+            "wins": 896,
+            "ties": 0,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "reads": {
+        "calibration_qpd": 399561,
+        "distinct_held_out_ramp_qpd": 57344,
+        "endpoints_held_out_qpd": 3584,
+        "plateau_qpd": 57344,
+        "primary_qpd_per_leg": 32,
+        "endpoints_qpd_per_leg": 2
+      }
+    },
+    {
+      "source_member": "Protocols/LinearProtocol_deltalambda=1lambdai_duration=2.0taur_version=0.npy",
+      "sha256": "1172aa42a4f9c2eaef3bec7b247e9d499ba4bcff6f889088bbf7d99b1eb63192",
+      "amplitude": 1,
+      "duration_tau_r": 2.0,
+      "bead_group": "amplitude_1",
+      "alignment": {
+        "smoothed_pd_p10_v": 0.05706618963317438,
+        "smoothed_pd_p90_v": 0.11621543460271574,
+        "raw_samples": 8777458,
+        "full_monitor_reads": 8777458,
+        "smoothed_samples": 8777448,
+        "transition_count": 1997,
+        "up_transitions": 998,
+        "transition_exclusions": {},
+        "pair_exclusions": {
+          "leading_down": 1
+        },
+        "excluded_transitions": [],
+        "excluded_pairs": [
+          {
+            "down_start": 72,
+            "reason": "leading_down"
+          }
+        ],
+        "valid_pairs": 998
+      },
+      "calibration": {
+        "training_pairs": 100,
+        "last_training_sample": 879824,
+        "low_anchor_reads": 232610,
+        "qpd_low_v": 0.010105774041422443,
+        "pd_low_v": 0.05654598484052414,
+        "high_anchor_reads": 209705,
+        "qpd_high_v": -0.0006062278427142562,
+        "pd_high_v": 0.11445621185788833
+      },
+      "status": "complete",
+      "held_out_pairs": 898,
+      "methods": {
+        "primary": {
+          "auc": 0.556503935992381,
+          "all_comparisons": 806404,
+          "all_wins": 448767,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5400890868596881,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 485,
+          "adjacent_ties": 0
+        },
+        "endpoints": {
+          "auc": 0.5270311159170837,
+          "all_comparisons": 806404,
+          "all_wins": 425000,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5434298440979956,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 488,
+          "adjacent_ties": 0
+        },
+        "raw_midpoint": {
+          "auc": 0.5573645468028432,
+          "all_comparisons": 806404,
+          "all_wins": 449461,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.5412026726057907,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 486,
+          "adjacent_ties": 0
+        },
+        "drive_mismatch": {
+          "auc": 0.4970573062633618,
+          "all_comparisons": 806404,
+          "all_wins": 400816,
+          "all_ties": 26,
+          "adjacent_accuracy": 0.5100222717149221,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 458,
+          "adjacent_ties": 0
+        }
+      },
+      "pd_two_sided_auc": 0.5029426937366381,
+      "primary_minus_pd_two_sided_auc": 0.05356124225574288,
+      "primary_minus_chance": 0.056503935992381016,
+      "primary_minus_endpoints_auc": 0.02947282007529728,
+      "primary_minus_raw_midpoint_auc": -0.0008606108104621812,
+      "retained_signal": true,
+      "plateau": {
+        "n": 883,
+        "wins": 434,
+        "ties": 0,
+        "accuracy": 0.49150622876557193
+      },
+      "plateau_missing_reasons": {
+        "below_high_threshold": 15
+      },
+      "chronological": {
+        "response": {
+          "up": {
+            "n": 898,
+            "wins": 492,
+            "ties": 0,
+            "accuracy": 0.5478841870824054
+          },
+          "down": {
+            "n": 898,
+            "wins": 527,
+            "ties": 0,
+            "accuracy": 0.5868596881959911
+          }
+        },
+        "drive": {
+          "up": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          },
+          "down": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "reads": {
+        "calibration_qpd": 442315,
+        "distinct_held_out_ramp_qpd": 57472,
+        "endpoints_held_out_qpd": 3592,
+        "plateau_qpd": 56512,
+        "primary_qpd_per_leg": 32,
+        "endpoints_qpd_per_leg": 2
+      }
+    },
+    {
+      "source_member": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=0.1taur_version=0.npy",
+      "sha256": "7f3652f2402350c04780090d1a8bcab958d1f2864502afb01167f35a3ffa9add",
+      "amplitude": 10,
+      "duration_tau_r": 0.1,
+      "bead_group": "amplitude_10",
+      "alignment": {
+        "smoothed_pd_p10_v": 0.055516555228016594,
+        "smoothed_pd_p90_v": 0.6500332633202727,
+        "raw_samples": 4239997,
+        "full_monitor_reads": 4239997,
+        "smoothed_samples": 4239987,
+        "transition_count": 1997,
+        "up_transitions": 998,
+        "transition_exclusions": {},
+        "pair_exclusions": {
+          "leading_down": 1
+        },
+        "excluded_transitions": [],
+        "excluded_pairs": [
+          {
+            "down_start": 1877,
+            "reason": "leading_down"
+          }
+        ],
+        "valid_pairs": 998
+      },
+      "calibration": {
+        "training_pairs": 100,
+        "last_training_sample": 425786,
+        "low_anchor_reads": 201204,
+        "qpd_low_v": 0.010120181969296689,
+        "pd_low_v": 0.05577215174048379,
+        "high_anchor_reads": 203118,
+        "qpd_high_v": -0.021825807008379466,
+        "pd_high_v": 0.6483811960849254
+      },
+      "status": "complete",
+      "held_out_pairs": 898,
+      "methods": {
+        "primary": {
+          "auc": 0.807481113684952,
+          "all_comparisons": 806404,
+          "all_wins": 651156,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.811804008908686,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 729,
+          "adjacent_ties": 0
+        },
+        "endpoints": {
+          "auc": 0.788169453524536,
+          "all_comparisons": 806404,
+          "all_wins": 635583,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.799554565701559,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 718,
+          "adjacent_ties": 0
+        },
+        "raw_midpoint": {
+          "auc": 0.8085140946721494,
+          "all_comparisons": 806404,
+          "all_wins": 651989,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.8051224944320713,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 723,
+          "adjacent_ties": 0
+        },
+        "drive_mismatch": {
+          "auc": 0.4888790234175426,
+          "all_comparisons": 806404,
+          "all_wins": 394234,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.4799554565701559,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 431,
+          "adjacent_ties": 0
+        }
+      },
+      "pd_two_sided_auc": 0.5111209765824574,
+      "primary_minus_pd_two_sided_auc": 0.29636013710249465,
+      "primary_minus_chance": 0.307481113684952,
+      "primary_minus_endpoints_auc": 0.019311660160415967,
+      "primary_minus_raw_midpoint_auc": -0.001032980987197396,
+      "retained_signal": true,
+      "plateau": {
+        "n": 898,
+        "wins": 459,
+        "ties": 0,
+        "accuracy": 0.5111358574610245
+      },
+      "plateau_missing_reasons": {},
+      "chronological": {
+        "response": {
+          "up": {
+            "n": 898,
+            "wins": 653,
+            "ties": 0,
+            "accuracy": 0.7271714922048997
+          },
+          "down": {
+            "n": 898,
+            "wins": 513,
+            "ties": 0,
+            "accuracy": 0.5712694877505567
+          }
+        },
+        "drive": {
+          "up": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          },
+          "down": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "reads": {
+        "calibration_qpd": 404322,
+        "distinct_held_out_ramp_qpd": 57472,
+        "endpoints_held_out_qpd": 3592,
+        "plateau_qpd": 57472,
+        "primary_qpd_per_leg": 32,
+        "endpoints_qpd_per_leg": 2
+      }
+    },
+    {
+      "source_member": "Protocols/LinearProtocol_deltalambda=10lambdai_duration=2.0taur_version=0.npy",
+      "sha256": "ef75515e44a37e7756e961f74ee894df24038fc12fe1fc0e2538c4bff109f6ee",
+      "amplitude": 10,
+      "duration_tau_r": 2.0,
+      "bead_group": "amplitude_10",
+      "alignment": {
+        "smoothed_pd_p10_v": 0.05503124980763956,
+        "smoothed_pd_p90_v": 0.6451948037879033,
+        "raw_samples": 8799936,
+        "full_monitor_reads": 8799936,
+        "smoothed_samples": 8799926,
+        "transition_count": 1997,
+        "up_transitions": 998,
+        "transition_exclusions": {},
+        "pair_exclusions": {
+          "leading_down": 1
+        },
+        "excluded_transitions": [],
+        "excluded_pairs": [
+          {
+            "down_start": 3163,
+            "reason": "leading_down"
+          }
+        ],
+        "valid_pairs": 998
+      },
+      "calibration": {
+        "training_pairs": 100,
+        "last_training_sample": 885088,
+        "low_anchor_reads": 222834,
+        "qpd_low_v": 0.016101439714311872,
+        "pd_low_v": 0.05709343737727822,
+        "high_anchor_reads": 230631,
+        "qpd_high_v": -0.018881312831840483,
+        "pd_high_v": 0.6485439154215777
+      },
+      "status": "complete",
+      "held_out_pairs": 898,
+      "methods": {
+        "primary": {
+          "auc": 0.6583957916875413,
+          "all_comparisons": 806404,
+          "all_wins": 530933,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6603563474387528,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 593,
+          "adjacent_ties": 0
+        },
+        "endpoints": {
+          "auc": 0.6168570592407776,
+          "all_comparisons": 806404,
+          "all_wins": 497436,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6124721603563474,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 550,
+          "adjacent_ties": 0
+        },
+        "raw_midpoint": {
+          "auc": 0.6572350831593097,
+          "all_comparisons": 806404,
+          "all_wins": 529997,
+          "all_ties": 0,
+          "adjacent_accuracy": 0.6648106904231625,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 597,
+          "adjacent_ties": 0
+        },
+        "drive_mismatch": {
+          "auc": 0.4961501927073774,
+          "all_comparisons": 806404,
+          "all_wins": 400096,
+          "all_ties": 3,
+          "adjacent_accuracy": 0.4977728285077951,
+          "adjacent_pairs": 898,
+          "adjacent_wins": 447,
+          "adjacent_ties": 0
+        }
+      },
+      "pd_two_sided_auc": 0.5038498072926225,
+      "primary_minus_pd_two_sided_auc": 0.15454598439491873,
+      "primary_minus_chance": 0.15839579168754125,
+      "primary_minus_endpoints_auc": 0.04153873244676365,
+      "primary_minus_raw_midpoint_auc": 0.0011607085282315799,
+      "retained_signal": true,
+      "plateau": {
+        "n": 898,
+        "wins": 451,
+        "ties": 0,
+        "accuracy": 0.5022271714922049
+      },
+      "plateau_missing_reasons": {},
+      "chronological": {
+        "response": {
+          "up": {
+            "n": 898,
+            "wins": 759,
+            "ties": 0,
+            "accuracy": 0.8452115812917594
+          },
+          "down": {
+            "n": 898,
+            "wins": 709,
+            "ties": 0,
+            "accuracy": 0.7895322939866369
+          }
+        },
+        "drive": {
+          "up": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          },
+          "down": {
+            "n": 898,
+            "wins": 898,
+            "ties": 0,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "reads": {
+        "calibration_qpd": 453465,
+        "distinct_held_out_ramp_qpd": 57472,
+        "endpoints_held_out_qpd": 3592,
+        "plateau_qpd": 57472,
+        "primary_qpd_per_leg": 32,
+        "endpoints_qpd_per_leg": 2
+      }
+    }
+  ],
+  "evidence_rows": 3590,
+  "zero_based_indices": true,
+  "evidence_csv_gz_sha256": "04c442f2117a956ce5457d57535af642433d41ce68f02ae36cb5e54d09f5ee38"
+}

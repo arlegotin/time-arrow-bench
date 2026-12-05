@@ -1,0 +1,98 @@
+{
+  "2811": {
+    "driven": {
+      "half_sector": {
+        "burst.principal": 0.6202263083451203,
+        "burst.sector": 0.6113419377652052,
+        "burst.sine": 0.6747112211221122,
+        "regular.principal": 0.5816831683168318,
+        "regular.sector": 0.552982083922678,
+        "regular.sine": 0.6272100424328146,
+        "sparse.principal": 0.603459453088166,
+        "sparse.sector": 0.5975512729844413,
+        "sparse.sine": 0.6440652993870816
+      },
+      "long_period": {
+        "burst.principal": 0.5855433757661481,
+        "burst.sector": 0.6153347477604904,
+        "burst.sine": 0.6747112211221122,
+        "regular.principal": 0.5836574728901462,
+        "regular.sector": 0.5276549976426215,
+        "regular.sine": 0.6321605374823197,
+        "sparse.principal": 0.60245756718529,
+        "sparse.sector": 0.5955917020273456,
+        "sparse.sine": 0.6440652993870816
+      },
+      "nominal": {
+        "burst.principal": 0.6202263083451203,
+        "burst.sector": 0.5989804337576614,
+        "burst.sine": 0.6747112211221122,
+        "regular.principal": 0.5816831683168318,
+        "regular.sector": 0.5578883781235267,
+        "regular.sine": 0.6272100424328146,
+        "sparse.principal": 0.603459453088166,
+        "sparse.sector": 0.5925713107024988,
+        "sparse.sine": 0.6440652993870816,
+        "unwrapped.velocity": 0.7529761904761905
+      },
+      "short_period": {
+        "burst.principal": 0.651933050447902,
+        "burst.sector": 0.6277109853842527,
+        "burst.sine": 0.6747112211221122,
+        "regular.principal": 0.5757307873644508,
+        "regular.sector": 0.5678483026874116,
+        "regular.sine": 0.6093823668081094,
+        "sparse.principal": 0.6450671852899575,
+        "sparse.sector": 0.5455121404997643,
+        "sparse.sine": 0.6440652993870816
+      }
+    },
+    "passive": {
+      "half_sector": {
+        "burst.principal": 0.5585585585585585,
+        "burst.sector": 0.4864864864864865,
+        "burst.sine": 0.46846846846846846,
+        "regular.principal": 0.5405405405405406,
+        "regular.sector": 0.5045045045045045,
+        "regular.sine": 0.5315315315315315,
+        "sparse.principal": 0.5315315315315315,
+        "sparse.sector": 0.4864864864864865,
+        "sparse.sine": 0.4774774774774775
+      },
+      "long_period": {
+        "burst.principal": 0.5765765765765766,
+        "burst.sector": 0.509009009009009,
+        "burst.sine": 0.46846846846846846,
+        "regular.principal": 0.5315315315315315,
+        "regular.sector": 0.4594594594594595,
+        "regular.sine": 0.5405405405405406,
+        "sparse.principal": 0.5585585585585585,
+        "sparse.sector": 0.46846846846846846,
+        "sparse.sine": 0.4774774774774775
+      },
+      "nominal": {
+        "burst.principal": 0.5585585585585585,
+        "burst.sector": 0.4774774774774775,
+        "burst.sine": 0.46846846846846846,
+        "regular.principal": 0.5405405405405406,
+        "regular.sector": 0.5315315315315315,
+        "regular.sine": 0.5315315315315315,
+        "sparse.principal": 0.5315315315315315,
+        "sparse.sector": 0.527027027027027,
+        "sparse.sine": 0.4774774774774775,
+        "unwrapped.velocity": 0.5405405405405406
+      },
+      "short_period": {
+        "burst.principal": 0.5585585585585585,
+        "burst.sector": 0.44594594594594594,
+        "burst.sine": 0.46846846846846846,
+        "regular.principal": 0.5315315315315315,
+        "regular.sector": 0.5315315315315315,
+        "regular.sine": 0.5405405405405406,
+        "sparse.principal": 0.5405405405405406,
+        "sparse.sector": 0.5225225225225225,
+        "sparse.sine": 0.4774774774774775
+      }
+    }
+  }
+}

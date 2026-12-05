@@ -1,0 +1,13 @@
+{
+  "2811": {
+    "all_tracks": 380,
+    "complete": true,
+    "eligible": 380,
+    "missing_conditions": [],
+    "nonreference": 376,
+    "recordings": 4,
+    "reference_position_reads": 8,
+    "scored": 376,
+    "unscorable_recordings": []
+  }
+}

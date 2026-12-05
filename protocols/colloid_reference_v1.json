@@ -1,0 +1,17 @@
+{
+  "version": "colloid_reference_v1",
+  "status": "Supplemental, exploratory on 2811 after observing opposing movie currents. Freeze before any held-out scoring.",
+  "estimand": "Conditional archival orientation accuracy among eligible non-reference tracks, relative to the signed current of a separately reserved track in the same recording segment.",
+  "development_date": "2811",
+  "matched_heldout_dates": ["2911", "3011", "0112"],
+  "other_dates": "Report additional passive dates as instrument sensitivity observations.",
+  "variant": "nominal",
+  "metrics": ["sparse.sine", "sparse.principal", "sparse.sector", "burst.sine", "burst.principal", "burst.sector", "regular.sine", "regular.principal", "regular.sector", "unwrapped.velocity"],
+  "reference": "For each segment, filter the main eligibility ledger first. Among its eligible tracks choose the lowest SHA-256 digest of UTF-8 time-arrow-reference-v1/{recording}/{particle_id}, using canonical base-ten particle IDs and exact recording labels. Break digest ties by ascending numeric ID. Choose before reading scores. Apply the same rule to every condition.",
+  "direction": "Sign of the reference track's chronological unwrapped endpoint velocity across the same 558-second window. Reserve that track from all accuracy estimates. Count two additional position reads once per recording with a reference. Never use a second reference.",
+  "unscorable": "If fewer than two tracks are eligible, or the reference velocity is exactly zero, retain the recording and all denominators, mark it unscorable and suppress its date-condition accuracy. An affected date is incomplete and cannot support a success claim.",
+  "credit": "On each other eligible track, multiply the sign of the original nominal raw score by reference direction. Credit is 1 for agreement, 0 for disagreement and 0.5 for zero.",
+  "aggregation": "Average remaining track credits within segment, then average segments within each parent recording and parents within date and condition. Report every recording denominator, each date's availability and all ten method accuracies.",
+  "comparator": "Select maximal driven 2811 date-level sparse accuracy after reserving the reference. Tie priority in order is sparse.sine, sparse.principal, sparse.sector. Lock this comparator before held-out evaluation.",
+  "interpretation": "Passive reference direction can be set by noise or drift. A reserved track supplies a local current convention and two extra coordinate reads. No independent actuator reversal label is available. These archival observations cannot estimate general detection power or establish accuracy across new independent experimental units."
+}

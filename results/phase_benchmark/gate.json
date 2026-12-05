@@ -1,0 +1,22 @@
+{
+  "groups_per_condition": 1000,
+  "passed": true,
+  "protocol_sha256": "7a32ff6c6c7c11265c7174f5961da47d89ddd176320e02c5dd593dc58e41b466",
+  "schedules": {
+    "burst": {
+      "passed": true,
+      "rejections": 43,
+      "upper_95": 0.05510172661346017
+    },
+    "regular": {
+      "passed": true,
+      "rejections": 42,
+      "upper_95": 0.053987205411418486
+    },
+    "sparse": {
+      "passed": true,
+      "rejections": 41,
+      "upper_95": 0.0528711150540179
+    }
+  }
+}
